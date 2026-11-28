@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-11-28T13:34:52.190123+00:00",
+ "generatedAt": "2026-11-28T23:04:46.408142+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-17",
- "releasesScanned": 1330,
- "uniqueTenders": 1350,
- "count": 174,
+ "coveredFrom": "2026-10-17",
+ "releasesScanned": 3596,
+ "uniqueTenders": 3616,
+ "count": 177,
  "categories": {
-  "Telecoms & Unified Comms": 9,
+  "Telecoms & Unified Comms": 7,
   "End-User Computing": 24,
-  "Software & Systems": 77,
-  "IT Services & Support": 19,
-  "Cybersecurity": 10,
-  "Network & Infrastructure": 29,
-  "Cloud Services": 6
+  "Software & Systems": 86,
+  "IT Services & Support": 15,
+  "Network & Infrastructure": 31,
+  "Cybersecurity": 9,
+  "Cloud Services": 5
  },
  "onlineBriefings": 0,
- "carriedOver": 61,
+ "carriedOver": 3,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -429,7 +429,7 @@
    "reference": "HO/ICT/10375486/11/2026",
    "title": "PROVISION OF 50 PORTABLE HANDHELD POINT-OF-SALE TICKETING DEVICES WITH EMBEDDED PRASA COMPATIBLE SOFTWARE, PAYMENT, FACILITATOR, AND GATEWAY, INCLUDING SUPPORT AND MAINTENANCE FOR A DURATION OF 6 MONTHS",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -476,7 +476,7 @@
    "reference": "HO/PGC/ICT/522/09/2026",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE DESIGN, SUPPLY, INSTALLATION, AND MAINTENANCE OF THE INTELLIGENT OPERATION CENTER AND AI PLATFORM FOR PRASA, AS AND WHEN REQUIRED, FOR A PERIOD OF 36 MONTHS.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ai",
@@ -655,11 +655,59 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-175706",
+   "reference": "57 OF 2026",
+   "title": "Supply, delivery, installation and commissioning of server room environmental management system including quarterly support and maintenance plan for the period of three years",
+   "department": "Makhado Local Municipality",
+   "category": "Network & Infrastructure",
+   "company": "rtc",
+   "matchedTerms": [
+    "management system",
+    "server",
+    "system"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-10-26T00:00:00+00:00",
+   "closingDate": "2026-11-30T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Bid no 57 of 2026 server room environmental management system for 3 years.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=54204ae5-2dde-4adc-bd7d-40b02dadc0fe.pdf&downloadedFileName=Bid%20no%2057%20of%202026%20server%20room%20environmental%20management%20system%20for%203%20years.pdf",
+     "format": "pdf",
+     "published": "2026-11-02T10:31:56Z"
+    },
+    {
+     "title": "SOWETAN MAKHADO  26 OCTOBER 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7654564d-75ec-437f-af5a-d4892b2cae59.pdf&downloadedFileName=SOWETAN%20MAKHADO%20%2026%20OCTOBER%202026.pdf",
+     "format": "pdf",
+     "published": "2026-10-26T14:44:48Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-177897",
    "reference": "TCC/2026/08/0103/9785/RFP",
    "title": "PROVISIONING AND INSTALLATION OF A WEB APPLICATION FIREWALL (WAF) SOLUTION\r\nWITH MAINTENANCE AND SUPPORT FOR FIVE (5) YEARS",
    "department": "Transnet SOC Ltd",
-   "category": "Cybersecurity",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -1638,6 +1686,52 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-176850",
+   "reference": "AGRISETA/2026/08",
+   "title": "REQUEST FOR PROPOSALS: APPOINTMENT OF A REPUTABLE SERVICE PROVIDER TO PROVIDE AN AUDIT\r\nSOFTWARE FOR THE INTERNAL AUDIT FUNCTION OF AGRISETA WITH POST\r\nIMPLEMENTATION SUPPORT AND MAINTENANCE FOR A PERIOD OF THREE\r\nYEARS (3 YEARS).",
+   "department": "Agricultural Sector Education and Training Authority",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "software"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-03T00:00:00+00:00",
+   "closingDate": "2026-12-02T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "BID DOCUMENT FOR INTERNAL AUDIT SOFTWARE SOLUTION - AMENDED.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9316acfa-ff76-469b-be58-0c06e8817e6b.pdf&downloadedFileName=BID%20DOCUMENT%20FOR%20INTERNAL%20AUDIT%20SOFTWARE%20SOLUTION%20-%20AMENDED.pdf",
+     "format": "pdf",
+     "published": "2026-11-09T15:27:04Z"
+    },
+    {
+     "title": "ERRATUM TO AMEND FUNCTIONAL EVALUATION CRITERIA.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a085aea8-f950-450b-8623-47f93b5e7b18.pdf&downloadedFileName=ERRATUM%20TO%20AMEND%20FUNCTIONAL%20EVALUATION%20CRITERIA.pdf",
+     "format": "pdf",
+     "published": "2026-11-09T15:27:04Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-176601",
    "reference": "RFT 02 2026/2027",
    "title": "Appointment of a Service Provider for Provision of Microsoft Power Platform Licensing and the Design, Implementation and Support of the FPB Public Engagement and AI Chatbot Platform for Three (3) Years",
@@ -1820,7 +1914,7 @@
    "reference": "IDT/ICT-UNIT/27/11/2027",
    "title": "Appointment of a service provider for Microsoft Dynamics GP 2018 R2 support, development and maintenance for 12 months",
    "department": "Independent Development Trust",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -1852,6 +1946,47 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=61ed9390-bda4-4ec0-8dce-caec3cf0cdfa.pdf&downloadedFileName=RFQ_Microsoft_Dynamics_GP_2018_R2_Support_and_Maintenance%2026.11.2026.pdf",
      "format": "pdf",
      "published": "2026-11-27T12:19:38Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-179826",
+   "reference": "NLM2027-004",
+   "title": "PROCUREMENT AND IMPLEMENTATION OF   FLEET MANAGEMENT SYSTEM FOR ONE (1) YEAR FROM DATE OF THE AWARD",
+   "department": "Naledi - NW Local Municipality",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "management system",
+    "system"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-25T00:00:00+00:00",
+   "closingDate": "2026-12-02T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "BidDocument.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=344c77d2-f002-493c-acd3-9ceb7e710e6b.pdf&downloadedFileName=BidDocument.pdf",
+     "format": "pdf",
+     "published": "2026-11-25T13:07:17Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3492,7 +3627,7 @@
    "reference": "IZIKO-RFQ- CSM20-2026 CLOUD VOIP TELEPHONE SOLUTIO",
    "title": "CLOUD VOIP TELEPHONE SOLUTION MICROSOFT TEAMS\r\nPHONE FOR IZIKO MUSEUMS SOUTH AFRICA",
    "department": "Iziko Museums of Cape Town",
-   "category": "Telecoms & Unified Comms",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "cloud",
@@ -4822,7 +4957,7 @@
    "reference": "RFT111/11/2025/26",
    "title": "Appointment of a systems integrator and turnkey service provider for ICT Infrastructure modernization, managed ICT hardware, software consumable and peripherals on an outright purchase or as service basis.",
    "department": "Madibeng Local Municipality",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -6040,7 +6175,7 @@
    "reference": "RFB 3301/ 2026 - (ERP No 530015)",
    "title": "Appointment of a Service Provider to Provide a New Integrated Video Conferencing and Audio-Visual Solution for SAPS UBUNYE Auditorium.The Closing Date Has Being Extended Till 14 December 2026",
    "department": "State Information Technology Agency",
-   "category": "Telecoms & Unified Comms",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "erp",
@@ -6603,7 +6738,7 @@
    "reference": "EDUMT05/2026/27 - ReAdvertisement",
    "title": "RE-ADVERTISEMENT OF THE PROVISION, CONFIRGURATION,IMPLEMENTATION AND SUPPORT OF A DISASTER RECOVERY CLOUD BACKUP SOLUTION FOR A PERIOD OF THIRTY SIX (36) MONTHS",
    "department": "eDumbe Local Municipality",
-   "category": "Cloud Services",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "backup",
