@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-11-29T13:59:51.510779+00:00",
+ "generatedAt": "2026-11-29T23:16:24.867698+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-07",
- "releasesScanned": 2197,
- "uniqueTenders": 2242,
- "count": 306,
+ "coveredFrom": "2026-11-06",
+ "releasesScanned": 2388,
+ "uniqueTenders": 2418,
+ "count": 307,
  "categories": {
-  "Supply & Consumables": 78,
-  "Grounds & Landscaping": 37,
-  "Agriculture": 35,
-  "Facilities Maintenance": 156
+  "Supply & Consumables": 68,
+  "Grounds & Landscaping": 35,
+  "Agriculture": 34,
+  "Facilities Maintenance": 170
  },
  "onlineBriefings": 0,
- "carriedOver": 71,
+ "carriedOver": 49,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -274,7 +274,7 @@
    "reference": "35701/TNP/2026-27-R",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY, DELIVERY, INSTALLATION, MAINTENANCE OF SURVEILLANCE CAMERAS AND CONTROL ROOM DESIGN IN THE TSITSIKAMMA SECTION OF GARDEN ROUTE NATIONAL PARK",
    "department": "South African National Parks",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -363,7 +363,7 @@
    "reference": "ZNB 3001/2026-H",
    "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
    "department": "Kwazulu Natal - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "buildings",
@@ -410,7 +410,7 @@
    "reference": "ZNB 3001 2026-H",
    "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
    "department": "Kwazulu Natal - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "buildings",
@@ -1230,7 +1230,7 @@
    "reference": "36141A/GRNP/2026-27",
    "title": "SUPPLY, DELIVERY, AND MAINTENANCE OF RADIO COMMUNICATION INFRASTRUCTURE AT THE WILDERNESS SECTION OF THE GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF FIVE YEARS",
    "department": "South African National Parks",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -2767,7 +2767,7 @@
    "reference": "38300/TNP/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY AND DELVIERY OF ELECTRICAL CONSUMABLES IN THE TSITSIKAMMA SECTION OF THE GARDEN ROUTE NATIONAL PARK.",
    "department": "South African National Parks",
-   "category": "Supply & Consumables",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -2808,7 +2808,7 @@
    "reference": "38301/TNP/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY, DELVERY AND INSTALLATION OF DSTV DECODERS AND CONSUMABLES IN THE TSITSIKAMMA SECTION OF THE GARDEN ROUTE NATIONAL PARK.",
    "department": "South African National Parks",
-   "category": "Supply & Consumables",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -3816,7 +3816,7 @@
    "reference": "35722/GRNP/2026-27",
    "title": "SUPPLY, INSTALLATION, AND REPAIRS TO WATER LEVEL EQUIPMENT AT THE WILDERNESS SECTION OF THE GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF FIVE (5) YEARS",
    "department": "South African National Parks",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -4316,7 +4316,7 @@
    "reference": "NRA  2026/0757",
    "title": "FOR THE OPERATIONS AND MAINTENANCE OF THE TOLL PLAZAS ON THE NATIONAL \r\nROUTE N2 NORTH (Retender) (Contractor)",
    "department": "South African National Roads Agency Soc Limited (SANRAL)",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -5730,7 +5730,7 @@
    "reference": "37086/TNP/2026-27-R",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE TO SUPPLY LABOUR FORCE AND MATERIAL FOR REACTIVE MAINTENANCE AT THE TSITSIKAMMA SECTION OF GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF 12 MONTHS",
    "department": "South African National Parks",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -6574,7 +6574,7 @@
    "reference": "34981/TNP/2026-27-RR",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR SERVICING AND MAINTENANCE OF THE POOL, WATER TREATMENT PLANTS AND WATER PURIFICATION PLANTS WITHIN THE TSITSIKAMMA SECTION OF GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF 12 MONTHS.",
    "department": "South African National Parks",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -7320,7 +7320,7 @@
    "reference": "NRA 2026/0755",
    "title": "FOR THE OPERATIONS AND MAINTENANCE OF MARIANNHILL TOLL \r\nPLAZA ON NATIONAL ROUTE 3 (Contractor)",
    "department": "South African National Roads Agency Soc Limited (SANRAL)",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -8201,7 +8201,7 @@
    "reference": "TNPA/2026/06/1286/7234/RFP",
    "title": "STANDING APPROVED LIST FOR THE SUPPLY AND DELIVERY OF CIVIL AND ELECTRICAL MAINTENANCE MATERIALS WITH SPARES AND CONSUMABLES ON AN AS AND WHEN REQUIRED BASIS FOR THE CENTRAL REGION (PORT OF EAST LONDON, PORT OF NGQURA & PORT OF PORT OF ELIZABETH) FOR PERIOD OF 5 YEARS",
    "department": "Transnet SOC Ltd",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -9136,7 +9136,7 @@
    "reference": "RFB010/26/27",
    "title": "PLACEMENT OF 3 X FULLY AUTOMATED IMMUNOHISTOCHEMISTRY STAINERS FOR CHRIS HANI BARAGWANTH ACADEMIC HOSPITAL INCLUDING REAGENTS, CONSUMABLES, SERVICE AND MAINTENANCE FOR A PERIOD OF FIVE (5) YEARS.",
    "department": "National Health Laboratory Service",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -13260,6 +13260,83 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180459",
+   "reference": "NCDOH/017/INFRA/2026",
+   "title": "REPAIRS AND RENOVATIONS FOR THE NORTHERN CAPE DEPARTMENT OF HEALTH NEW OFFICE SPACE",
+   "department": "Northern Cape - Health",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "renovat",
+    "repairs"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-29T00:00:00+00:00",
+   "closingDate": "2026-12-21T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Annexure A1 - West Services Specifications pg415-431.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1183bee0-a23e-4521-a495-31a923c960c7.pdf&downloadedFileName=Annexure%20A1%20-%20West%20Services%20Specifications%20pg415-431.pdf",
+     "format": "pdf",
+     "published": "2026-11-29T23:02:02Z"
+    },
+    {
+     "title": "Annexure A - Technical Specification (Repairs and Renovation Patchcare Building).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c83f5abe-29c9-428a-9a5d-5bc25626f23e.pdf&downloadedFileName=Annexure%20A%20-%20Technical%20Specification%20%28Repairs%20and%20Renovation%20Patchcare%20Building%29.pdf",
+     "format": "pdf",
+     "published": "2026-11-29T23:02:02Z"
+    },
+    {
+     "title": "Annexure A2 - Bill of Quantities pg86-293.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=54cdd7fd-4aa8-46b0-b822-64e4870148c2.pdf&downloadedFileName=Annexure%20A2%20-%20Bill%20of%20Quantities%20pg86-293.pdf",
+     "format": "pdf",
+     "published": "2026-11-29T23:02:02Z"
+    },
+    {
+     "title": "BID NOTICE 29-11-2026..pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d6041fe1-ae77-499b-888c-863bc668bb1a.pdf&downloadedFileName=BID%20NOTICE%2029-11-2026..pdf",
+     "format": "pdf",
+     "published": "2026-11-29T23:02:03Z"
+    },
+    {
+     "title": "Annexure A3 OHS Specifications pg294-358.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=af4d23d4-ae1a-4533-ae12-940962186e25.pdf&downloadedFileName=Annexure%20A3%20OHS%20Specifications%20pg294-358.pdf",
+     "format": "pdf",
+     "published": "2026-11-29T23:02:02Z"
+    },
+    {
+     "title": "Annexure A4 - Scope of work pg359-361.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fab773a6-2f14-4be9-8bf5-a87511a5d4d7.pdf&downloadedFileName=Annexure%20A4%20-%20Scope%20of%20work%20pg359-361.pdf",
+     "format": "pdf",
+     "published": "2026-11-29T23:02:03Z"
+    },
+    {
+     "title": "Annexure A5 - Electrical Specifications pg362-395.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6faaac98-9b37-4f02-a61a-ff2e4751744a.pdf&downloadedFileName=Annexure%20A5%20-%20Electrical%20Specifications%20pg362-395.pdf",
+     "format": "pdf",
+     "published": "2026-11-29T23:02:03Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-178856",
    "reference": "HGDM902/HGDM/2026",
    "title": "UNDERBERG HIMEVILLE SEWER UPGRADE: REFURBISHMENT (WARD 3 & 2)",
@@ -14370,7 +14447,7 @@
    "reference": "E3902DXNWOU",
    "title": "PROVISION OF FACILITIES MANAGEMENT SERVICES (FMS) NON-CORE\r\nTECHNICAL SERVICES (CLEANING, GARDENING, HYGIENE, PEST CONTROL AND\r\nWASTE MANAGEMENT SERVICES) TO ESKOM REAL ESTATE (ERE) IN THE GEMMA\r\nCLUSTER – NORTHWEST FOR PERIOD OF 3 YEARS",
    "department": "ESKOM",
-   "category": "Supply & Consumables",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -14915,7 +14992,7 @@
    "reference": "GSHPT93/2026",
    "title": "THE PLACEMENT OF TWO (2) EXTRA CORPOREAL MEMBRANE OXYGENATION ECMO MACHINE WITH ACCESSORIES INCLUDING A FULLY COMPREHENSIVE MAINTENANCE CONTRACT AND THE SUPPLY AND DELIVERY OF CONSUMABLES AT GROOTE SCHUUR HOSPITAL OVER A PERIOD OF FIVE (5) YEARS.",
    "department": "Western Cape - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -15430,7 +15507,7 @@
    "reference": "RCCH30/2025",
    "title": "FOR THE REMOVAL OF WET WASTE, RECYCLING OF WASTE, REMOVAL OF SCRAP METAL, AND THE DEEP CLEANING, SANITISING, AND MAINTENANCE OF ALL GREASE MANAGEMENT SYSTEMS (FAT TRAPS) AT RED CROSS WAR MEMORIAL CHILDREN’S HOSPITAL FOR A PERIOD OF THREE (3) YEARS",
    "department": "Western Cape - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -15901,7 +15978,7 @@
    "reference": "T05-2027",
    "title": "THE APPOINTMENT OF A PANEL OF SERVICE PROVIDERS FOR THE SUPPLY AND DELIVERY OF AGRICULTURAL INPUTS, TOOLS & EQUIPMENTS AND PROTECTIVE CLOTHING FOR PERIOD OF THREE YEARS",
    "department": "ILembe - Enterprise iLembe Economic Development Agency",
-   "category": "Supply & Consumables",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "agricultur",
