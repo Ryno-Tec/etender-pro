@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-11-28T23:04:46.408142+00:00",
+ "generatedAt": "2026-11-29T13:59:51.510779+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-10-17",
- "releasesScanned": 3596,
- "uniqueTenders": 3616,
+ "coveredFrom": "2026-11-07",
+ "releasesScanned": 2197,
+ "uniqueTenders": 2242,
  "count": 177,
  "categories": {
-  "Telecoms & Unified Comms": 7,
+  "Telecoms & Unified Comms": 8,
   "End-User Computing": 24,
-  "Software & Systems": 86,
+  "Software & Systems": 88,
   "IT Services & Support": 15,
-  "Network & Infrastructure": 31,
-  "Cybersecurity": 9,
-  "Cloud Services": 5
+  "Network & Infrastructure": 25,
+  "Cloud Services": 8,
+  "Cybersecurity": 9
  },
  "onlineBriefings": 0,
- "carriedOver": 3,
+ "carriedOver": 31,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -1066,7 +1066,7 @@
    "reference": "RFQ 13-11-2026",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE RENEWAL OF THE REALYST REALSIGN LICENSES INCLUDING HOSTING, SUPPORT AND MAINTENANCE.",
    "department": "Cross-Border Road Transport Agency",
-   "category": "Software & Systems",
+   "category": "Cloud Services",
    "company": "rtc",
    "matchedTerms": [
     "hosting",
@@ -1567,7 +1567,7 @@
    "reference": "CGE/T/11/2026/27",
    "title": "Provision of WAN and VOIP services for 36 months",
    "department": "Commission for Gender Equality",
-   "category": "Network & Infrastructure",
+   "category": "Telecoms & Unified Comms",
    "company": "rtc",
    "matchedTerms": [
     "voip",
@@ -3084,7 +3084,7 @@
    "reference": "HO/ICT/10376225",
    "title": "REQUEST FOR QUOTATION\r\nAPPOINTMENT OF A SERVICE PROVIDER FOR INDEPENDENT ADVISORY AND ANALYTICAL SERVICES TO DEFINE, QUANTIFY, AND PROTECT VALUE FROM DIGITAL CHANNELS, SAP, AND THE DATA CENTER/PRIVATE CLOUD: INVESTMENT VALUE AND DIGITAL CHANNEL COMMERCIAL MODEL FOR SIX MONTHS",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "cloud",
@@ -3669,7 +3669,7 @@
    "reference": "5/2/2/1(013)2026-2027",
    "title": "APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND ACTIVATE CISCO DNA CENTRE VIRTUAL APPLIANCE, CISCO IDENTITY SERVICES LICENCE RENEWALS, SMARTNET AND PROVIDE SUPPORT FOR THE PERIOD OF THREE YEARS (36 MONTHS) FOR THE DEPARTMENT OF AGRICULTURE.",
    "department": "National - Department of Agriculture",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "cisco",
@@ -6738,7 +6738,7 @@
    "reference": "EDUMT05/2026/27 - ReAdvertisement",
    "title": "RE-ADVERTISEMENT OF THE PROVISION, CONFIRGURATION,IMPLEMENTATION AND SUPPORT OF A DISASTER RECOVERY CLOUD BACKUP SOLUTION FOR A PERIOD OF THIRTY SIX (36) MONTHS",
    "department": "eDumbe Local Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Cloud Services",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -7476,7 +7476,7 @@
    "reference": "UMN 03/2026-27",
    "title": "Appointment of a Service Provider for the procurement, installation and commissioning of enterprise servers, disaster recovery infrastructure, cloud backup solution, active directory monitoring tool, server monitoring tool, and Veeam backup & replication services for uMngeni local municipality for a period of 36 Months",
    "department": "Umngeni Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Cloud Services",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -8453,7 +8453,7 @@
    "reference": "CS 02/2026",
    "title": "CS 02/2026: SUPPLY, DELIVER AND SETUP AN ENTERPRISE GIS SERVER FOR A PERIOD OF THREE YEARS",
    "department": "Alfred Duma Local Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "gis",
