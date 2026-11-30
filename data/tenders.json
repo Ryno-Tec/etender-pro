@@ -1,838 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-11-29T23:16:24.867698+00:00",
+ "generatedAt": "2026-11-30T16:03:19.514276+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-06",
- "releasesScanned": 2388,
- "uniqueTenders": 2418,
- "count": 176,
+ "coveredFrom": "2026-10-30",
+ "releasesScanned": 2920,
+ "uniqueTenders": 2945,
+ "count": 172,
  "categories": {
+  "Software & Systems": 81,
+  "End-User Computing": 23,
+  "Network & Infrastructure": 24,
+  "Cybersecurity": 12,
   "Telecoms & Unified Comms": 9,
-  "End-User Computing": 24,
-  "Software & Systems": 88,
-  "IT Services & Support": 14,
-  "Network & Infrastructure": 26,
-  "Cybersecurity": 10,
-  "Cloud Services": 5
+  "IT Services & Support": 16,
+  "Cloud Services": 7
  },
  "onlineBriefings": 0,
- "carriedOver": 30,
+ "carriedOver": 6,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-174367",
-   "reference": "101S/2026/27",
-   "title": "SUPPLY, INSTALLATION AND MAINTENANCE OF VIDEO CONFERENCING AND COLLABORATION SYSTEMS.",
-   "department": "City of Cape Town",
-   "category": "Telecoms & Unified Comms",
-   "company": "rtc",
-   "matchedTerms": [
-    "video conferenc"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-16T00:00:00+00:00",
-   "closingDate": "2026-11-30T10:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "101S_2026_27 - Notice 2_ (004).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3c781c0b-d71d-4f31-8609-1f6035a45242.pdf&downloadedFileName=101S_2026_27%20-%20Notice%202_%20%28004%29.pdf",
-     "format": "pdf",
-     "published": "2026-10-27T11:47:34Z"
-    },
-    {
-     "title": "101S_2026_27_Tender document.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5a023aee-7c84-47ce-a850-d6ad619885a6.pdf&downloadedFileName=101S_2026_27_Tender%20document.pdf",
-     "format": "pdf",
-     "published": "2026-10-16T08:33:29Z"
-    },
-    {
-     "title": "101S_2026_27 - Notice 1_.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=cd1988de-a045-441c-a8e9-d76654fefbe4.pdf&downloadedFileName=101S_2026_27%20-%20Notice%201_.pdf",
-     "format": "pdf",
-     "published": "2026-10-27T11:47:34Z"
-    },
-    {
-     "title": "101S-2026-27  - Notice 3.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9597228f-1670-44e8-b9dd-fbd1a7c520d0.pdf&downloadedFileName=101S-2026-27%20%20-%20Notice%203.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T12:15:13Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-179525",
-   "reference": "RFQ381 (26/27)",
-   "title": "Supply and delivery of Standard Laptop",
-   "department": "National - Environment, Forestry and Fisheries",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "laptop"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-23T00:00:00+00:00",
-   "closingDate": "2026-11-30T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Annexure  B - STD NOTEBOOK - Dell Pro 14 PC14250.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=49b27053-f93b-449c-b5f3-39b6fab9eb09.pdf&downloadedFileName=Annexure%20%20B%20-%20STD%20NOTEBOOK%20-%20Dell%20Pro%2014%20PC14250.pdf",
-     "format": "pdf",
-     "published": "2026-11-23T16:58:58Z"
-    },
-    {
-     "title": "Request for quotation- Standard Laptop.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2bd9ff18-df81-42c4-9a3f-410aadca022d.pdf&downloadedFileName=Request%20for%20quotation-%20Standard%20Laptop.pdf",
-     "format": "pdf",
-     "published": "2026-11-23T16:58:58Z"
-    },
-    {
-     "title": "Annexure D - STD NOTEBOOK - Lenovo ThinkPad T14 Gen 5.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6884e69e-ea66-4aad-9820-d24b2a210251.pdf&downloadedFileName=Annexure%20D%20-%20STD%20NOTEBOOK%20-%20Lenovo%20ThinkPad%20T14%20Gen%205.pdf",
-     "format": "pdf",
-     "published": "2026-11-23T16:58:58Z"
-    },
-    {
-     "title": "Annexure  C - HP Standard Laptop.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=48b82803-4e9c-4fe7-98ee-dea9c9faa8ce.pdf&downloadedFileName=Annexure%20%20C%20-%20HP%20Standard%20Laptop.pdf",
-     "format": "pdf",
-     "published": "2026-11-23T16:58:58Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-179526",
-   "reference": "RFQ378 (26/27)",
-   "title": "Supply and delivery of Standard Laptop",
-   "department": "National - Environment, Forestry and Fisheries",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "laptop"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-23T00:00:00+00:00",
-   "closingDate": "2026-11-30T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Annexure  C - HP Standard Laptop.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1765e97e-bd36-47eb-8fbb-3464eb8562be.pdf&downloadedFileName=Annexure%20%20C%20-%20HP%20Standard%20Laptop.pdf",
-     "format": "pdf",
-     "published": "2026-11-23T17:07:37Z"
-    },
-    {
-     "title": "Annexure  B - STD NOTEBOOK - Dell Pro 14 PC14250.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e6527901-6c2c-4400-8bdf-91a1dd531824.pdf&downloadedFileName=Annexure%20%20B%20-%20STD%20NOTEBOOK%20-%20Dell%20Pro%2014%20PC14250.pdf",
-     "format": "pdf",
-     "published": "2026-11-23T17:07:37Z"
-    },
-    {
-     "title": "Annexure D - STD NOTEBOOK - Lenovo ThinkPad T14 Gen 5.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=11d21e0c-17b0-4381-a0d6-a3715a4dd394.pdf&downloadedFileName=Annexure%20D%20-%20STD%20NOTEBOOK%20-%20Lenovo%20ThinkPad%20T14%20Gen%205.pdf",
-     "format": "pdf",
-     "published": "2026-11-23T17:07:37Z"
-    },
-    {
-     "title": "LAPTOP RFQ TEMPLATE LATEST  Mr Mokwena.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3d1f7581-9c25-4020-aa5a-f14de567b87a.pdf&downloadedFileName=LAPTOP%20RFQ%20TEMPLATE%20LATEST%20%20Mr%20Mokwena.pdf",
-     "format": "pdf",
-     "published": "2026-11-23T17:07:37Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178569",
-   "reference": "RFQ-HO-1851",
-   "title": "MICROSOFT ADVANCE SUPPORT SERVICES (ON AD HOC BASIS) FOR 36 MONTHS",
-   "department": "South African Maritime Safety Authority",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "microsoft"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-17T00:00:00+00:00",
-   "closingDate": "2026-11-30T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ No 1851 Microsoft Advanced Support Services_.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7df321d3-9eaf-467c-b470-c86155573b45.pdf&downloadedFileName=RFQ%20No%201851%20Microsoft%20Advanced%20Support%20Services_.pdf",
-     "format": "pdf",
-     "published": "2026-11-17T16:28:49Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-176628",
-   "reference": "SCMU3-26/27-0011-HO",
-   "title": "SUPPLY AND DELIVERY OF MOBILE COMPUTERS ON WHEELS (NURSE CARTS) FOR EASTERN CAPE DEPARTMENT OF HEALTH FOR A PERIOD OF 36 MONTHS.",
-   "department": "Eastern Cape - Health",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "computers"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-02T00:00:00+00:00",
-   "closingDate": "2026-11-30T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "FINAL SCMU3-2627-0011-HO COMPUTERS ON WHEELS-NURSE CARTS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=46f89c3f-67f1-40b8-a2f1-85776ab1619e.pdf&downloadedFileName=FINAL%20SCMU3-2627-0011-HO%20COMPUTERS%20ON%20WHEELS-NURSE%20CARTS.pdf",
-     "format": "pdf",
-     "published": "2026-11-02T12:48:32Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-176283",
-   "reference": "(RFT02 2026-2027)",
-   "title": "Appointment of a Service Provider for Provision of Microsoft Power Platform Licensing and the Design, Implementation and Support of the FPB Public Engagement and AI Chatbot Platform for Three (3) Years",
-   "department": "Film and Publication Board",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "ai",
-    "microsoft",
-    "microsoft power platform licens",
-    "power platform"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-29T00:00:00+00:00",
-   "closingDate": "2026-11-30T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFT 02 2026_2027  Provision of Microsoft Power Platform Licensing and  Support of the FPB Public Engagement and AI Chatbot Platform for Three (3) Years.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8434b98a-650a-46cb-b378-626ce89e4bd3.pdf&downloadedFileName=RFT%2002%202026_2027%20%20Provision%20of%20Microsoft%20Power%20Platform%20Licensing%20and%20%20Support%20of%20the%20FPB%20Public%20Engagement%20and%20AI%20Chatbot%20Platform%20for%20Three%20%283%29%20Years.pdf",
-     "format": "pdf",
-     "published": "2026-10-29T15:05:56Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-176166",
-   "reference": "BID - 2648S",
-   "title": "BID - 2648S -  VMWARE SOFTWARE LICENCING AND SUPPORT RENEWAL",
-   "department": "City Power – Johannesburg",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "software",
-    "software licenc",
-    "vmware",
-    "vmware software licenc"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-28T00:00:00+00:00",
-   "closingDate": "2026-11-30T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Bid Advert  for bid 2648S.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4785231b-8a5d-488e-ba3c-1f8cb71a0764.pdf&downloadedFileName=Bid%20Advert%20%20for%20bid%202648S.pdf",
-     "format": "pdf",
-     "published": "2026-10-28T16:13:39Z"
-    },
-    {
-     "title": "CP_TSSTAN_230_Rev0_STANDARD FOR VMWARE SOFTWARE LICENSING AND SUPPORT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d592ab3e-a0ed-44db-980c-61af26fe862c.pdf&downloadedFileName=CP_TSSTAN_230_Rev0_STANDARD%20FOR%20VMWARE%20SOFTWARE%20LICENSING%20AND%20SUPPORT.pdf",
-     "format": "pdf",
-     "published": "2026-10-28T16:13:39Z"
-    },
-    {
-     "title": "Bid Document 2648S.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ada21644-27a8-496f-9354-c76038a194f8.pdf&downloadedFileName=Bid%20Document%202648S.pdf",
-     "format": "pdf",
-     "published": "2026-10-28T16:13:39Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180156",
-   "reference": "HO ICT 10374850",
-   "title": "REQUEST FOR QUOTATION\r\nPROVISION OF COMPREHENSIVE BUS AND RAIL TICKETING SYSTEM SUPPORT, MAINTENANCE, ENHANCEMENTS, INTEGRATION, AND UPGRADES FOR A DURATION OF 6 MONTHS",
-   "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-27T00:00:00+00:00",
-   "closingDate": "2026-11-30T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Scope of Work _Ticketing_Enhancements_.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e724ed80-3a57-43c8-a395-4a1234c25e68.docx&downloadedFileName=Scope%20of%20Work%20_Ticketing_Enhancements_.docx",
-     "format": "docx",
-     "published": "2026-11-27T08:56:02Z"
-    },
-    {
-     "title": "SAP Ariba Sourcing User Guide - Supplier Responses E-Tender.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fb121779-fea6-4ba1-bf70-58a6b46006fd.pdf&downloadedFileName=SAP%20Ariba%20Sourcing%20User%20Guide%20-%20Supplier%20Responses%20E-Tender.pdf",
-     "format": "pdf",
-     "published": "2026-11-27T08:56:02Z"
-    },
-    {
-     "title": "Cover Page for 10374850  Updated link.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=da35f027-64a2-4f42-9dff-eb0fe8aa29b3.docx&downloadedFileName=Cover%20Page%20for%2010374850%20%20Updated%20link.docx",
-     "format": "docx",
-     "published": "2026-11-27T08:56:02Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-179937",
-   "reference": "HO/ICT/10375486/11/2026",
-   "title": "PROVISION OF 50 PORTABLE HANDHELD POINT-OF-SALE TICKETING DEVICES WITH EMBEDDED PRASA COMPATIBLE SOFTWARE, PAYMENT, FACILITATOR, AND GATEWAY, INCLUDING SUPPORT AND MAINTENANCE FOR A DURATION OF 6 MONTHS",
-   "department": "Passenger Rail Agency of South Africa",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict",
-    "software"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-25T00:00:00+00:00",
-   "closingDate": "2026-11-30T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "COVER PAGE POS  ICT v3.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5122ff3b-dad7-4c64-ba6a-576bcba09010.docx&downloadedFileName=COVER%20PAGE%20POS%20%20ICT%20v3.docx",
-     "format": "docx",
-     "published": "2026-11-27T10:16:48Z"
-    },
-    {
-     "title": "Scope of work_PoS_Handheld_Devices_RFQ_16N9v v33 Signed. v4.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=aad1e433-b986-4db7-8b5d-926b89d75729.docx&downloadedFileName=Scope%20of%20work_PoS_Handheld_Devices_RFQ_16N9v%20v33%20Signed.%20v4.docx",
-     "format": "docx",
-     "published": "2026-11-27T10:16:48Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177068",
-   "reference": "HO/PGC/ICT/522/09/2026",
-   "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE DESIGN, SUPPLY, INSTALLATION, AND MAINTENANCE OF THE INTELLIGENT OPERATION CENTER AND AI PLATFORM FOR PRASA, AS AND WHEN REQUIRED, FOR A PERIOD OF 36 MONTHS.",
-   "department": "Passenger Rail Agency of South Africa",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "ai",
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-05T00:00:00+00:00",
-   "closingDate": "2026-11-30T12:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "SAP Ariba Sourcing User Guide - Supplier Responses E-Tender.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0b721288-5c5c-4efe-afc1-28f941384163.pdf&downloadedFileName=SAP%20Ariba%20Sourcing%20User%20Guide%20-%20Supplier%20Responses%20E-Tender.pdf",
-     "format": "pdf",
-     "published": "2026-11-05T15:48:38Z"
-    },
-    {
-     "title": "Addendum - 001-2026 IOC and AI Platform v1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=24e8b7f0-0df1-47a6-ad64-3e83688eff25.pdf&downloadedFileName=Addendum%20-%20001-2026%20IOC%20and%20AI%20Platform%20v1.pdf",
-     "format": "pdf",
-     "published": "2026-11-16T13:10:09Z"
-    },
-    {
-     "title": "BID COVER - IOC.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8f7797ea-181d-40bb-8d46-8394502bdbff.docx&downloadedFileName=BID%20COVER%20-%20IOC.docx",
-     "format": "docx",
-     "published": "2026-11-09T11:01:53Z"
-    },
-    {
-     "title": "Scope of works - IOC.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4eec4fd6-5502-4079-9ad6-dacced246441.pdf&downloadedFileName=Scope%20of%20works%20-%20IOC.pdf",
-     "format": "pdf",
-     "published": "2026-11-05T15:49:14Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-176238",
-   "reference": "TS/274/2026",
-   "title": "PROVISION OF ENGINEERING SERVICES FOR RURAL ROADS ASSET MANAGEMENT SYSTEM (RRAMS) WITHIN THE ILEMBE DISTRICT MUNICIPALITY FOR A PERIOD OF THREE (3) YEARS.",
-   "department": "ILembe District Municipality",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-29T00:00:00+00:00",
-   "closingDate": "2026-11-30T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TS-274-2026 BID DOCUMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=94b332cb-93de-42f5-803b-364293c727c6.pdf&downloadedFileName=TS-274-2026%20BID%20DOCUMENT.pdf",
-     "format": "pdf",
-     "published": "2026-10-29T11:50:36Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-176172",
-   "reference": "COR8299/2026/RFP",
-   "title": "Request for Bids for provision of Quality Management System (QMS) for a period of sixty (60) months at Airport Company South Africa Airport",
-   "department": "Airports Company of South Africa",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-28T00:00:00+00:00",
-   "closingDate": "2026-11-30T12:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Addendum 1 Quality Management System_SOW_Detailed.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=84dc09e3-59ce-46d4-b463-1db4912ebd39.pdf&downloadedFileName=Addendum%201%20Quality%20Management%20System_SOW_Detailed.pdf",
-     "format": "pdf",
-     "published": "2026-11-06T10:01:18Z"
-    },
-    {
-     "title": "Tender document for Quality_Management_System - Final1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8ea38f62-7447-4bf3-8c83-2de29cd724b4.pdf&downloadedFileName=Tender%20document%20for%20Quality_Management_System%20-%20Final1.pdf",
-     "format": "pdf",
-     "published": "2026-10-29T16:55:07Z"
-    },
-    {
-     "title": "Annexure B__Service Management and Maintenance_.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1ffb3ec3-922d-4110-ac7f-4036b27becaf.pdf&downloadedFileName=Annexure%20B__Service%20Management%20and%20Maintenance_.pdf",
-     "format": "pdf",
-     "published": "2026-11-06T10:01:19Z"
-    },
-    {
-     "title": "Q&As.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3d9c7d8e-3653-4058-b610-4647c7ff5c58.xlsx&downloadedFileName=Q%26As.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-23T14:58:59Z"
-    },
-    {
-     "title": "Annexure A- ACSA IT Standards Document_.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b026cb01-6ea1-4999-a4b3-6ff6b7f4007b.pdf&downloadedFileName=Annexure%20A-%20ACSA%20IT%20Standards%20Document_.pdf",
-     "format": "pdf",
-     "published": "2026-11-06T10:01:18Z"
-    },
-    {
-     "title": "Addendum 2 G010 011M Web Application Security Standard.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9119b9d2-136b-46bb-af8a-776cd727390d.pdf&downloadedFileName=Addendum%202%20G010%20011M%20Web%20Application%20Security%20Standard.pdf",
-     "format": "pdf",
-     "published": "2026-11-06T10:01:18Z"
-    },
-    {
-     "title": "Addendum 3 TCO Pricing Schedule - QMS.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7059e799-32fb-4cd0-86c2-e5c0410c340d.xlsx&downloadedFileName=Addendum%203%20TCO%20Pricing%20Schedule%20-%20QMS.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-06T10:01:18Z"
-    },
-    {
-     "title": "Annexure C- Pricing Schedule.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=45b56168-9ae4-46b9-bb90-ed7287f83729.pdf&downloadedFileName=Annexure%20C-%20Pricing%20Schedule.pdf",
-     "format": "pdf",
-     "published": "2026-10-28T16:28:21Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175706",
-   "reference": "57 OF 2026",
-   "title": "Supply, delivery, installation and commissioning of server room environmental management system including quarterly support and maintenance plan for the period of three years",
-   "department": "Makhado Local Municipality",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "server",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-26T00:00:00+00:00",
-   "closingDate": "2026-11-30T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Bid no 57 of 2026 server room environmental management system for 3 years.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=54204ae5-2dde-4adc-bd7d-40b02dadc0fe.pdf&downloadedFileName=Bid%20no%2057%20of%202026%20server%20room%20environmental%20management%20system%20for%203%20years.pdf",
-     "format": "pdf",
-     "published": "2026-11-02T10:31:56Z"
-    },
-    {
-     "title": "SOWETAN MAKHADO  26 OCTOBER 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7654564d-75ec-437f-af5a-d4892b2cae59.pdf&downloadedFileName=SOWETAN%20MAKHADO%20%2026%20OCTOBER%202026.pdf",
-     "format": "pdf",
-     "published": "2026-10-26T14:44:48Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177897",
-   "reference": "TCC/2026/08/0103/9785/RFP",
-   "title": "PROVISIONING AND INSTALLATION OF A WEB APPLICATION FIREWALL (WAF) SOLUTION\r\nWITH MAINTENANCE AND SUPPORT FOR FIVE (5) YEARS",
-   "department": "Transnet SOC Ltd",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "firewall",
-    "web application"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-11T00:00:00+00:00",
-   "closingDate": "2026-11-30T16:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Annexure H_Draft Master Agreement Goods and Services.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4a801474-5dfb-4abb-b3bc-0ec7a0a0b90c.pdf&downloadedFileName=Annexure%20H_Draft%20Master%20Agreement%20Goods%20and%20Services.pdf",
-     "format": "pdf",
-     "published": "2026-11-11T21:28:52Z"
-    },
-    {
-     "title": "Briefing Session Presentation for WAF.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=06cc52c1-1bd4-4183-9f56-1dd55c0ee6f8.pdf&downloadedFileName=Briefing%20Session%20Presentation%20for%20WAF.pdf",
-     "format": "pdf",
-     "published": "2026-11-26T12:31:50Z"
-    },
-    {
-     "title": "Annexure J_Non Disclosure Agreement.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1a5a561b-b88f-43a1-af04-2fb28f9e05bb.pdf&downloadedFileName=Annexure%20J_Non%20Disclosure%20Agreement.pdf",
-     "format": "pdf",
-     "published": "2026-11-11T21:28:53Z"
-    },
-    {
-     "title": "Annexure D_Service Level Requirements - WAF.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0671170f-e4fa-45bb-9029-3f0805773def.pdf&downloadedFileName=Annexure%20D_Service%20Level%20Requirements%20-%20WAF.pdf",
-     "format": "pdf",
-     "published": "2026-11-11T21:28:51Z"
-    },
-    {
-     "title": "Annexure M_Pricing Schedule.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=62227301-a899-4129-af44-53011bdfa464.xlsx&downloadedFileName=Annexure%20M_Pricing%20Schedule.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-11T21:28:53Z"
-    },
-    {
-     "title": "RFP for Web Application Firewall.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6d6ef37b-0644-431e-a5ec-83917a2f805a.pdf&downloadedFileName=RFP%20for%20Web%20Application%20Firewall.pdf",
-     "format": "pdf",
-     "published": "2026-11-11T21:28:53Z"
-    },
-    {
-     "title": "Annexure E_Transnet Service Credit Methodology WAF.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3756601b-1044-4014-a4fa-ae0d4053e3eb.pdf&downloadedFileName=Annexure%20E_Transnet%20Service%20Credit%20Methodology%20WAF.pdf",
-     "format": "pdf",
-     "published": "2026-11-11T21:28:51Z"
-    },
-    {
-     "title": "Annexure C_Key Personnel.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0ce10597-ad6f-41f2-9b6a-b8547ebb7721.xlsx&downloadedFileName=Annexure%20C_Key%20Personnel.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-11T21:28:51Z"
-    },
-    {
-     "title": "Annexure K_Transnet General Bid Conditions.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=87744919-06b1-4ccf-8985-bed1f36419ef.pdf&downloadedFileName=Annexure%20K_Transnet%20General%20Bid%20Conditions.pdf",
-     "format": "pdf",
-     "published": "2026-11-11T21:28:53Z"
-    },
-    {
-     "title": "Annexure I_Supplier Integrity Pact.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6fe4b4ef-e16b-46af-9fa5-c4ad6904111a.pdf&downloadedFileName=Annexure%20I_Supplier%20Integrity%20Pact.pdf",
-     "format": "pdf",
-     "published": "2026-11-11T21:28:52Z"
-    },
-    {
-     "title": "Non-compulsory Briefing Session Minutes WAF.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3e42a6db-7e1b-41d6-b41b-c72a43b74c5d.pdf&downloadedFileName=Non-compulsory%20Briefing%20Session%20Minutes%20WAF.pdf",
-     "format": "pdf",
-     "published": "2026-11-26T12:31:51Z"
-    },
-    {
-     "title": "Annexure B_Evaluation Checklist.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7f04994a-b2f9-453e-85ce-cc82619fd55b.xlsx&downloadedFileName=Annexure%20B_Evaluation%20Checklist.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-11T21:28:51Z"
-    },
-    {
-     "title": "Annexure F_Client Reference Explanation_WAF.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6d8703c9-f0f0-4982-8446-d933ab1d4d94.xlsx&downloadedFileName=Annexure%20F_Client%20Reference%20Explanation_WAF.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-11T21:28:52Z"
-    },
-    {
-     "title": "RFP Clarification Questions and Responses WAF v1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d89bd1f1-0895-4b8f-8cfc-dc4ba50b287f.pdf&downloadedFileName=RFP%20Clarification%20Questions%20and%20Responses%20WAF%20v1.pdf",
-     "format": "pdf",
-     "published": "2026-11-26T12:31:51Z"
-    },
-    {
-     "title": "Annexure A_Technical Evaluation Criteria.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=25414ba8-187a-4dcb-b28b-e294d827e5ff.xlsx&downloadedFileName=Annexure%20A_Technical%20Evaluation%20Criteria.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-11T21:28:51Z"
-    },
-    {
-     "title": "Annexure G_Statement of Work WAF.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=71cc2c8b-7f12-4b52-b37b-ff681e8b301d.pdf&downloadedFileName=Annexure%20G_Statement%20of%20Work%20WAF.pdf",
-     "format": "pdf",
-     "published": "2026-11-11T21:28:52Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-177851",
    "reference": "MWP2425CX",
@@ -869,113 +55,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=a39b5b14-3722-4ee8-92ce-6580e5571544.pdf&downloadedFileName=Invitation_MSME%20Workshop%20December%202026%20-%20Corporate%20v1%20%28005%29.pdf",
      "format": "pdf",
      "published": "2026-11-11T15:51:43Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178222",
-   "reference": "E3835CXMWP",
-   "title": "The Provision for the Multimedia software subscription licenses for a period of 5 years",
-   "department": "ESKOM",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "license",
-    "software"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-13T00:00:00+00:00",
-   "closingDate": "2026-12-01T10:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "ANNEXU~1.XLS",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0e79cf0e-a7e1-48d1-a314-1170b2868bf1.XLS&downloadedFileName=ANNEXU~1.XLS",
-     "format": "xls",
-     "published": "2026-11-13T18:54:46Z"
-    },
-    {
-     "title": "Annexure O - Multimedia Pricing Schedule.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8950c96c-e940-4724-96ce-14585a8f441a.xlsx&downloadedFileName=Annexure%20O%20-%20Multimedia%20Pricing%20Schedule.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-13T18:54:46Z"
-    },
-    {
-     "title": "ANNEXU~2.DOC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=690e9a69-bf83-437f-ba58-26bb782c379c.DOC&downloadedFileName=ANNEXU~2.DOC",
-     "format": "doc",
-     "published": "2026-11-13T18:54:46Z"
-    },
-    {
-     "title": "SUPPLI~1.XLS",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6b174d32-0cdd-4f2b-9d34-2f9f008a61a1.XLS&downloadedFileName=SUPPLI~1.XLS",
-     "format": "xls",
-     "published": "2026-11-13T18:54:47Z"
-    },
-    {
-     "title": "Annexure Q - NEC3_PSC.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=98f84394-ec11-4b6f-8490-3d0a50d6126d.docx&downloadedFileName=Annexure%20Q%20-%20NEC3_PSC.docx",
-     "format": "docx",
-     "published": "2026-11-13T18:54:47Z"
-    },
-    {
-     "title": "Annexure P - Multimedia-Cat 4.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=37dcb918-7925-4bd6-8a45-559a069d3a5f.pdf&downloadedFileName=Annexure%20P%20-%20Multimedia-Cat%204.pdf",
-     "format": "pdf",
-     "published": "2026-11-13T18:54:46Z"
-    },
-    {
-     "title": "ANNEXU~4.DOC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=be4c9eaa-c77f-43c1-b3fe-5ab0d168e555.DOC&downloadedFileName=ANNEXU~4.DOC",
-     "format": "doc",
-     "published": "2026-11-13T18:54:46Z"
-    },
-    {
-     "title": "RFP for MultiMedia Software.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a1e262b3-e279-4d78-8079-6480c75049c5.pdf&downloadedFileName=RFP%20for%20MultiMedia%20Software.pdf",
-     "format": "pdf",
-     "published": "2026-11-13T18:54:47Z"
-    },
-    {
-     "title": "Annexure J - Scope of Work.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=30c835fc-4962-4e8e-a6f8-66cca737c840.pdf&downloadedFileName=Annexure%20J%20-%20Scope%20of%20Work.pdf",
-     "format": "pdf",
-     "published": "2026-11-13T18:54:45Z"
-    },
-    {
-     "title": "ANNEXU~1.DOC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=20a24406-68ea-436c-b475-6a110d803a7f.DOC&downloadedFileName=ANNEXU~1.DOC",
-     "format": "doc",
-     "published": "2026-11-13T18:54:46Z"
-    },
-    {
-     "title": "SUPPLI~1.DOC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f8630f29-d297-4a74-a734-9cd851570d65.DOC&downloadedFileName=SUPPLI~1.DOC",
-     "format": "doc",
-     "published": "2026-11-13T18:54:47Z"
-    },
-    {
-     "title": "AN0767~1.DOC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f25750c0-3705-4574-b34f-d1bbe202b5b1.DOC&downloadedFileName=AN0767~1.DOC",
-     "format": "doc",
-     "published": "2026-11-13T18:54:46Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1914,7 +993,7 @@
    "reference": "IDT/ICT-UNIT/27/11/2027",
    "title": "Appointment of a service provider for Microsoft Dynamics GP 2018 R2 support, development and maintenance for 12 months",
    "department": "Independent Development Trust",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -2175,6 +1254,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=cd1344d1-c7b2-478d-9d06-22d33fda750b.pdf&downloadedFileName=Request%20for%20Quotation%20Software%20License%20and%20Support.pdf",
      "format": "pdf",
      "published": "2026-11-26T16:17:58Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-178865",
+   "reference": "RFQ2026/138/6437/NYDA",
+   "title": "Procurement of Annual Licensing Renewal for Microsoft Dynamics GP 2018",
+   "department": "National Youth Development Agency",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "microsoft"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-19T00:00:00+00:00",
+   "closingDate": "2026-12-03T10:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ 138-6437-Microsoft Dynamics GP 2018 30 NOV 26.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=363203d9-be2a-44b4-9952-1369a4597b72.pdf&downloadedFileName=RFQ%20138-6437-Microsoft%20Dynamics%20GP%202018%2030%20NOV%2026.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T09:01:25Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -2515,6 +1634,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180541",
+   "reference": "IDT-HO-IT-30-11-2026",
+   "title": "RFQ FOR THE APPOINTMENT OF A DISASTER RECOVERY EXPERT AND A PROJECT \r\nMANAGEMENT CONSULTING EXPERT",
+   "department": "Independent Development Trust",
+   "category": "Network & Infrastructure",
+   "company": "rtc",
+   "matchedTerms": [
+    "disaster recovery"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-30T00:00:00+00:00",
+   "closingDate": "2026-12-03T12:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ For Appointment of a Disaster Recovery .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=113a8966-6d95-454e-a49c-9ccf946e9159.pdf&downloadedFileName=RFQ%20For%20Appointment%20of%20a%20Disaster%20Recovery%20.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T14:31:26Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-179694",
    "reference": "RFQ 137/2026",
    "title": "SUPPLY AND DELIVERY OF SERVER LICENSES (ONCE-OFF)",
@@ -2607,7 +1766,7 @@
    "reference": "PR10119710",
    "title": "The Road Accident Fund (RAF) wishes to appoint a service provider for the Renewal of CISCO Firewall Licenses, Maintenance and Support for a period of twelve (12) months.",
    "department": "Road Accident Fund",
-   "category": "Network & Infrastructure",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "cisco",
@@ -3084,7 +2243,7 @@
    "reference": "HO/ICT/10376225",
    "title": "REQUEST FOR QUOTATION\r\nAPPOINTMENT OF A SERVICE PROVIDER FOR INDEPENDENT ADVISORY AND ANALYTICAL SERVICES TO DEFINE, QUANTIFY, AND PROTECT VALUE FROM DIGITAL CHANNELS, SAP, AND THE DATA CENTER/PRIVATE CLOUD: INVESTMENT VALUE AND DIGITAL CHANNEL COMMERCIAL MODEL FOR SIX MONTHS",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "cloud",
@@ -3496,6 +2655,161 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-177897",
+   "reference": "TCC/2026/08/0103/9785/RFP",
+   "title": "PROVISIONING AND INSTALLATION OF A WEB APPLICATION FIREWALL (WAF) SOLUTION\r\nWITH MAINTENANCE AND SUPPORT FOR FIVE (5) YEARS",
+   "department": "Transnet SOC Ltd",
+   "category": "Cybersecurity",
+   "company": "rtc",
+   "matchedTerms": [
+    "firewall",
+    "web application"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-11T00:00:00+00:00",
+   "closingDate": "2026-12-04T16:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Annexure H_Draft Master Agreement Goods and Services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4a801474-5dfb-4abb-b3bc-0ec7a0a0b90c.pdf&downloadedFileName=Annexure%20H_Draft%20Master%20Agreement%20Goods%20and%20Services.pdf",
+     "format": "pdf",
+     "published": "2026-11-11T21:28:52Z"
+    },
+    {
+     "title": "Briefing Session Presentation for WAF.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=06cc52c1-1bd4-4183-9f56-1dd55c0ee6f8.pdf&downloadedFileName=Briefing%20Session%20Presentation%20for%20WAF.pdf",
+     "format": "pdf",
+     "published": "2026-11-26T12:31:50Z"
+    },
+    {
+     "title": "Annexure J_Non Disclosure Agreement.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1a5a561b-b88f-43a1-af04-2fb28f9e05bb.pdf&downloadedFileName=Annexure%20J_Non%20Disclosure%20Agreement.pdf",
+     "format": "pdf",
+     "published": "2026-11-11T21:28:53Z"
+    },
+    {
+     "title": "Addendum 1_RFP for Web Application Firewall v2.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5b2b8a39-cb2a-4853-be3d-36081e2be659.pdf&downloadedFileName=Addendum%201_RFP%20for%20Web%20Application%20Firewall%20v2.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T12:26:54Z"
+    },
+    {
+     "title": "Annexure D_Service Level Requirements - WAF.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0671170f-e4fa-45bb-9029-3f0805773def.pdf&downloadedFileName=Annexure%20D_Service%20Level%20Requirements%20-%20WAF.pdf",
+     "format": "pdf",
+     "published": "2026-11-11T21:28:51Z"
+    },
+    {
+     "title": "Annexure M_Pricing Schedule.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=62227301-a899-4129-af44-53011bdfa464.xlsx&downloadedFileName=Annexure%20M_Pricing%20Schedule.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-11T21:28:53Z"
+    },
+    {
+     "title": "RFP for Web Application Firewall.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6d6ef37b-0644-431e-a5ec-83917a2f805a.pdf&downloadedFileName=RFP%20for%20Web%20Application%20Firewall.pdf",
+     "format": "pdf",
+     "published": "2026-11-11T21:28:53Z"
+    },
+    {
+     "title": "Addendum_Annexure G_Statement of Work.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b4e094cc-6d48-4f1d-9e3d-8581f027f9aa.pdf&downloadedFileName=Addendum_Annexure%20G_Statement%20of%20Work.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T12:26:54Z"
+    },
+    {
+     "title": "Addendum_Annexure F_Client Reference Explanation_WAF.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=74b12e0a-67a1-4c4b-b972-a732447ff6fd.xlsx&downloadedFileName=Addendum_Annexure%20F_Client%20Reference%20Explanation_WAF.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-30T12:26:54Z"
+    },
+    {
+     "title": "Annexure E_Transnet Service Credit Methodology WAF.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3756601b-1044-4014-a4fa-ae0d4053e3eb.pdf&downloadedFileName=Annexure%20E_Transnet%20Service%20Credit%20Methodology%20WAF.pdf",
+     "format": "pdf",
+     "published": "2026-11-11T21:28:51Z"
+    },
+    {
+     "title": "Annexure L_Supplier Declaration Form.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=93a12db8-e2b7-4e3e-a10c-aebe5e3ba690.pdf&downloadedFileName=Annexure%20L_Supplier%20Declaration%20Form.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T12:26:54Z"
+    },
+    {
+     "title": "Annexure C_Key Personnel.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0ce10597-ad6f-41f2-9b6a-b8547ebb7721.xlsx&downloadedFileName=Annexure%20C_Key%20Personnel.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-11T21:28:51Z"
+    },
+    {
+     "title": "Annexure K_Transnet General Bid Conditions.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=87744919-06b1-4ccf-8985-bed1f36419ef.pdf&downloadedFileName=Annexure%20K_Transnet%20General%20Bid%20Conditions.pdf",
+     "format": "pdf",
+     "published": "2026-11-11T21:28:53Z"
+    },
+    {
+     "title": "Annexure I_Supplier Integrity Pact.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6fe4b4ef-e16b-46af-9fa5-c4ad6904111a.pdf&downloadedFileName=Annexure%20I_Supplier%20Integrity%20Pact.pdf",
+     "format": "pdf",
+     "published": "2026-11-11T21:28:52Z"
+    },
+    {
+     "title": "Non-compulsory Briefing Session Minutes WAF.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3e42a6db-7e1b-41d6-b41b-c72a43b74c5d.pdf&downloadedFileName=Non-compulsory%20Briefing%20Session%20Minutes%20WAF.pdf",
+     "format": "pdf",
+     "published": "2026-11-26T12:31:51Z"
+    },
+    {
+     "title": "Annexure B_Evaluation Checklist.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7f04994a-b2f9-453e-85ce-cc82619fd55b.xlsx&downloadedFileName=Annexure%20B_Evaluation%20Checklist.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-11T21:28:51Z"
+    },
+    {
+     "title": "Annexure F_Client Reference Explanation_WAF.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6d8703c9-f0f0-4982-8446-d933ab1d4d94.xlsx&downloadedFileName=Annexure%20F_Client%20Reference%20Explanation_WAF.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-11T21:28:52Z"
+    },
+    {
+     "title": "RFP Clarification Questions and Responses WAF v1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d89bd1f1-0895-4b8f-8cfc-dc4ba50b287f.pdf&downloadedFileName=RFP%20Clarification%20Questions%20and%20Responses%20WAF%20v1.pdf",
+     "format": "pdf",
+     "published": "2026-11-26T12:31:51Z"
+    },
+    {
+     "title": "Annexure A_Technical Evaluation Criteria.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=25414ba8-187a-4dcb-b28b-e294d827e5ff.xlsx&downloadedFileName=Annexure%20A_Technical%20Evaluation%20Criteria.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-11T21:28:51Z"
+    },
+    {
+     "title": "Annexure G_Statement of Work WAF.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=71cc2c8b-7f12-4b52-b37b-ff681e8b301d.pdf&downloadedFileName=Annexure%20G_Statement%20of%20Work%20WAF.pdf",
+     "format": "pdf",
+     "published": "2026-11-11T21:28:52Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-179740",
    "reference": "E2667DXGPvalidity",
    "title": "TENDER VALIDITY EXTENSION for The Installation and maintenance of Fibre Optic Cables for Gauteng Cluster for the\r\nperiod of 5 years on an as and when required basis.",
@@ -3572,6 +2886,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=efe4574a-52be-42af-9c7f-bdf4ddc21d09.pdf&downloadedFileName=RFQ%20FOR%20THE%20SUPPLY%20%26%20DELIVERY%20OF%20THE%20%20ICT%20COMPONENTS%20IN%20THE%20METRORAIL%20GAUTENG%20REGION..pdf",
      "format": "pdf",
      "published": "2026-11-26T10:27:32Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180533",
+   "reference": "RFQ/MICT/95/2026",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER TO REVIEW THE OCCUPATIONAL CERTIFICATE: TELECOMMUNICATIONS SPECIALIST",
+   "department": "Media, Information and Communication Technologies Sector Education and training Authority (MICT SETA)",
+   "category": "Telecoms & Unified Comms",
+   "company": "rtc",
+   "matchedTerms": [
+    "telecommunication"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-30T00:00:00+00:00",
+   "closingDate": "2026-12-07T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ-DOCUMENT-MICT-95-2026- TELECOMMUNICATIONS SPECIALIST .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4517a201-f283-457f-bad5-63ece8685b37.pdf&downloadedFileName=RFQ-DOCUMENT-MICT-95-2026-%20TELECOMMUNICATIONS%20SPECIALIST%20.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T13:45:34Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4199,6 +3553,92 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180558",
+   "reference": "RFQ/521/2026",
+   "title": "WEBSITE ,DEVELOPMENT ,HOSTING,  SUPPORT AND MAINTENANCE FOR A PERIOD OF THREE YEARS .",
+   "department": "Transport",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "hosting",
+    "website"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-30T00:00:00+00:00",
+   "closingDate": "2026-12-08T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ 521.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=421d00f1-667c-404e-a8f8-ff511d650cca.pdf&downloadedFileName=RFQ%20521.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T15:17:22Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180575",
+   "reference": "RFQ/522/2026",
+   "title": "SUPPLY OF 365 MICROSOFT LICENCES ,CLOUD HOSTING AND MANGED HOSTING SYTEM.",
+   "department": "Transport",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "cloud",
+    "cloud hosting",
+    "hosting",
+    "licence",
+    "microsoft",
+    "microsoft licenc"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-30T00:00:00+00:00",
+   "closingDate": "2026-12-08T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ 522.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=93cdec94-e09b-4661-9751-82bd9fcd5ed7.pdf&downloadedFileName=RFQ%20522.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T15:58:07Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-178274",
    "reference": "NRCS 009-2026/2027",
    "title": "APPOINTMENT OF A REPUTABLE SERVICE PROVIDER TO SUPPLY AND DELIVER 100 LAPTOPS (INCLUDING MOUSE AND LAPTOP BAGS) TO THE NRCS PRETORIA OFFICES (NRCS 009-2026/2027)",
@@ -4338,6 +3778,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=daac9a56-0dc3-44ff-a6c0-8f49ef80542a.xlsx&downloadedFileName=RFB%203310-2026%20Price%20response.xlsx",
      "format": "xlsx",
      "published": "2026-11-16T16:27:48Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-177468",
+   "reference": "DG505/04/08/2026",
+   "title": "REQUEST FOR PROPOSAL FOR THE SUPPLY, DELIVERY, INSTALLATION,\r\nCONFIGURATION, COMMISSIONING, TESTING, SUPPORT AND MAINTENANCE OF SEVEN\r\n(7) ENTERPRISE-CLASS SERVERS.",
+   "department": "DENEL (Pty) Ltd",
+   "category": "Network & Infrastructure",
+   "company": "rtc",
+   "matchedTerms": [
+    "server"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-10T00:00:00+00:00",
+   "closingDate": "2026-12-08T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Denel Servers tender document.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f6dd8c5b-4a8d-4374-8412-815c83e47693.pdf&downloadedFileName=Denel%20Servers%20tender%20document.pdf",
+     "format": "pdf",
+     "published": "2026-11-09T14:41:08Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4785,6 +4265,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180482",
+   "reference": "Tender 117/2026",
+   "title": "SUPPLY AND DELIVERY OF 70 LAPTOPS AND BAGS FOR JB MARKS LOCAL MUNICIPALITY",
+   "department": "JB Marks Local Municipality",
+   "category": "End-User Computing",
+   "company": "rtc",
+   "matchedTerms": [
+    "laptop"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-30T00:00:00+00:00",
+   "closingDate": "2026-12-10T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "goods",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "TENDER DOCUMENT FOR 70 LAPTOPS AND BAGS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e427d73b-4dc4-4de6-8350-cac2e199c602.pdf&downloadedFileName=TENDER%20DOCUMENT%20FOR%2070%20LAPTOPS%20AND%20BAGS.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T10:03:20Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-179762",
    "reference": "LIM473/laptop-councilors/26/27/27",
    "title": "Supply and delivery of laptops for new municipal councilors for Makhuduthamaga Local Municipality.",
@@ -4917,7 +4437,7 @@
    "reference": "RFT111/11/2025/26",
    "title": "Appointment of a systems integrator and turnkey service provider for ICT Infrastructure modernization, managed ICT hardware, software consumable and peripherals on an outright purchase or as service basis.",
    "department": "Madibeng Local Municipality",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -6698,7 +6218,7 @@
    "reference": "EDUMT05/2026/27 - ReAdvertisement",
    "title": "RE-ADVERTISEMENT OF THE PROVISION, CONFIRGURATION,IMPLEMENTATION AND SUPPORT OF A DISASTER RECOVERY CLOUD BACKUP SOLUTION FOR A PERIOD OF THIRTY SIX (36) MONTHS",
    "department": "eDumbe Local Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Cloud Services",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -7309,6 +6829,54 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180509",
+   "reference": "ZNT 10-26-27",
+   "title": "SITA accredited bidders listed on the RFB 740 transversal are invited to bid for the supply and delivery of 27 Desktops computers and 23 Laptops as per the attached specification for the Department of Public Works & Infrastructure, Oliver Tambo house Head Office, 191 Prince Alfred Street Pietermaritzburg 3200.",
+   "department": "Kwazulu Natal - Public Works (Head Office)",
+   "category": "End-User Computing",
+   "company": "rtc",
+   "matchedTerms": [
+    "computers",
+    "desktop",
+    "laptop"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-30T00:00:00+00:00",
+   "closingDate": "2027-01-11T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "goods",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Tender document znt 10-26-27.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6365ce7d-2b77-4ef0-b808-688a4e42aade.pdf&downloadedFileName=Tender%20document%20znt%2010-26-27.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T12:04:21Z"
+    },
+    {
+     "title": "ZNT 10-26-27 - Advert.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bdc8fd34-a2d0-44ff-b260-f8bd3d8f9cf8.pdf&downloadedFileName=ZNT%2010-26-27%20-%20Advert.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T12:04:21Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-179063",
    "reference": "ICT06/PSETA/11/2026",
    "title": "THE APPOINTMENT OF A SERVICE PROVIDER TO CUSTOMIZE, SUPPORT, AND MAINTAIN THE MICROSOFT DYNAMICS 365 ENTERPRISE RESOURCE PLANNING FOR THE PERIOD ENDING 31 MARCH 2030, NOT EXCEEDING THIRTY-EIGHT (38) MONTHS",
@@ -7436,7 +7004,7 @@
    "reference": "UMN 03/2026-27",
    "title": "Appointment of a Service Provider for the procurement, installation and commissioning of enterprise servers, disaster recovery infrastructure, cloud backup solution, active directory monitoring tool, server monitoring tool, and Veeam backup & replication services for uMngeni local municipality for a period of 36 Months",
    "department": "Umngeni Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Cloud Services",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -7472,6 +7040,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=2d171ff8-9486-4118-9fdd-3759121ca836.pdf&downloadedFileName=UMN03-2026-2027%20Appointment%20of%20a%20service%20provider%20to%20supply%20and%20delivery%20of%20servers%20and%20tool%20monitoring%20as%20at%2018%20November%202026.%20final.pdf",
      "format": "pdf",
      "published": "2026-11-18T15:15:38Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180593",
+   "reference": "TP/2026/10/0190/12560/RFP",
+   "title": "FOR THE SUPPLY OF DRONE SURVEY EQUIPMENT, SURVEY BASED SOLUTION, RELATED SOFTWARE, MAINTENANCE CONTRACT AND TRAINING TO TRANSNET SOC LTD REG.NO.1990/000900/30) OPERATING AS TRANSNET PROPERTY IN THE NORTHERN REGION.",
+   "department": "Transnet SOC Ltd",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "software"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-30T00:00:00+00:00",
+   "closingDate": "2027-01-11T15:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "TP 2026 10 0190 12560 RFP - Drone Survey Equipment.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=67f24663-9914-4ca6-97df-b29fe2ad5c0c.pdf&downloadedFileName=TP%202026%2010%200190%2012560%20RFP%20-%20Drone%20Survey%20Equipment.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T17:01:24Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8224,6 +7832,53 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180497",
+   "reference": "COJ/EISD01/26-27",
+   "title": "Appointment of a Service provider to Drill, install and Commission\r\nof Groundwater Monitoring Network System across the City of\r\nJohannesburg for a Period not exceeding one Year.",
+   "department": "City Council of Johannesburg",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "network",
+    "system"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-27T00:00:00+00:00",
+   "closingDate": "2027-01-20T10:30:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "COJ-EISD01-26-27 TENDER DOCUMENT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f45e9ba9-3153-4378-8371-1437441126b2.pdf&downloadedFileName=COJ-EISD01-26-27%20TENDER%20DOCUMENT.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T11:16:59Z"
+    },
+    {
+     "title": "COJ-EISD01-26-27 ADVERT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=004b06f0-750c-49e6-9232-fdb594dbed62.pdf&downloadedFileName=COJ-EISD01-26-27%20ADVERT.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T11:16:58Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180065",
    "reference": "IUCMA/004/LAPTOPS/2026",
    "title": "SUPPLY AND DELIVERY OF LAPTOPS AND MONITORS (INCLUDING ACCESSORIES)",
@@ -8563,6 +8218,12 @@
     "note": ""
    },
    "documents": [
+    {
+     "title": "Q and A Register - EDRMS - 30 November 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8c6f8d87-660d-43d5-a7ad-8a72c03d3a5d.pdf&downloadedFileName=Q%20and%20A%20Register%20-%20EDRMS%20-%2030%20November%202026.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T10:05:08Z"
+    },
     {
      "title": "Volume 1A - EDRMS.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=3ca1cc16-75b6-4075-be97-de45b579df39.pdf&downloadedFileName=Volume%201A%20-%20EDRMS.pdf",
