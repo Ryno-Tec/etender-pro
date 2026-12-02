@@ -1,1558 +1,21 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-01T07:28:33.651019+00:00",
+ "generatedAt": "2026-12-02T08:35:36.503523+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-10-14",
- "releasesScanned": 3937,
- "uniqueTenders": 3987,
- "count": 300,
+ "coveredFrom": "2026-11-27",
+ "releasesScanned": 452,
+ "uniqueTenders": 472,
+ "count": 289,
  "categories": {
-  "Facilities Maintenance": 172,
-  "Agriculture": 28,
   "Supply & Consumables": 70,
-  "Grounds & Landscaping": 30
+  "Facilities Maintenance": 162,
+  "Agriculture": 37,
+  "Grounds & Landscaping": 20
  },
  "onlineBriefings": 0,
- "carriedOver": 0,
+ "carriedOver": 215,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-180600",
-   "reference": "E1600DXMPext",
-   "title": "The establishment of 12 panel of contractors for the \r\nconstruction and dismantling of HV distribution lines \r\nwithin the Mpumalanga Area, for voltages ranging \r\nfrom 44kV up to and including 132kV, on an “as and \r\nwhen” required basis.\r\nThe panel will include refurbishment, strengthening \r\nand direct customer project",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "refurbish",
-    "tractors"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-30T00:00:00+00:00",
-   "closingDate": "2026-12-01T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Letter to Extend validity period by suppliers for HV Line E1600DXMP.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9ca3c30b-e54f-45a7-9964-0625c24a9a54.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20by%20suppliers%20for%20HV%20Line%20E1600DXMP.pdf",
-     "format": "pdf",
-     "published": "2026-11-30T19:06:14Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-179576",
-   "reference": "E2428GXMPMAT001",
-   "title": "Cancellation - Refurbishment of coal Plant chutes, rotary feeders, and tripper cars at Matla\r\nPower Station for a period of five (05) years.",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "refurbish"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-24T00:00:00+00:00",
-   "closingDate": "2026-12-01T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Gx Tender Cancellation Report - Coal plant chutes.final.fin.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a2d008b4-a2b5-4432-a95b-cf172e33a39b.pdf&downloadedFileName=Gx%20Tender%20Cancellation%20Report%20-%20Coal%20plant%20chutes.final.fin.pdf",
-     "format": "pdf",
-     "published": "2026-11-24T09:28:34Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-179641",
-   "reference": "36141A/GRNP/2026-27",
-   "title": "SUPPLY, DELIVERY, AND MAINTENANCE OF RADIO COMMUNICATION INFRASTRUCTURE AT THE WILDERNESS SECTION OF THE GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF FIVE YEARS",
-   "department": "South African National Parks",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "garden",
-    "maintenance"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-24T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ document - radio communication.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c1af0b3b-9ecd-4359-88cb-f9c38c8d2ae9.pdf&downloadedFileName=RFQ%20document%20-%20radio%20communication.pdf",
-     "format": "pdf",
-     "published": "2026-11-24T13:09:50Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178290",
-   "reference": "COM140/2026",
-   "title": "APPOINTMENT OF A CONTRACTOR FOR THE CONSTRUCTION AND INSTALLATION OF FENCING AT A FARM IN NUMBI VILLAGE, WARD 39, WITHIN THE CITY OF MBOMBELA",
-   "department": "Mbombela Local Municipality",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "farm",
-    "fencing",
-    "tractor"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-17T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "com140-2026 APPOINTMENT OF A CONTRACTOR FOR THE CONSTRUCTION AND INSTALLATION OF PERIMITER FENCING. advert - Copy.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5ff16c0e-856c-4a08-bdd5-11a7963eeda4.pdf&downloadedFileName=com140-2026%20APPOINTMENT%20OF%20A%20CONTRACTOR%20FOR%20THE%20CONSTRUCTION%20AND%20INSTALLATION%20OF%20PERIMITER%20FENCING.%20advert%20-%20Copy.pdf",
-     "format": "pdf",
-     "published": "2026-11-16T10:07:19Z"
-    },
-    {
-     "title": "COM140-2026 APPOINTMENT OF A CONTRACTOR FOR THE CONSTRUCTION AND INSTALLATION OF PERIMITER FENCING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c974eed1-65f3-45a8-8751-401af32bb715.pdf&downloadedFileName=COM140-2026%20APPOINTMENT%20OF%20A%20CONTRACTOR%20FOR%20THE%20CONSTRUCTION%20AND%20INSTALLATION%20OF%20PERIMITER%20FENCING.pdf",
-     "format": "pdf",
-     "published": "2026-11-16T10:07:19Z"
-    },
-    {
-     "title": "General-Conditions-of-Contract-2010.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=37cb8a35-9932-4562-9c36-9fbb0757361b.pdf&downloadedFileName=General-Conditions-of-Contract-2010.pdf",
-     "format": "pdf",
-     "published": "2026-11-16T10:07:20Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178557",
-   "reference": "PSB26/002",
-   "title": "KROONSTAD POLICE STATION: REPAIRS AND RENOVATIONS OF ALL BUILDINGS AND RELATED SERVICES: MECHANICAL ENGINEERING SERVICES",
-   "department": "Public Works",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "buildings",
-    "renovat",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-17T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "PSB26-002 Kroonstad Police Repairs and renovations of all buildings and related services Mechanical Engineering Services.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f766bb64-8aa1-4113-be2d-59eaf59c8ca9.pdf&downloadedFileName=PSB26-002%20Kroonstad%20Police%20Repairs%20and%20renovations%20of%20all%20buildings%20and%20related%20services%20Mechanical%20Engineering%20Services.pdf",
-     "format": "pdf",
-     "published": "2026-11-17T16:05:58Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177483",
-   "reference": "DARD28/2026",
-   "title": "Appointment of a Service Provider for the \r\n   Construction of Kopanang Sheep Shearing Shed Including Handling Facilities at Greater Kokstad  \r\n   Local Office Under Harry Gwala District Municipality",
-   "department": "Kwazulu Natal - Department of Agriculture and Rural Develeopment",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "sheep"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-09T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "DARD 28.2026_ final.doc",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=83f47c62-e167-4068-85b9-bdbe3342cfe8.doc&downloadedFileName=DARD%2028.2026_%20final.doc",
-     "format": "doc",
-     "published": "2026-11-09T15:18:24Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177134",
-   "reference": "20/2026/2027",
-   "title": "SUPPLY AND DELIVERY OF SECURITY GUARD UNIFORMS.",
-   "department": "Thulamela Local Municipality",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "uniforms"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-06T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "ERRATUM NO.1 - BID NO 20 2026 2027 SUPPLY AND DELIVERY OF SECURITY GUARD UNIFORMS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a7f8e311-4f5d-4d87-98c9-40db7b525617.pdf&downloadedFileName=ERRATUM%20NO.1%20-%20BID%20NO%2020%202026%202027%20SUPPLY%20AND%20DELIVERY%20OF%20SECURITY%20GUARD%20UNIFORMS.pdf",
-     "format": "pdf",
-     "published": "2026-11-20T09:58:51Z"
-    },
-    {
-     "title": "SUPPLY AND DELIVERY OF SECURITY GUARD UNIFORMS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2ebadf92-03f0-47d1-8d0c-57269aa570f5.pdf&downloadedFileName=SUPPLY%20AND%20DELIVERY%20OF%20SECURITY%20GUARD%20UNIFORMS.pdf",
-     "format": "pdf",
-     "published": "2026-11-06T08:53:39Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177201",
-   "reference": "GQET-26/27-023",
-   "title": "GQEBERHA COASTAL AREA: PREVENTATIVE MAINTENANCE, SERVICING AND REPAIRS OF FIRE PROTECTION AND DETECTION SYSTEMS IN STATE OWNED BUILDINGS FOR A PERIOD OF 36 MONTHS.",
-   "department": "Public Works",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "buildings",
-    "maintenance",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-06T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Coastal  Area.Fire Protection and Detection Systems (GQET-26.27-023).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9d08e932-44a0-40c0-a4dc-eec91465ae8d.pdf&downloadedFileName=Coastal%20%20Area.Fire%20Protection%20and%20Detection%20Systems%20%28GQET-26.27-023%29.pdf",
-     "format": "pdf",
-     "published": "2026-11-06T12:15:48Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177204",
-   "reference": "GQET-26/27-024",
-   "title": "QUEENSTOWN AREA: PREVENTATIVE MAINTENANCE, SERVICING AND REPAIRS OF FIRE PROTECTION AND DETECTION SYSTEMS IN STATE OWNED BUILDINGS FOR A PERIOD OF 36 MONTHS.",
-   "department": "Public Works",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "buildings",
-    "maintenance",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-06T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Queenstown  Area, Fire Protection and Detection Systems (GQET-26.27-024).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1eab9668-add6-46a6-98bd-d06181e5f9de.pdf&downloadedFileName=Queenstown%20%20Area%2C%20Fire%20Protection%20and%20Detection%20Systems%20%28GQET-26.27-024%29.pdf",
-     "format": "pdf",
-     "published": "2026-11-06T12:22:16Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177205",
-   "reference": "GQET-26/27-025",
-   "title": "KAROO AREA: PREVENTATIVE MAINTENANCE, SERVICING AND REPAIRS OF FIRE PROTECTION AND DETECTION SYSTEMS IN STATE OWNED BUILDINGS FOR A PERIOD OF 36 MONTHS.",
-   "department": "Public Works",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "buildings",
-    "maintenance",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-06T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Karoo Area, Fire Protection and Detection Systems (GQEQ-26.27-025).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b9dc8951-2e13-40aa-91c3-b164e972ae0a.pdf&downloadedFileName=Karoo%20Area%2C%20Fire%20Protection%20and%20Detection%20Systems%20%28GQEQ-26.27-025%29.pdf",
-     "format": "pdf",
-     "published": "2026-11-06T12:26:47Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177237",
-   "reference": "GQET-26/27-020",
-   "title": "GQEBERHA (PORT ELIZABETH) AND SURROUNDINGS: 36 MONTHS TERM CONTRACT FOR HOT WATER SYSTEMS MAINTENANCE, REPAIRS AND SERVICE.",
-   "department": "Public Works",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-06T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Port Elizabeth and Surrounding Area hot water Systems (GQET-26.27-020) RR.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fccdefd8-93c2-4ff4-8ee0-4684b0adb7c8.pdf&downloadedFileName=Port%20Elizabeth%20and%20Surrounding%20Area%20hot%20water%20Systems%20%28GQET-26.27-020%29%20RR.pdf",
-     "format": "pdf",
-     "published": "2026-11-09T07:37:59Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177239",
-   "reference": "GQET-26/27-021",
-   "title": "EAST LONDON AND SURROUNDINGS: 36 MONTHS TERM CONTRACT FOR HOT WATER SYSTEMS MAINTENANCE, REPAIRS AND SERVICE.",
-   "department": "Public Works",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-06T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "East London and surrounding areas Hot Water Systems (GQET-26.27-021) RR.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ef11682a-d7dc-4673-afcd-213a30326d9c.pdf&downloadedFileName=East%20London%20and%20surrounding%20areas%20Hot%20Water%20Systems%20%28GQET-26.27-021%29%20RR.pdf",
-     "format": "pdf",
-     "published": "2026-11-09T07:41:40Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177258",
-   "reference": "GQET-26/27-022",
-   "title": "QUEENSTOWN AND SURROUNDINGS: 36 MONTHS TERM CONTRACT FOR HOT WATER SYSTEMS MAINTENANCE, REPAIRS AND SERVICE.",
-   "department": "Public Works",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-06T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Queenstown and Surrounding Areas hot water systems (GQET-26.27-022) RR.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f4c18d50-caa0-423c-8c02-083634962dca.pdf&downloadedFileName=Queenstown%20and%20Surrounding%20Areas%20hot%20water%20systems%20%28GQET-26.27-022%29%20RR.pdf",
-     "format": "pdf",
-     "published": "2026-11-09T07:42:38Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177019",
-   "reference": "RR69088/26-27",
-   "title": "Appointment of a service provider to repair and carry out localized asbestos roof encapsulation of buildings",
-   "department": "ARMSCOR",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "buildings",
-    "repair"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-05T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RR69088-26_27 (Asbestos roof repair).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=063668c6-c315-4f6c-990c-7e8d9f460b5b.pdf&downloadedFileName=RR69088-26_27%20%28Asbestos%20roof%20repair%29.pdf",
-     "format": "pdf",
-     "published": "2026-11-05T14:18:19Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-176698",
-   "reference": "ACDP 26/10",
-   "title": "PROVISION OF MECHANISATION SERVICES FOR LIMPOPO DEPARTMENT OF AGRICULTURE AND RURAL DEVELOPMENT FOR 36 MONTHS",
-   "department": "Limpopo - Agriculture",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "agricultur",
-    "mechanisation"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-02T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER DOCUMENT ACDP 26 10._.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7aa8160e-5be5-47cb-9f1a-28cd7b626c77.pdf&downloadedFileName=TENDER%20DOCUMENT%20ACDP%2026%2010._.pdf",
-     "format": "pdf",
-     "published": "2026-11-02T15:58:21Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-176372",
-   "reference": "ADAB 03/2026",
-   "title": "Contracting of a service provider to undertake office cleaning services at Agribusiness Development Agency (ADA) Makhathini Irrigation Scheme, Jozini for a period of thirty -six (36) months.",
-   "department": "Kwa-Zulu Natal - Agri-Business Development Agency",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "cleaning services",
-    "irrigation"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-30T00:00:00+00:00",
-   "closingDate": "2026-12-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Bid Document ADAB 03.2026 Cleaning Services Jozini 03.11.2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6e0be07c-f3a3-40e6-bdac-61ca1261eba4.pdf&downloadedFileName=Bid%20Document%20ADAB%2003.2026%20Cleaning%20Services%20Jozini%2003.11.2026.pdf",
-     "format": "pdf",
-     "published": "2026-11-05T09:14:43Z"
-    },
-    {
-     "title": "Invitation to bid 30 October 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4003e058-5108-46bc-b763-82418f469304.pdf&downloadedFileName=Invitation%20to%20bid%2030%20October%202026.pdf",
-     "format": "pdf",
-     "published": "2026-10-30T10:12:48Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180611",
-   "reference": "E1951DXLP 3rd Tender validity",
-   "title": "Maintenance and repairs of various substation buildings in Limlanga Cluster on an “as and when” required basis for the period of 5 years.",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "buildings",
-    "maintenance",
-    "maintenance and repairs",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-30T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "3rd Letter to Extend validity period by suppliers for Substation -30 Nov-30 March 2027.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9562dbac-0c2b-4e6e-b11a-4269f2cb4ed9.pdf&downloadedFileName=3rd%20Letter%20to%20Extend%20validity%20period%20by%20suppliers%20for%20Substation%20-30%20Nov-30%20March%202027.pdf",
-     "format": "pdf",
-     "published": "2026-11-30T22:40:51Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180170",
-   "reference": "RFQNo1 27-11-2026",
-   "title": "Appointment of a panel of 5 plumbing service providers to provide plumbing maintenance, repairs and related services to the National Arts Council on an As-and-When-\r\nrequired basis for a period of 2 years.",
-   "department": "National Arts Council of South Africa",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "plumbing",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ No1 27-11-2026 Appointment of a panel of 5 plumbing service providers to provide plumbing maintenance, repairs and related services to the NAC.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5faf1de8-23c8-49ba-aca5-d8275618d8ed.pdf&downloadedFileName=RFQ%20No1%2027-11-2026%20Appointment%20of%20a%20panel%20of%205%20plumbing%20service%20providers%20to%20provide%20plumbing%20maintenance%2C%20repairs%20and%20related%20services%20to%20the%20NAC.pdf",
-     "format": "pdf",
-     "published": "2026-11-27T10:24:30Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-179168",
-   "reference": "SCM/MLM/53/26-27",
-   "title": "SUPPLY AND DELIVERY OF SEEDLINGS FOR TIYEKA AGRICULTURAL CO-OPERATIVE AND BMX AGRICULTURAL CO-OPERATIVE",
-   "department": "Mnquma Local Municipality",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "agricultur",
-    "seedlings"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-20T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "AD-SEEDLINGS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3011495a-d634-45a0-a77d-183df9deaa05.pdf&downloadedFileName=AD-SEEDLINGS.pdf",
-     "format": "pdf",
-     "published": "2026-11-20T14:22:12Z"
-    },
-    {
-     "title": "Bid Doc- Seedlings for Two Co-ops.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6900a6f7-00c5-4c17-85ca-b2ac2804bdd8.pdf&downloadedFileName=Bid%20Doc-%20Seedlings%20for%20Two%20Co-ops.pdf",
-     "format": "pdf",
-     "published": "2026-11-20T14:23:34Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178596",
-   "reference": "SGR/AS-AND-WHEN-GEN-BUILDING-MAINT/01/11/2026)",
-   "title": "APPOINT A CONTRACTOR FOR AS AND WHN GENERAL BUILDING MAINTENANCE OF SOUTH GAUTENG REGION FOR A PERIOD OF 24 MONTHS(RE-ADVERT)",
-   "department": "Passenger Rail Agency of South Africa",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "building",
-    "building maintenance",
-    "maintenance",
-    "tractor"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-17T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Specification_As and When General Building SGR -  2026 Updated doc.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c2d0ac55-acbf-4582-a199-45c795ef7f10.pdf&downloadedFileName=Specification_As%20and%20When%20General%20Building%20SGR%20-%20%202026%20Updated%20doc.pdf",
-     "format": "pdf",
-     "published": "2026-11-17T22:14:09Z"
-    },
-    {
-     "title": "36.2. Master RFQ AS AND WHEN GEN BUILDING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0fe250d1-b294-4060-9e88-ab6e4ec32583.pdf&downloadedFileName=36.2.%20Master%20RFQ%20AS%20AND%20WHEN%20GEN%20BUILDING.pdf",
-     "format": "pdf",
-     "published": "2026-11-17T22:13:22Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178346",
-   "reference": "RFQ74959",
-   "title": "Maintenance of General Building",
-   "department": "Airports Company of South Africa",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "building",
-    "maintenance"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-16T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ 74959 MAINTENANCE OF GENERAL BUILDING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=75a8160b-c700-43a2-95ab-41482ca50e96.pdf&downloadedFileName=RFQ%2074959%20MAINTENANCE%20OF%20GENERAL%20BUILDING.pdf",
-     "format": "pdf",
-     "published": "2026-11-16T13:43:04Z"
-    },
-    {
-     "title": "NEC Contract General Building Services.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1d2bb50a-e77c-4009-b242-4df770d48767.pdf&downloadedFileName=NEC%20Contract%20General%20Building%20Services.pdf",
-     "format": "pdf",
-     "published": "2026-11-16T13:43:04Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177622",
-   "reference": "TENDER MN64/2026-MN65/2026-MN66/2026-MN67/2026",
-   "title": "ERRATUM ADVERT\r\n1.\tTENDER MN 64/2026 ZONE 7.2 WARD 11THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.\r\n\r\n2.\tTENDER MN 65/2026 ZONE 12.3 WARD 16THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.\r\n\r\n3.\tTENDER MN 66-2026 ZONE 5 WARDS 7,8 & 9THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.\r\n\r\n4.\tTENDER MN 67/2026 ZONE 3 WARDS 4,6 & 21 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-10T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Erratum - Grass Cutting- Tender clarification change of date.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=16ef4f0e-be33-4282-9ca1-98a5e227c225.pdf&downloadedFileName=Erratum%20-%20Grass%20Cutting-%20Tender%20clarification%20change%20of%20date.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T13:31:54Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177627",
-   "reference": "TENDER MN68/2026-MN69/2026-MN81/2026-MN82/2026",
-   "title": "ERRATUM ADVERT\r\n\r\n1.\tTENDER MN 68/2026 ZONE 13.1 WARD 17 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.\r\n\r\n2.\tTENDER MN 69/2026 ZONE 7 WARD 11THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.\r\n\r\n3.\tTENDER MN 81/2026 ZONE 15.2 WARD 19 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.\r\n\r\n4.\tTENDER MN 82/2026 ZONE 3 WARDS 6 & 30 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-10T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Erratum - Grass Cutting- Tender clarification change of date.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5f1ec6ee-bb36-464f-8ee6-9fb07295f07b.pdf&downloadedFileName=Erratum%20-%20Grass%20Cutting-%20Tender%20clarification%20change%20of%20date.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T13:38:57Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177631",
-   "reference": "TENDER NO SCM 011/2026",
-   "title": "ERRATUM ADVERT\r\n\r\n1.\tTENDER SCM 011/2026 - ZONE 9 WARD 13 & 26 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-10T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Erratum - Grass Cutting- Tender clarification change of date.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=532c5e86-51dd-4df7-b8d7-ad8ff429c079.pdf&downloadedFileName=Erratum%20-%20Grass%20Cutting-%20Tender%20clarification%20change%20of%20date.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T13:45:01Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175795",
-   "reference": "TENDER MN 64/2026",
-   "title": "TENDER MN 64/2026 ZONE 7.2 WARD 11THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "MN 64-2026 ZONE 7.2 WARD 11THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=492bf6f0-2219-4ef0-9f4e-13f049ac703f.docx&downloadedFileName=MN%2064-2026%20ZONE%207.2%20WARD%2011THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:49:45Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175798",
-   "reference": "TENDER MN 65/2026",
-   "title": "TENDER MN 65/2026 ZONE 12.3 WARD 16THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "MN 65-2026 ZONE 12.3 WARD 16THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a216bcf6-9c99-4ad2-9686-865aa7aed81b.docx&downloadedFileName=MN%2065-2026%20ZONE%2012.3%20WARD%2016THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:51:19Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175799",
-   "reference": "TENDER MN 66/2026",
-   "title": "TENDER MN 66/2026 ZONE 5 WARDS 7,8 & 9THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER MN 66-2026 ZONE 5 WARDS 7,8 & 9THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=08d5d96b-03ef-43d1-ae35-c8aac2add543.docx&downloadedFileName=TENDER%20MN%2066-2026%20ZONE%205%20WARDS%207%2C8%20%26%209THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:52:21Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175805",
-   "reference": "TENDER MN 67/2026",
-   "title": "TENDER MN 67/2026 ZONE 3 WARDS 4,6 & 21 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER MN 67-2026 ZONE 3 WARDS 4,6 & 21 THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=898aa763-dc41-469a-8bfb-03854c8bae9d.docx&downloadedFileName=TENDER%20MN%2067-2026%20ZONE%203%20WARDS%204%2C6%20%26%2021%20THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:53:29Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175809",
-   "reference": "TENDER MN 68/2026",
-   "title": "TENDER MN 68/2026 ZONE 13.1 WARD 17 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER MN 68-2026 ZONE 13.1 WARD 17 THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=63a6cc5e-42e7-44c6-b283-067f6bd11541.docx&downloadedFileName=TENDER%20MN%2068-2026%20ZONE%2013.1%20WARD%2017%20THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:55:52Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175816",
-   "reference": "TENDER MN 69/2026",
-   "title": "TENDER MN 69/2026 ZONE 7 WARD 11THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER MN 69-2026 ZONE 7 WARD 11THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=52c931de-e23b-41a0-acc1-143d37609df5.docx&downloadedFileName=TENDER%20MN%2069-2026%20ZONE%207%20WARD%2011THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:54:55Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175820",
-   "reference": "TENDER MN 81/2026",
-   "title": "TENDER MN 81/2026 ZONE 15.2 WARD 19 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER MN 81-2026 ZONE 15.2 WARD 19 THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3f79eb9d-9c28-44fd-844c-6ad67eaa29b1.docx&downloadedFileName=TENDER%20MN%2081-2026%20ZONE%2015.2%20WARD%2019%20THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:57:15Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175821",
-   "reference": "TENDER MN 82/2026",
-   "title": "TENDER MN 82/2026 ZONE 3 WARDS 6 & 30 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER MN 82-2026 ZONE 3 WARDS 6 & 30 THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7c43fe1e-c814-4793-a356-e1bad7789b9f.docx&downloadedFileName=TENDER%20MN%2082-2026%20ZONE%203%20WARDS%206%20%26%2030%20THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:58:16Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175826",
-   "reference": "TENDER SCM 011/2026",
-   "title": "TENDER SCM 011/2026 ZONE 9 WARD 13 & 26 THE CUTTING OF GRASS AND LITTER PICKING WITHIN THE JURISDICTION OF THE KWADUKUZA MUNICIPALITY FOR A PERIOD OF THREE YEARS.",
-   "department": "Kwadukuza Municipality",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "cutting of grass"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-27T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER SCM 011-2026 - ZONE 9 WARD 13 & 26 THE CUTTING OF GRASS AND LITTER PICKING.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5a157b2d-2966-4285-bfbd-d5a196e60e3e.docx&downloadedFileName=TENDER%20SCM%20011-2026%20-%20ZONE%209%20WARD%2013%20%26%2026%20THE%20CUTTING%20OF%20GRASS%20AND%20LITTER%20PICKING.docx",
-     "format": "docx",
-     "published": "2026-11-10T15:59:18Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-175658",
-   "reference": "AE/VALK008/2026",
-   "title": "APPOINTMENT OF A QUALIFIED SERVICE PROVIDER FOR THE PROVISION OF OCCUPATIONAL HYGIENE SERVICES TO AFRICAN EXPLORATION MINING AND FINANCE CORPORATION (SOC) LTD (“AEMFC”) FOR A PERIOD OF THREE (“3”) YEARS.",
-   "department": "African Exploration Mining and Finance Corporation Soc Ltd",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "hygiene services"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-10-26T00:00:00+00:00",
-   "closingDate": "2026-12-01T12:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "AE-VLAK-008-2026- RFP Occupational Hygiene Services Final Advert...pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8e590aac-483e-492f-bb4c-06f1dd8e7179.pdf&downloadedFileName=AE-VLAK-008-2026-%20RFP%20Occupational%20Hygiene%20Services%20Final%20Advert...pdf",
-     "format": "pdf",
-     "published": "2026-10-26T11:03:37Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-179651",
-   "reference": "RFQJW58SN26",
-   "title": "APPOINTMENT OF A SUITABLY QUALIFIED AND EXPERIENCED SERVICE PROVIDER TO PROVIDE CLEANING AND HYGIENE SERVICES AT JOHANNESBURG WATER HEAD OFFICE – TURBINE HALL FOR A PERIOD OF Five (5) MONTHS.",
-   "department": "Johannesburg Water",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "hygiene services"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-24T00:00:00+00:00",
-   "closingDate": "2026-12-01T16:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQJW58SN26- Cleaning and Hygiene.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b1ef04b4-4d02-4c09-affe-f0a10aa8c71b.pdf&downloadedFileName=RFQJW58SN26-%20Cleaning%20and%20Hygiene.pdf",
-     "format": "pdf",
-     "published": "2026-11-24T13:40:36Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-177675",
-   "reference": "ASEZ 005 2026",
-   "title": "Appointment of a CIDB Grade 4CE EPC/Turnkey Contractor for the development of the Zone 1 Alternative Borehole Water Project, including feasibility, regulatory approvals, drilling, pumping, storage and associated irrigation infrastructure.",
-   "department": "Atlantis Special Economic Zone SOC LTD",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "irrigation",
-    "tractor"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-10T00:00:00+00:00",
-   "closingDate": "2026-12-01T16:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "ASEZ 005 2026 Borehole Abstraction.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1592678c-e599-4fb5-868f-1ab0f3553b6e.pdf&downloadedFileName=ASEZ%20005%202026%20Borehole%20Abstraction.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T16:19:05Z"
-    },
-    {
-     "title": "WCBD 4 Declaration of Interest.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c3b67a48-0cf7-4239-88f8-323af3187d62.pdf&downloadedFileName=WCBD%204%20Declaration%20of%20Interest.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T16:19:05Z"
-    },
-    {
-     "title": "WCBD 1 Tender Invitation ASEZ 005 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=993947a3-1b9a-4bfc-832e-aba2ecdaccf9.pdf&downloadedFileName=WCBD%201%20Tender%20Invitation%20ASEZ%20005%202026.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T16:19:05Z"
-    },
-    {
-     "title": "WCBD 6.1 - Preference Claim Form - ASEZ 005 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=08c69e41-2c2e-47b2-8525-d162dea23746.pdf&downloadedFileName=WCBD%206.1%20-%20Preference%20Claim%20Form%20-%20ASEZ%20005%202026.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T16:19:05Z"
-    },
-    {
-     "title": "Invitation to Tender ASEZ 005 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0907910a-e6da-4bd4-8717-fe4abbb982c5.pdf&downloadedFileName=Invitation%20to%20Tender%20ASEZ%20005%202026.pdf",
-     "format": "pdf",
-     "published": "2026-11-10T16:19:05Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-180304",
    "reference": "38300/TNP/2026-27",
@@ -2647,7 +1110,7 @@
    "reference": "35722/GRNP/2026-27",
    "title": "SUPPLY, INSTALLATION, AND REPAIRS TO WATER LEVEL EQUIPMENT AT THE WILDERNESS SECTION OF THE GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF FIVE (5) YEARS",
    "department": "South African National Parks",
-   "category": "Facilities Maintenance",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -6589,16 +5052,17 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-180614",
-   "reference": "RFQ 202182",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR GAS SYSTEMS REPAIRS AND MAINTENANCE FOR SABS SITES FOR A PERIOD OF 36 MONTHS.",
-   "department": "The South African Bureau of Standards (SABS)",
-   "category": "Facilities Maintenance",
+   "id": "ocds-9t57fa-180623",
+   "reference": "5-2-1-1-2026-2027-210",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER TO RENDER GENERAL AND HYGIENE CLEANING SERVICES FOR THE DEPARTMENT OF AGRICULTURE, PROVINCIAL OFFICE AT PERMANENT BUILDING, FOR A PERIOD OF THREE (03) MONTHS.",
+   "department": "National - Department of Agriculture",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
-    "maintenance",
-    "repairs",
-    "repairs and maintenance"
+    "agricultur",
+    "building",
+    "cleaning",
+    "cleaning services"
    ],
    "value": null,
    "currency": "ZAR",
@@ -6622,10 +5086,10 @@
    },
    "documents": [
     {
-     "title": "RFQ 202182 - Gas Repairs 36 months.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ee88d7ce-4b57-457e-bb07-7064fc702880.pdf&downloadedFileName=RFQ%20202182%20-%20Gas%20Repairs%2036%20months.pdf",
+     "title": "5-2-1-1-2026-2027-210.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9dde8c0c-9116-4e30-89b8-c0a0fc0f83b0.pdf&downloadedFileName=5-2-1-1-2026-2027-210.pdf",
      "format": "pdf",
-     "published": "2026-12-01T08:04:07Z"
+     "published": "2026-12-01T09:16:06Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -7085,6 +5549,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180785",
+   "reference": "SUN/12/2026",
+   "title": "REQUEST FOR QUOTATION [RFQ] THE APPOINTMENT OF A SUPPLIER TO MANUFACTURE, SUPPLY AND DELIVER THE SECURIRY UNIFORM FOR GENTS AND LADIES AT CEF SOC LTD.",
+   "department": "CEF (Pty) Ltd",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "uniform"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-09T12:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "For Issue.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=66b5fda2-41ea-4fee-b265-6ba4dba38002.zip&downloadedFileName=For%20Issue.zip",
+     "format": "zip",
+     "published": "2026-12-01T17:01:12Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-178795",
    "reference": "10376915",
    "title": "REQUEST FOR QUOTATION (RFQ) FOR THE APPOINTMENT OF AN 4GB OR HIGHER BUILDING CONTRACTOR FOR THE REFURBISHMENT OF KUYASA STATION FOR A PERIOD OF 3 MONTHS FROM THE DATE OF SITE HANDOVER IN WESTERN CAPE REGION",
@@ -7440,7 +5944,7 @@
    "reference": "E3919GXMPKUS",
    "title": "Maintenance of the station’s fire protection system by a A.S.I.B accredited contractor at Kusile Power Station for a period of five years.",
    "department": "ESKOM",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -7776,6 +6280,47 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180732",
+   "reference": "RFQ/NRF-SAASTA 150/2026/2027B",
+   "title": "NRF-SAASTA wishes to appoint a suitable PSIRA registered service provider for fault diagnosis, repair and restoration of communication between the access control controller and biometric readers at the Didacta building.",
+   "department": "National Research Foundation",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "repair"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-10T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ-NRF-SAASTA-150-2026-2027B - SERVICE & REPAIR OF THE ACCESS CONTROL..pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d05c85d0-4387-4f5e-a99c-93c4d08d815c.pdf&downloadedFileName=RFQ-NRF-SAASTA-150-2026-2027B%20-%20SERVICE%20%26%20REPAIR%20OF%20THE%20ACCESS%20CONTROL..pdf",
+     "format": "pdf",
+     "published": "2026-12-01T14:44:02Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180033",
    "reference": "PSB26/035",
    "title": "ZASTRON MAGISTRATE OFFICE: REPAIRS AND REFURBISHMENT: STRUCTURAL ENGINEERING SERVICES",
@@ -7906,6 +6451,53 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=5013ad98-822f-41ce-975e-8b179db265ac.pdf&downloadedFileName=ViewTenderNoticePdf%20%281%29.pdf",
      "format": "pdf",
      "published": "2026-11-18T12:24:14Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180683",
+   "reference": "6000008308",
+   "title": "REQUEST FOR QUOTATION FOR THE APPOINTMENT OF A SERVICE PROVIDER FOR THE REPAIR AND REINSTATEMENT OF DAMAGED CARPORT ROOFING, ASSOCIATED STEEL STRUCTURES AND BUILDING ROOFS.",
+   "department": "African Exploration Mining and Finance Corporation Soc Ltd",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "repair"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-10T12:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Request For Quotation RFQ_Repair and Reinstatement of damaged carports roofing Final Advert.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9d909dcb-57a2-43d2-8acf-12af8c5fed75.pdf&downloadedFileName=Request%20For%20Quotation%20RFQ_Repair%20and%20Reinstatement%20of%20damaged%20carports%20roofing%20Final%20Advert.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T12:13:27Z"
+    },
+    {
+     "title": "PICTURES OF THE DAMAGES.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e7854d1f-6205-40f4-985e-42d355f04f7e.pdf&downloadedFileName=PICTURES%20OF%20THE%20DAMAGES.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T12:12:54Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -9952,7 +8544,7 @@
    "reference": "RFP216/2026",
    "title": "CLUSTER 1: APPOINTMENT OF CONTRACTORS FOR REPAIRS OF DISASTER-DAMAGED SCHOOLS IN THE EASTERN CAPE: HLATHIKULU SPS, HOBENI SPS, & MFEZANE JSS.",
    "department": "Development Bank of Southern Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -10011,7 +8603,7 @@
    "reference": "RFP219/2026",
    "title": "CLUSTER 4: APPOINTMENT OF CONTRACTORS FOR REPAIRS OF DISASTER-DAMAGED SCHOOLS IN THE EASTERN CAPE: CWECWENI SSS",
    "department": "Development Bank of Southern Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -10070,7 +8662,7 @@
    "reference": "RFP218/2026",
    "title": "CLUSTER 3: APPOINTMENT OF CONTRACTORS FOR REPAIRS OF DISASTER-DAMAGED SCHOOLS IN THE EASTERN CAPE: NTLAMA PS AND FESTILE SOGA PS.",
    "department": "Development Bank of Southern Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -10129,7 +8721,7 @@
    "reference": "RFP217/2026",
    "title": "CLUSTER 2: APPOINTMENT OF CONTRACTORS FOR REPAIRS OF DISASTER-DAMAGED SCHOOLS IN THE EASTERN CAPE MDABUKA SSS, MNDUNDU JSS, AND TYHOLOMI JSS.",
    "department": "Development Bank of Southern Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -10188,7 +8780,7 @@
    "reference": "27/2026/GAU/ROL",
    "title": "REQUEST FOR QUOTATION (RFQ) FOR THE APPOINTMENT OF A CONTRACTOR (4GB) FOR DESIGN, DELIVERY AND INSTALLATION HALF LINE 8 AND 9 ROOF PLATFORM IN THE MAINTENANCE WORKSHOP FOR BRAAMFONTEIN ROLLING STOCK MAINTENANCE FACILITIES",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -10802,7 +9394,7 @@
    "reference": "HGDA B-07-2026/27",
    "title": "HGDA B-07-2026/27 APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND DELIVERY OF PERSONS WITH DISABILITIES ENTERPRISE DEVELOPMENT INITIATIVE-SUPPLY AND DELIVERY OF COMMODITIES (CARPENTRY, DECOR AND BROILER PRODUCTION.",
    "department": "Harry Gwala Development Agency",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "broiler",
@@ -11219,6 +9811,55 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=90f67d3c-ea6d-4942-b958-edd3d86d509a.pdf&downloadedFileName=NEC-Mechanical%20building%20maintenance%20services%20to%20Eskom%20Distribution%20Property%20Management%20facilities%20at%20MOU%20Highveld%20Zone%281%29.docx%202026.pdf",
      "format": "pdf",
      "published": "2026-11-16T20:48:11Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180809",
+   "reference": "T70-12-26",
+   "title": "APPOINTMENT OF A SPECIALIST WATERPROOFING CONTRACTOR FOR FLAT CONCRETE ROOF REPAIRS AND THE INSTALLATION OF STYRENE-BUTADIENE-STYRENE (SBS) TORCH-ON WATERPROOFING MEMBRANE SYSTEMS AT IDC HEAD OFFICE",
+   "department": "Industrial Development Corporation of South Africa Limited",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "repairs",
+    "roof repair",
+    "tractor",
+    "waterproofing"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-15T11:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "T70-12-26 Roof Waterproofing.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=08e1eca4-75c0-46d9-bf3f-11f79870cd57.pdf&downloadedFileName=T70-12-26%20Roof%20Waterproofing.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T21:03:24Z"
+    },
+    {
+     "title": "Annex 9 - BOQ_Waterproofing_Roof_Repairs v3.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c9ef9bc3-699c-4388-96f0-8a70827c5b51.xlsx&downloadedFileName=Annex%209%20-%20BOQ_Waterproofing_Roof_Repairs%20v3.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-01T21:03:24Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -12160,11 +10801,53 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180727",
+   "reference": "RFQ/FAC/BLUFFJTROSS/11/2026",
+   "title": "Provision of General and Building Maintenance Services for the PPECB-Durban Bluff and JT Ross Office",
+   "department": "Perishable Products Export Control Board",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "building maintenance",
+    "maintenance"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-15T16:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ Provision of General Building Maintanance service.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=162a2f76-e531-4a3e-8696-eb2bfafae6a9.pdf&downloadedFileName=RFQ%20Provision%20of%20General%20Building%20Maintanance%20service.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T14:19:44Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180502",
    "reference": "19/1/1/105HQ (26/27)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR REPLACEMENT OF BURST GEYSERS AT SILVERPARK, PHUMULANI ADMIN BLOCK, BLOCK E STATIONARY STORE, BLOCK A 4TH FLOOR AND REPAIR OF FAULTY GEYSER AT VERITUS BLOCK E",
    "department": "South African Police Service",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repair",
@@ -12201,11 +10884,100 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180828",
+   "reference": "AGRI187/26",
+   "title": "Maintenance and repairs of the generators at Tarlton, Rand West and Eikenhof Agri-parks for safety compliance",
+   "department": "Gauteng - Agriculture and Rural Development",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "maintenance and repairs",
+    "repairs"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-02T00:00:00+00:00",
+   "closingDate": "2026-12-17T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "TOR -Maintenance and repairs of the generators at Tarlton, Rand West and Eikenhof Agriparks for safety compliance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fcc1d4cf-3146-42bd-8776-86a956b6eb97.pdf&downloadedFileName=TOR%20-Maintenance%20and%20repairs%20of%20the%20generators%20at%20Tarlton%2C%20Rand%20West%20and%20Eikenhof%20Agriparks%20for%20safety%20compliance.pdf",
+     "format": "pdf",
+     "published": "2026-12-02T09:19:51Z"
+    },
+    {
+     "title": "RFQ FOR AGRI PARKS GENERATORS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=78907e90-2848-40bb-9dc4-a2eed739f64f.pdf&downloadedFileName=RFQ%20FOR%20AGRI%20PARKS%20GENERATORS.pdf",
+     "format": "pdf",
+     "published": "2026-12-02T09:19:51Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180804",
+   "reference": "RFQ 202170",
+   "title": "APPOINTMENT OF A COMPETENT AND QUALIFIED SERVICE PROVIDER TO REFURBISH THE NRCS BUILDING.",
+   "department": "The South African Bureau of Standards (SABS)",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "refurbish"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-17T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ 202170 NRCS Refurbishment_ (002).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c05426b3-f5e0-4ee7-a488-2da80a057271.pdf&downloadedFileName=RFQ%20202170%20NRCS%20Refurbishment_%20%28002%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T19:59:38Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180507",
    "reference": "19/1/1/106HQ (26/27)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR REPAIR ONE (1) GLASS DOOR FLOOR GROUND AT WASHING LINES, REPLACE TWO (2) ALUMINUM DOORS, REPLACE SYSTEM INSIDE THE TOILET TANK, REPLACE ONE (1) TOILET TANK, REPLACE HOT WATER TAP, BATHROOM MIXER LADIES 2nd FLOOR AT PHUMULANI SINGLE QUATERS",
    "department": "South African Police Service",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repair",
@@ -12691,6 +11463,48 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180794",
+   "reference": "SLM/SCM/41/2026/2027",
+   "title": "REPAIRS AND MAINTENANCE OF AIR-CONDITIONERS IN CALA MUNICIPAL OFFICES",
+   "department": "Sakhisizwe Local Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "repairs",
+    "repairs and maintenance"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-18T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "TENDER DOCUMENT REPAIRS AND MAINTAINANCE OF AIRCON.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=94816b76-7af4-43ee-832b-94bb02f031dd.pdf&downloadedFileName=TENDER%20DOCUMENT%20REPAIRS%20AND%20MAINTAINANCE%20OF%20AIRCON.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T18:07:30Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180589",
    "reference": "455/2026",
    "title": "Repair of two Cold Rooms (Kei Fresh Produce Market, no 32 Errol Spring Avenue, Vulindlela Heights, Mthatha.)",
@@ -12805,46 +11619,28 @@
    },
    "documents": [
     {
-     "title": "Annexure A1 - West Services Specifications pg415-431.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1183bee0-a23e-4521-a495-31a923c960c7.pdf&downloadedFileName=Annexure%20A1%20-%20West%20Services%20Specifications%20pg415-431.pdf",
+     "title": "BID  NOTICE 01-12-2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=61de3eb2-148a-49f4-b90a-0ad37b5f709b.pdf&downloadedFileName=BID%20%20NOTICE%2001-12-2026.pdf",
      "format": "pdf",
-     "published": "2026-11-29T23:02:02Z"
+     "published": "2026-12-01T21:46:05Z"
     },
     {
-     "title": "Annexure A - Technical Specification (Repairs and Renovation Patchcare Building).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c83f5abe-29c9-428a-9a5d-5bc25626f23e.pdf&downloadedFileName=Annexure%20A%20-%20Technical%20Specification%20%28Repairs%20and%20Renovation%20Patchcare%20Building%29.pdf",
+     "title": "Annexure A - (Repairs and Renovations to NCDOH New Offices (NCDOH-017-INFRA-2026).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2d48f86a-05a4-4e37-81cc-27370cf6c324.pdf&downloadedFileName=Annexure%20A%20-%20%28Repairs%20and%20Renovations%20to%20NCDOH%20New%20Offices%20%28NCDOH-017-INFRA-2026%29.pdf",
      "format": "pdf",
-     "published": "2026-11-29T23:02:02Z"
+     "published": "2026-12-01T21:46:04Z"
     },
     {
-     "title": "Annexure A2 - Bill of Quantities pg86-293.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=54cdd7fd-4aa8-46b0-b822-64e4870148c2.pdf&downloadedFileName=Annexure%20A2%20-%20Bill%20of%20Quantities%20pg86-293.pdf",
+     "title": "General Conditions of Contract.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f4241af5-8b7b-48e7-9d45-753639cc610a.pdf&downloadedFileName=General%20Conditions%20of%20Contract.pdf",
      "format": "pdf",
-     "published": "2026-11-29T23:02:02Z"
+     "published": "2026-12-01T21:46:05Z"
     },
     {
-     "title": "BID NOTICE 29-11-2026..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d6041fe1-ae77-499b-888c-863bc668bb1a.pdf&downloadedFileName=BID%20NOTICE%2029-11-2026..pdf",
+     "title": "ADDENDUM NO.1 01-12-2026...pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=21df5fc4-6f2d-4276-baeb-d0ebe020c971.pdf&downloadedFileName=ADDENDUM%20NO.1%2001-12-2026...pdf",
      "format": "pdf",
-     "published": "2026-11-29T23:02:03Z"
-    },
-    {
-     "title": "Annexure A3 OHS Specifications pg294-358.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=af4d23d4-ae1a-4533-ae12-940962186e25.pdf&downloadedFileName=Annexure%20A3%20OHS%20Specifications%20pg294-358.pdf",
-     "format": "pdf",
-     "published": "2026-11-29T23:02:02Z"
-    },
-    {
-     "title": "Annexure A4 - Scope of work pg359-361.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fab773a6-2f14-4be9-8bf5-a87511a5d4d7.pdf&downloadedFileName=Annexure%20A4%20-%20Scope%20of%20work%20pg359-361.pdf",
-     "format": "pdf",
-     "published": "2026-11-29T23:02:03Z"
-    },
-    {
-     "title": "Annexure A5 - Electrical Specifications pg362-395.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6faaac98-9b37-4f02-a61a-ff2e4751744a.pdf&downloadedFileName=Annexure%20A5%20-%20Electrical%20Specifications%20pg362-395.pdf",
-     "format": "pdf",
-     "published": "2026-11-29T23:02:03Z"
+     "published": "2026-12-01T21:46:04Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -13557,6 +12353,48 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180718",
+   "reference": "TNPA/2026/12/0002/115320/RFP",
+   "title": "THE PROVISION OF GENERAL ENGINEERING MAINTENANCE AND REPAIR SERVICES FOR DREDGING SERVICES CRAFT AT THE EIGHT (08) PORTS OF TRANSNET NATIONAL PORTS AUTHORITY, NAMELY: RICHARDS BAY, DURBAN, EAST LONDON, NGQURA, PORT ELIZABETH, MOSSEL BAY, CAPE TOWN AND SALDANHA, ON AN “AS AND WHEN” REQUIRED BASIS FOR A PERIOD OF THREE (03) YEAR.",
+   "department": "Transnet National Ports Authority",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "maintenance and repair",
+    "repair"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-11T16:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFP-Engineering Maintenance and Repairs for Dredging Services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=17235b56-aff1-4b6d-951b-c73ef023a2c0.pdf&downloadedFileName=RFP-Engineering%20Maintenance%20and%20Repairs%20for%20Dredging%20Services.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T13:55:57Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180360",
    "reference": "E1700NTCSAMWPR",
    "title": "ESSELEN SUBSTATION GROUND WATER MONITORING STATION PROJECT FOR A PERIOD OF TWO (02) MONTHS – CIVIL WORKS",
@@ -13592,6 +12430,47 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=7b85ad06-715d-42fb-841e-5653aa24c0eb.zip&downloadedFileName=E1700NTCSAMWPR.zip",
      "format": "zip",
      "published": "2026-11-27T16:19:23Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180698",
+   "reference": "NKTVET/2026/11/03",
+   "title": "REQUEST FOR PROPOSAL(S) FOR A SERVICE PROVIDERS TO SUPPLY CLEANING AND HORTICULTURAL SERVICES TO NKANGALA TVET COLLEGE FOR THE PERIOD OF FIVE (05) YEARS",
+   "department": "Nkangala TVET College",
+   "category": "Grounds & Landscaping",
+   "company": "llp",
+   "matchedTerms": [
+    "cleaning",
+    "horticultur"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-12T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "TENDER DOCUMENT FOR CLEANING SERVICES HORTICULTURAL SERVICES.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6807081b-fc99-43dd-a480-6f55ac8b1be8.pdf&downloadedFileName=TENDER%20DOCUMENT%20FOR%20CLEANING%20SERVICES%20HORTICULTURAL%20SERVICES.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T12:58:39Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -13681,6 +12560,47 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=a06f5a98-af73-4fbe-8a10-b372204ceb62.zip&downloadedFileName=Tender%20Pack%20-%20E3398DXGPOU.zip",
      "format": "zip",
      "published": "2026-11-25T09:36:10Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180637",
+   "reference": "BID NU - 12 - 2027",
+   "title": "APPOINTMENT OF A PANEL OF CONTRACTORS TO PROVIDE EMERGENCY PLUMBING SERVICES AND ANCILLARY AT UMDONI MUNICIPALITY FACILITIES OVER A THREE (03) YEAR PERIOD",
+   "department": "Umdoni Local Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "plumbing",
+    "tractors"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-12T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "PANEL OF CONTRACTORS TO PROVIDE EMERGENCY PLUMBING SERVICES AND ANCILLARY.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1a544964-7b47-4e6d-84e7-85758bfe5576.pdf&downloadedFileName=PANEL%20OF%20CONTRACTORS%20TO%20PROVIDE%20EMERGENCY%20PLUMBING%20SERVICES%20AND%20ANCILLARY.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T10:19:59Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -13998,6 +12918,112 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180752",
+   "reference": "RFT115/11/2025/26",
+   "title": "Appointment for a panel of ten (10) service providers for maintenance of building facilities at Madibeng Local Municipalities as an when required for a period of 36 months (3 years).",
+   "department": "Madibeng Local Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "maintenance"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-15T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFT115 11 202526 Appointment for a panel of ten (10) service providers for maintenance of building facilities at Madibeng Local Municipality.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=33564653-4ed4-457c-8c10-8eb510c757f8.pdf&downloadedFileName=RFT115%2011%20202526%20Appointment%20for%20a%20panel%20of%20ten%20%2810%29%20service%20providers%20for%20maintenance%20of%20building%20facilities%20at%20Madibeng%20Local%20Municipality.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T15:21:03Z"
+    },
+    {
+     "title": "INVITATION TO TENDER.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=18792abc-49b8-41fc-bf98-bb94a9158a6b.pdf&downloadedFileName=INVITATION%20TO%20TENDER.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T15:19:52Z"
+    },
+    {
+     "title": "ERRATUM.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c8b591e5-32cf-49aa-abef-ec96ff95ef97.pdf&downloadedFileName=ERRATUM.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T15:19:52Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180758",
+   "reference": "RFT117/11/2025/26",
+   "title": "Appointment of a service provider for supply, delivery, installation, repair and service of fire equipment and maintenance for Madibeng Local Municipality for a period of 36 months (3 years).",
+   "department": "Madibeng Local Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "repair"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-15T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "goods",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "INVITATION TO TENDER.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c4a72c9b-c85d-4167-ba3e-33f8faabe29e.pdf&downloadedFileName=INVITATION%20TO%20TENDER.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T15:32:26Z"
+    },
+    {
+     "title": "RFT117 11 202526 Appointment of a service provider for supply, delivery, installation, repair and service of fire equipment and maintenance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0673eb80-011e-4446-bc3d-3f03dd609346.pdf&downloadedFileName=RFT117%2011%20202526%20Appointment%20of%20a%20service%20provider%20for%20supply%2C%20delivery%2C%20installation%2C%20repair%20and%20service%20of%20fire%20equipment%20and%20maintenance.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T17:29:37Z"
+    },
+    {
+     "title": "ERRATUM.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0ca8d8d8-64d0-4dff-94fb-a6044bf36d79.pdf&downloadedFileName=ERRATUM.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T15:32:26Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-179934",
    "reference": "E3902DXNWOU",
    "title": "PROVISION OF FACILITIES MANAGEMENT SERVICES (FMS) NON-CORE\r\nTECHNICAL SERVICES (CLEANING, GARDENING, HYGIENE, PEST CONTROL AND\r\nWASTE MANAGEMENT SERVICES) TO ESKOM REAL ESTATE (ERE) IN THE GEMMA\r\nCLUSTER – NORTHWEST FOR PERIOD OF 3 YEARS",
@@ -14118,6 +13144,262 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=b8943ef3-775c-4bbd-a047-fdc66027dbb8.docx&downloadedFileName=240-126469599%20Method%20Statement%20Template_Supplier%20Quality%20Mngt%20Category%204.docx",
      "format": "docx",
      "published": "2026-11-25T17:21:22Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180799",
+   "reference": "IDTKN27DSD003",
+   "title": "APPOINTMENT OF A CONTRACTOR FOR MAINTENANCE AND RENOVATIONS FOR NEWLANDS PARK CHILD AND YOUTH CARE CENTRE IN ETHEKWINI\r\nDISTRICT-KWAZULU-NATAL PROVINCE",
+   "department": "Independent Development Trust",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "renovat",
+    "tractor"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-15T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "IDTKN27DSD003 - CIDB ADVERT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=557caa9d-f7ff-4532-a329-69a973deefd3.pdf&downloadedFileName=IDTKN27DSD003%20-%20CIDB%20ADVERT.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T19:20:04Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180800",
+   "reference": "IDTKN27DSD004",
+   "title": "APPOINTMENT OF A CONTRACTOR FOR MAINTENANCE AND RENOVATIONS FOR EXCELSIOR CHILD AND YOUTH CARE CENTRE IN ETHEKWINI DISTRICT\r\nKWAZULU-NATAL PROVINCE",
+   "department": "Independent Development Trust",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "renovat",
+    "tractor"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-15T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "IDTKN27DSD004 - CIDB ADVERT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0330f250-df14-48a3-8f55-e93d8d2e797c.pdf&downloadedFileName=IDTKN27DSD004%20-%20CIDB%20ADVERT.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T19:24:04Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180801",
+   "reference": "IDTKN27DSD005",
+   "title": "APPOINTMENT OF A CONTRACTOR FOR MAINTENANCE AND RENOVATIONS FOR GREENFIELDS CHILD AND YOUTH CARE CENTRE IN UMGUNGUNDLOVU\r\nDISTRICT-KWAZULU-NATAL PROVINCE",
+   "department": "Independent Development Trust",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "renovat",
+    "tractor"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-15T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "IDTKN27DSD005 - CIDB ADVERT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=393f67aa-8915-41ea-aa41-acc2e24c0b3e.pdf&downloadedFileName=IDTKN27DSD005%20-%20CIDB%20ADVERT.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T19:26:13Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180802",
+   "reference": "IDTKN27DSD006",
+   "title": "APPOINTMENT OF A CONTRACTOR FOR MAINTENANCE AND RENOVATIONS FOR NGWELEZANE CHILD AND YOUTH CARE CENTRE IN UTHUNGULU\r\nDISTRICT-KWAZULU-NATAL PROVINCE",
+   "department": "Independent Development Trust",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "renovat",
+    "tractor"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-15T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "IDTKN27DSD006 - CIDB ADVERT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8f4d44b2-0912-443d-9924-2b9463efc6a9.pdf&downloadedFileName=IDTKN27DSD006%20-%20CIDB%20ADVERT.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T19:28:25Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180620",
+   "reference": "LDE/B15/2026/27",
+   "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 3GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
+   "department": "Limpopo - Education",
+   "category": "Agriculture",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "tractors"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-18T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Bid Document LDE-B15-2026-27.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9e4644fe-0138-4fe7-abc8-1b48031a1447.pdf&downloadedFileName=Bid%20Document%20LDE-B15-2026-27.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T09:10:21Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180685",
+   "reference": "ZNB 3002/2026-H",
+   "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
+   "department": "Kwazulu Natal - Health",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "buildings",
+    "cleaning"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-18T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "BID DOC -ZNB 3002-2026-H.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d5db87bf-65ee-40cf-b896-0ca7266f293c.pdf&downloadedFileName=BID%20DOC%20-ZNB%203002-2026-H.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T12:19:12Z"
+    },
+    {
+     "title": "BID DVERT ZNB 3002-2026-H.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=971e821b-900d-47db-bde5-806ca6fbd764.pdf&downloadedFileName=BID%20DVERT%20ZNB%203002-2026-H.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T12:19:12Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -14251,6 +13533,47 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180621",
+   "reference": "LDE/B16/2026/27",
+   "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 4GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
+   "department": "Limpopo - Education",
+   "category": "Agriculture",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "tractors"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-19T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Bid Document LDE-B16-2026-27.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9a0d2e33-7c09-477b-805e-d6aa99269d7c.pdf&downloadedFileName=Bid%20Document%20LDE-B16-2026-27.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T09:12:47Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180096",
    "reference": "RFP189/2026",
    "title": "APPOINTMENT OF A CONTRACTOR FOR THE INSTALLATION AND REFURBISHMENT OF PRESSURE REDUCING VALVES (PRVs) WITHIN THE ROODEPOORT, SOWETO AND ENNERDALE DEPOT REGIONS OF THE JOHANNESBURG WATER NETWORK",
@@ -14311,6 +13634,47 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=7585f957-3936-4df0-88c1-ddacf897239f.xlsx&downloadedFileName=C0001_T0006_Combined%20PRVs%20Refurbishments%20BoQ_Rev%201_Tender%20BoQ.xlsx",
      "format": "xlsx",
      "published": "2026-11-26T16:27:39Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180622",
+   "reference": "LDE/B17/2026/27",
+   "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 5GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
+   "department": "Limpopo - Education",
+   "category": "Agriculture",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "tractors"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-20T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Bid Document LDE-B17-2026-27.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c286ea00-e99c-48d4-9db1-e8e81f6004f7.pdf&downloadedFileName=Bid%20Document%20LDE-B17-2026-27.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T09:14:30Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -15213,7 +14577,7 @@
    "reference": "17/FY/27",
    "title": "PANEL OF CONTRACTORS TO IMPLEMENT NEW INFRASTRUCTURE AND UPGRADE EXISTING INFRASTRUCTURE PROJECTS FOR A PERIOD OF THREE (3) YEARS, WITH AN OPTION TO EXTEND FOR A FURTHER PERIOD OF TWO (2) YEARS",
    "department": "Eastern Cape - Eastern Cape Parks and Tourism Agency",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "tractors",
@@ -15286,6 +14650,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=b0a88bf6-8e30-4b69-bd7c-154150f0f30a.pdf&downloadedFileName=Final%20Bid%20Document%20-%20RCCH30-2025.pdf",
      "format": "pdf",
      "published": "2026-11-26T14:29:55Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180765",
+   "reference": "RFP068/2026",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY, INSTALLATION AND REFURBISHMENT OF MECHANICAL AND ELECTRICAL WORKS FOR THE CONSTRUCTION OF THE TZANEEN DAM.",
+   "department": "Development Bank of Southern Africa",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "refurbish"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-26T23:30:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFP068.2026 Tender Pack.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b5128af2-5db8-4b47-972b-1ade5f9f5a28.zip&downloadedFileName=RFP068.2026%20Tender%20Pack.zip",
+     "format": "zip",
+     "published": "2026-12-01T15:43:42Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -15508,6 +14912,127 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=251d6f4e-087f-4ecd-adb1-e987af012719.pdf&downloadedFileName=SoW-%20Service%20Maintenance%20%20Repairs%20of%20Diesel%20Engines%20for%20Apollo%20Converter%20Station2025.pdf",
      "format": "pdf",
      "published": "2026-11-25T12:33:33Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180667",
+   "reference": "SK8/3/1-20/2026/2027",
+   "title": "Appointment of a Service Provider for the Supply, Delivery and Installation Steel Palisade Fence Specified Plants and Depots (Once-Off).",
+   "department": "Sekhukhune District Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "palisade"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-28T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Appointment of a Service Provider for Supply, Delivery and Installation of Palisade Fence at Specified Plants and Depots.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f87cd0f1-a567-4660-9f5d-95f8914f252d.pdf&downloadedFileName=Appointment%20of%20a%20Service%20Provider%20for%20Supply%2C%20Delivery%20and%20Installation%20of%20Palisade%20Fence%20at%20Specified%20Plants%20and%20Depots.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T11:36:03Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180671",
+   "reference": "SK8/3/1-21/2026/2027",
+   "title": "Appointment of a Service Provider for the Supply, Delivery and Installation of Steel Palisade Fence at Vlakplaas, Ga-Masemola (Once-Off).",
+   "department": "Sekhukhune District Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "palisade"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-28T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Appointment of a Service Provider for Supply, Delivery and Installation of Fence at Masemola Youth Economic Empowerment Project situated at Vlakplaas, Ga Masemola.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=28c66df5-00f8-4b16-8039-43521d09c0e1.pdf&downloadedFileName=Appointment%20of%20a%20Service%20Provider%20for%20Supply%2C%20Delivery%20and%20Installation%20of%20Fence%20at%20Masemola%20Youth%20Economic%20Empowerment%20Project%20situated%20at%20Vlakplaas%2C%20Ga%20Masemola.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T11:44:23Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180707",
+   "reference": "ATNS/RFP05/07/2026/27/FAOR-PPE",
+   "title": "Appointment of a Panel of Service Providers for the Supply and Delivery of Personal Protective Equipment (PPE) ATNS national control centers on an As and When Required Period for a period of five (5) years",
+   "department": "Air Traffic and Navigation Services Company Limited",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "personal protective",
+    "ppe"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-01-28T11:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "volume 1A - Personal Protective Equipment 01-12-2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e002c5f5-80f7-464a-b5d0-57e821004af2.pdf&downloadedFileName=volume%201A%20-%20Personal%20Protective%20Equipment%2001-12-2026.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T13:30:33Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
