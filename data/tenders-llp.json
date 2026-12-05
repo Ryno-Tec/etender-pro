@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-04T19:39:08.849922+00:00",
+ "generatedAt": "2026-12-05T04:13:56.865078+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-10-23",
- "releasesScanned": 3683,
- "uniqueTenders": 3748,
- "count": 289,
+ "coveredFrom": "2026-11-18",
+ "releasesScanned": 1841,
+ "uniqueTenders": 1971,
+ "count": 291,
  "categories": {
-  "Supply & Consumables": 63,
-  "Grounds & Landscaping": 19,
-  "Facilities Maintenance": 184,
-  "Agriculture": 23
+  "Supply & Consumables": 64,
+  "Grounds & Landscaping": 23,
+  "Facilities Maintenance": 158,
+  "Agriculture": 46
  },
  "onlineBriefings": 0,
- "carriedOver": 1,
+ "carriedOver": 66,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -241,7 +241,7 @@
    "reference": "37086/TNP/2026-27-R",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE TO SUPPLY LABOUR FORCE AND MATERIAL FOR REACTIVE MAINTENANCE AT THE TSITSIKAMMA SECTION OF GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF 12 MONTHS",
    "department": "South African National Parks",
-   "category": "Facilities Maintenance",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -1291,7 +1291,7 @@
    "reference": "34981/TNP/2026-27-RR",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR SERVICING AND MAINTENANCE OF THE POOL, WATER TREATMENT PLANTS AND WATER PURIFICATION PLANTS WITHIN THE TSITSIKAMMA SECTION OF GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF 12 MONTHS.",
    "department": "South African National Parks",
-   "category": "Facilities Maintenance",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -1834,7 +1834,7 @@
    "reference": "KZN/PRASA/2026/11/14/Q",
    "title": "APPOINTMENT OF  pNEL OF SERVICE PROVIDERS (CONTRACTORS) FOR FAULTFINDING AND REPAIRS TO VARIOUS GATE MOTORS ON AND AS AND WHEN BASIS FOR A PERIOD OF 3 YEARS",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -2316,6 +2316,91 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=8bcf27e3-28de-4ec8-a512-f8f1b59d791e.pdf&downloadedFileName=240-126475828%20Guideline%20for%20Generic%20SOW%20for%20the%20Refurbishment%20of%20Ion%20Exchange%20Vessels%20%28Rev%202%29.pdf",
      "format": "pdf",
      "published": "2026-12-04T08:38:32Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180614",
+   "reference": "RFQ 202182",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR GAS SYSTEMS REPAIRS AND MAINTENANCE FOR SABS SITES FOR A PERIOD OF 36 MONTHS.",
+   "department": "The South African Bureau of Standards (SABS)",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "repairs",
+    "repairs and maintenance"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-09T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ 202182 - Gas Repairs 36 months.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ee88d7ce-4b57-457e-bb07-7064fc702880.pdf&downloadedFileName=RFQ%20202182%20-%20Gas%20Repairs%2036%20months.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T08:04:07Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180623",
+   "reference": "5-2-1-1-2026-2027-210",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER TO RENDER GENERAL AND HYGIENE CLEANING SERVICES FOR THE DEPARTMENT OF AGRICULTURE, PROVINCIAL OFFICE AT PERMANENT BUILDING, FOR A PERIOD OF THREE (03) MONTHS.",
+   "department": "National - Department of Agriculture",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "agricultur",
+    "building",
+    "cleaning",
+    "cleaning services"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2026-12-09T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "5-2-1-1-2026-2027-210.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9dde8c0c-9116-4e30-89b8-c0a0fc0f83b0.pdf&downloadedFileName=5-2-1-1-2026-2027-210.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T09:16:06Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3264,7 +3349,7 @@
    "reference": "E3919GXMPKUS",
    "title": "Maintenance of the station’s fire protection system by a A.S.I.B accredited contractor at Kusile Power Station for a period of five years.",
    "department": "ESKOM",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -4439,7 +4524,7 @@
    "reference": "SCMU6-26/27-0009",
    "title": "APPOINTMENT OF A CONTRACTOR FOR EMERGENCY REPAIRS AT MORULANE JUNIOR SECONDARY SCHOOL",
    "department": "Eastern Cape - Education",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -4480,7 +4565,7 @@
    "reference": "DOH(FS)11/2026/2027",
    "title": "APPOINTMENT OF A SUITABLE CONTRACTOR TO UNDERTAKE THE MAJOR UPGRADES AT EXISTING PAX CLINIC, VIJOENSKROON FREE STATE PROVINCE. (8GB OR HIGHER)",
    "department": "Free State - Health",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "tractor",
@@ -6183,7 +6268,7 @@
    "reference": "RFP216/2026",
    "title": "CLUSTER 1: APPOINTMENT OF CONTRACTORS FOR REPAIRS OF DISASTER-DAMAGED SCHOOLS IN THE EASTERN CAPE: HLATHIKULU SPS, HOBENI SPS, & MFEZANE JSS.",
    "department": "Development Bank of Southern Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -6242,7 +6327,7 @@
    "reference": "RFP219/2026",
    "title": "CLUSTER 4: APPOINTMENT OF CONTRACTORS FOR REPAIRS OF DISASTER-DAMAGED SCHOOLS IN THE EASTERN CAPE: CWECWENI SSS",
    "department": "Development Bank of Southern Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -6301,7 +6386,7 @@
    "reference": "RFP218/2026",
    "title": "CLUSTER 3: APPOINTMENT OF CONTRACTORS FOR REPAIRS OF DISASTER-DAMAGED SCHOOLS IN THE EASTERN CAPE: NTLAMA PS AND FESTILE SOGA PS.",
    "department": "Development Bank of Southern Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -6360,7 +6445,7 @@
    "reference": "RFP217/2026",
    "title": "CLUSTER 2: APPOINTMENT OF CONTRACTORS FOR REPAIRS OF DISASTER-DAMAGED SCHOOLS IN THE EASTERN CAPE MDABUKA SSS, MNDUNDU JSS, AND TYHOLOMI JSS.",
    "department": "Development Bank of Southern Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -6419,7 +6504,7 @@
    "reference": "27/2026/GAU/ROL",
    "title": "REQUEST FOR QUOTATION (RFQ) FOR THE APPOINTMENT OF A CONTRACTOR (4GB) FOR DESIGN, DELIVERY AND INSTALLATION HALF LINE 8 AND 9 ROOF PLATFORM IN THE MAINTENANCE WORKSHOP FOR BRAAMFONTEIN ROLLING STOCK MAINTENANCE FACILITIES",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -7113,7 +7198,7 @@
    "reference": "HGDA B-07-2026/27",
    "title": "HGDA B-07-2026/27 APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND DELIVERY OF PERSONS WITH DISABILITIES ENTERPRISE DEVELOPMENT INITIATIVE-SUPPLY AND DELIVERY OF COMMODITIES (CARPENTRY, DECOR AND BROILER PRODUCTION.",
    "department": "Harry Gwala Development Agency",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "broiler",
@@ -7816,7 +7901,7 @@
    "reference": "SANBI G595/2026",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE CONSTRUCTION OF THE VARIOUS INFRASTRUCTURE WORKS AT THE THOHOYANDOU NATIONAL BOTANICAL GARDEN",
    "department": "South African National Biodiversity Institute",
-   "category": "Agriculture",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -8332,7 +8417,7 @@
    "reference": "CSRT/BID09/2026/27",
    "title": "THE ADVERTISEMENT AND APPOINTMENT OF A CONTRACTOR ON CIDB LEVEL 9CE FOR THE UPGRADING OF PRIMARY ROAD P54/3 FOR DISTANCE OF 28KM BETWEEN EDENBURG AND REDDERSBURG FOR THE DEPARTMENT OF COMMUNITY SAFETY, ROADS AND TRANSPORT OVER A PERIOD OF 24 MONTHSOF 24 MONTHS",
    "department": "Free State - Police, Roads and Transport",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "tractor",
@@ -8373,7 +8458,7 @@
    "reference": "CSRT/BID10/2026/27",
    "title": "THE ADVERTISEMENT AND APPOINTMENT OF A CONTRACTOR WITH MINIMUM OF CIDB GRADING LEVEL 9CE FOR SPECIAL MAINTENANCE OF PRIMARY ROAD R59 P33/3, P56/2, P10/1  P83/1 AND 73/1 BETWEEN VILJOENSKROON, VREDEFORT, PARYS, TO SASOLBURG FOR THE DEPARTMENT OF COMMUNITY SAFETY, ROADS AND TRANSPORT FOR A PERIOD OF TWENTY FOUR (24) MONTHS.",
    "department": "Free State - Police, Roads and Transport",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -8847,7 +8932,7 @@
    "reference": "19/1/1/105HQ (26/27)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR REPLACEMENT OF BURST GEYSERS AT SILVERPARK, PHUMULANI ADMIN BLOCK, BLOCK E STATIONARY STORE, BLOCK A 4TH FLOOR AND REPAIR OF FAULTY GEYSER AT VERITUS BLOCK E",
    "department": "South African Police Service",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repair",
@@ -9102,7 +9187,7 @@
    "reference": "19/1/1/106HQ (26/27)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR REPAIR ONE (1) GLASS DOOR FLOOR GROUND AT WASHING LINES, REPLACE TWO (2) ALUMINUM DOORS, REPLACE SYSTEM INSIDE THE TOILET TANK, REPLACE ONE (1) TOILET TANK, REPLACE HOT WATER TAP, BATHROOM MIXER LADIES 2nd FLOOR AT PHUMULANI SINGLE QUATERS",
    "department": "South African Police Service",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repair",
@@ -11704,7 +11789,7 @@
    "reference": "LDE/B15/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 3GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -11833,7 +11918,7 @@
    "reference": "10376451",
    "title": "REQUEST FOR QUOTATION (RFQ) FOR THE PROVISION OF A MAINT. AND REPAIRS OF SHUTTER GATES, SLIDING GATES AND BOOM GATES CONTRACTOR ON AN AS AND WHEN BASIS FOR A PERIOD OF 24 MONTHS IN THE WC REGION",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -12027,7 +12112,7 @@
    "reference": "NRF RIISA BUILD/54/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER WITH CIDB GRADE OF 3SH OR HIGHER FOR PROVISION OF GARDEN MAINTENANCE FOR A PERIOD OF 60 MONTHS AT THE NATIONAL RESEARCH FOUNDATION, PRETORIA",
    "department": "National Research Foundation",
-   "category": "Facilities Maintenance",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -12108,7 +12193,7 @@
    "reference": "LDE/B16/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 4GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -12214,7 +12299,7 @@
    "reference": "LDE/B17/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 5GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -12676,7 +12761,7 @@
    "reference": "HDA/HO/2026/012",
    "title": "REQUEST FOR PROPOSAL FOR THE APPOINTMENT OF PRE-APPROVED PANEL OF GENERAL BUILDING (GB) CONTRACTORS FOR CONSTRUCTION OF TOP STRUCTURE SERVICE TO ASSIST THE HOUSING DEVELOPMENT AGENCY WITH CONSTRUCTION WORK OF VARIOUS HUMAN SETTLEMENTS PROJECTS LOCATED WITHIN VARIOUS PROVINCES OF SOUTH AFRICA FOR A PERIOD OF THREE YEARS (CIDB GRADING 7-9GB)",
    "department": "Housing Development Agency",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -12977,7 +13062,7 @@
    "reference": "HES-CORP 01/2627",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE UPGRADING OF ABLUTION FACILITIES IN THE HESSEQUA MUNICIPAL AREA",
    "department": "Hessequa Municipality",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "tractor",
@@ -13517,7 +13602,7 @@
    "reference": "17/FY/27",
    "title": "PANEL OF CONTRACTORS TO IMPLEMENT NEW INFRASTRUCTURE AND UPGRADE EXISTING INFRASTRUCTURE PROJECTS FOR A PERIOD OF THREE (3) YEARS, WITH AN OPTION TO EXTEND FOR A FURTHER PERIOD OF TWO (2) YEARS",
    "department": "Eastern Cape - Eastern Cape Parks and Tourism Agency",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "tractors",
@@ -14845,7 +14930,7 @@
    "reference": "FTM/T15/26/27",
    "title": "Re-advertisement: Appointment for a Panel of Civil Engineering Contractors for Routine Roads and Stormwater and Related Works Maintenance with CIDB Grading 2CE - 4CE for a period of 36 months.",
    "department": "Fetakgomo Tubatse Local Municipality",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -14886,7 +14971,7 @@
    "reference": "FTM/T16/26/27",
    "title": "Panel of civil, building and structural contractors with CIDB grading of 4CE or higher for a period of thirty – six (36) months.",
    "department": "Fetakgomo Tubatse Local Municipality",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -15064,7 +15149,7 @@
    "reference": "ARC/15/11/2026",
    "title": "The Appointment Panel for Maintenance of Glasshouses, Tunnels, Protected and Specialized Growing Environments for Plants for a period of Five (5) years",
    "department": "Agricultural Research Council",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
