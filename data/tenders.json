@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-05T13:56:02.021454+00:00",
+ "generatedAt": "2026-12-05T23:17:17.419159+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-03",
- "releasesScanned": 3095,
- "uniqueTenders": 3095,
- "count": 188,
+ "coveredFrom": "2026-11-17",
+ "releasesScanned": 1974,
+ "uniqueTenders": 2009,
+ "count": 184,
  "categories": {
-  "Network & Infrastructure": 31,
-  "IT Services & Support": 21,
-  "Telecoms & Unified Comms": 7,
-  "Software & Systems": 89,
+  "Network & Infrastructure": 30,
+  "IT Services & Support": 23,
+  "Telecoms & Unified Comms": 8,
+  "Software & Systems": 85,
   "End-User Computing": 26,
   "Cloud Services": 5,
-  "Cybersecurity": 9
+  "Cybersecurity": 7
  },
  "onlineBriefings": 1,
- "carriedOver": 6,
+ "carriedOver": 32,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -616,145 +616,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-180736",
-   "reference": "R 10421146",
-   "title": "R 10421146 Request for Quotation for professional Services to Rebuild and Reconfigure the IBM FileNet Production Workflow/Front-End Server",
-   "department": "Rand Water",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "server"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b8aed340-4517-4132-908f-2c7acd8d1617.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:48:42Z"
-    },
-    {
-     "title": "R 10421146 Request for Quotation for professional Services to Rebuild and Reconfigure the IBM FileNet Production Workflow Front End Server.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=32c83a7b-2b3d-48bd-a838-7714c558ee04.pdf&downloadedFileName=R%2010421146%20Request%20for%20Quotation%20for%20professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20IBM%20FileNet%20Production%20Workflow%20Front%20End%20Server.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:47:50Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180742",
-   "reference": "R 10421145",
-   "title": "R 10421145 Request for Quotation for Professional Services to Rebuild and Reconfigure the Esri GIS Quality Assurance (QA) Environment",
-   "department": "Rand Water",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "gis"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "R 10421145 Request for Quotation for Professional Services to Rebuild and Reconfigure the Esri GIS Quality Assurance (QA) Environment.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f7d5d10d-7ae2-4e4b-b275-02b38d02db45.pdf&downloadedFileName=R%2010421145%20Request%20for%20Quotation%20for%20Professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20Esri%20GIS%20Quality%20Assurance%20%28QA%29%20Environment.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:55:54Z"
-    },
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c4a1b285-922d-4b00-9ec2-c6966562ef62.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:56:55Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180745",
-   "reference": "R 10421147",
-   "title": "R 10421147 Request for Quotation for professional Services to Rebuild and Reconfigure the SAP ECC 6 EHP 7 ESS/MSS",
-   "department": "Rand Water",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "ess",
-    "sap"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=722c64b7-e5fe-4e45-b9fc-03ea3f8ac595.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T15:08:01Z"
-    },
-    {
-     "title": "R 10421147 Request for Quotation for professional Services to Rebuild and Reconfigure the SAP ECC 6 EHP 7 ESS MSS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0702aea7-5e34-45e4-97a7-27011edc8c7a.pdf&downloadedFileName=R%2010421147%20Request%20for%20Quotation%20for%20professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20SAP%20ECC%206%20EHP%207%20ESS%20MSS.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T15:07:01Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-178541",
    "reference": "E3321DXECOUR1",
    "title": "Provision of access to the Government Property Information System and related Database for Land Development Cape Coastal Cluster for a period of 5 years on an as and when required basis.",
@@ -898,46 +759,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=6f705217-9b37-4513-a4f0-f5a789f62272.pdf&downloadedFileName=RFQ-MICT-97-2026.pdf",
      "format": "pdf",
      "published": "2026-12-02T10:22:52Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180748",
-   "reference": "RFQ 4801/26",
-   "title": "Appointment of a service provider to provide an ICT certification examination service.",
-   "department": "South African Weather Service",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-08T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ 4801_unlocked (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=705e06e4-2442-4e36-8fdd-31f078a07582.pdf&downloadedFileName=RFQ%204801_unlocked%20%281%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T15:11:47Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1578,7 +1399,7 @@
    "reference": "RFQ/ICT/26/27/241(1)",
    "title": "PROVISION OF MIMECAST EMAIL CONTINUITY AND ARCHIVING SOLUTIONS FOR 12 MONTHS",
    "department": "Manufacturing, Engineering and Related Services SETA (merSETA)",
-   "category": "Cybersecurity",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -2625,7 +2446,7 @@
    "reference": "5-2-2-1 DLRRD 0021 2026-2027",
    "title": "THE APPOINTMENT OF A SERVICE PROVIDER TO CONDUCT AN INFORMATION TECHNOLOGY (IT) AUDIT PROJECT OF CYBERSECURITY FOR THE DEPARTMENT OF LAND REFORM AND RURAL DEVELOPMENT (DLRRD),",
    "department": "Department of  Land Reform and Rural Development",
-   "category": "Cybersecurity",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
@@ -4612,7 +4433,7 @@
    "reference": "T71/11/26",
    "title": "APPOINTMENT OF A SERVICE PROVIDER UNDER A CO-SOURCING ARRANGEMENT TO PROVIDE INFORMATION TECHNOLOGY AUDIT, CYBERSECURITY, SAP SECURITY AND APPLICATION CONTROLS REVIEW SERVICES",
    "department": "Industrial Development Corporation of South Africa Limited",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
@@ -4654,7 +4475,7 @@
    "reference": "IZIKO-RFQ- CSM20-2026 CLOUD VOIP TELEPHONE SOLUTIO",
    "title": "CLOUD VOIP TELEPHONE SOLUTION MICROSOFT TEAMS\r\nPHONE FOR IZIKO MUSEUMS SOUTH AFRICA",
    "department": "Iziko Museums of Cape Town",
-   "category": "Software & Systems",
+   "category": "Telecoms & Unified Comms",
    "company": "rtc",
    "matchedTerms": [
     "cloud",
