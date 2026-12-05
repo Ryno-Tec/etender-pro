@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-05T04:13:56.865078+00:00",
+ "generatedAt": "2026-12-05T13:56:02.021454+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-18",
- "releasesScanned": 1841,
- "uniqueTenders": 1971,
- "count": 187,
+ "coveredFrom": "2026-11-03",
+ "releasesScanned": 3095,
+ "uniqueTenders": 3095,
+ "count": 188,
  "categories": {
-  "Network & Infrastructure": 27,
-  "IT Services & Support": 18,
+  "Network & Infrastructure": 31,
+  "IT Services & Support": 21,
   "Telecoms & Unified Comms": 7,
   "Software & Systems": 89,
-  "End-User Computing": 29,
-  "Cloud Services": 8,
+  "End-User Computing": 26,
+  "Cloud Services": 5,
   "Cybersecurity": 9
  },
  "onlineBriefings": 1,
- "carriedOver": 32,
+ "carriedOver": 6,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -231,7 +231,7 @@
    "reference": "5/2/2/1(013)2026-2027",
    "title": "APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND ACTIVATE CISCO DNA CENTRE VIRTUAL APPLIANCE, CISCO IDENTITY SERVICES LICENCE RENEWALS, SMARTNET AND PROVIDE SUPPORT FOR THE PERIOD OF THREE YEARS (36 MONTHS) FOR THE DEPARTMENT OF AGRICULTURE.",
    "department": "National - Department of Agriculture",
-   "category": "Software & Systems",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "cisco",
@@ -2161,6 +2161,60 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=495b3f4b-31a7-4cfc-b298-dae31d3b6739.pdf&downloadedFileName=Final%20Advert.pdf",
      "format": "pdf",
      "published": "2026-11-27T16:08:47Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-177699",
+   "reference": "RFT111/11/2025/26",
+   "title": "Appointment of a systems integrator and turnkey service provider for ICT Infrastructure modernization, managed ICT hardware, software consumable and peripherals on an outright purchase or as service basis.",
+   "department": "Madibeng Local Municipality",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "ict",
+    "peripheral",
+    "software"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-10T00:00:00+00:00",
+   "closingDate": "2026-12-11T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "TENDER INVITATION.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f7353ab6-3813-4212-93a1-449f88a0f9af.pdf&downloadedFileName=TENDER%20INVITATION.pdf",
+     "format": "pdf",
+     "published": "2026-11-13T19:02:08Z"
+    },
+    {
+     "title": "INVITATION TO TENDER AS AT NOVEMBER 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dfa31dea-4f33-481d-9f96-b0b5f209fabf.pdf&downloadedFileName=INVITATION%20TO%20TENDER%20AS%20AT%20NOVEMBER%202026.pdf",
+     "format": "pdf",
+     "published": "2026-11-10T20:22:54Z"
+    },
+    {
+     "title": "ICT TENDER DOCUMENT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6b3387df-1aa8-4d95-b038-f64d937bc70d.pdf&downloadedFileName=ICT%20TENDER%20DOCUMENT.pdf",
+     "format": "pdf",
+     "published": "2026-11-13T19:02:08Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4343,7 +4397,7 @@
    "reference": "SASSA 10-26-ICT-KZN",
    "title": "INVITATION TO BID FOR THE PROCUREMENT OF FIVE HUNDRED (500) LAPTOPS FOR SASSA KWAZULU-NATAL REGION.",
    "department": "South African Social Security Agency",
-   "category": "End-User Computing",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -4384,7 +4438,7 @@
    "reference": "SASSA 15-26-ICT-KZN",
    "title": "INVITATION TO BID FOR THE PROCUREMENT OF FIFTY (50) DESKTOPS FOR SASSA KWAZULU-NATAL REGION",
    "department": "South African Social Security Agency",
-   "category": "End-User Computing",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "desktop",
@@ -4425,7 +4479,7 @@
    "reference": "SASSA 16-26-ICT-KZN",
    "title": "SASSA: 16-26-ICT-KZN: INVITATION TO BID FOR THE PROCUREMENT OF THREE HUNDRED (300) LAPTOPS FOR SASSA KWAZULU-NATAL REGION.",
    "department": "South African Social Security Agency",
-   "category": "End-User Computing",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -5183,7 +5237,7 @@
    "reference": "EDUMT05/2026/27 - ReAdvertisement",
    "title": "RE-ADVERTISEMENT OF THE PROVISION, CONFIRGURATION,IMPLEMENTATION AND SUPPORT OF A DISASTER RECOVERY CLOUD BACKUP SOLUTION FOR A PERIOD OF THIRTY SIX (36) MONTHS",
    "department": "eDumbe Local Municipality",
-   "category": "Cloud Services",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -6136,7 +6190,7 @@
    "reference": "UMN 03/2026-27",
    "title": "Appointment of a Service Provider for the procurement, installation and commissioning of enterprise servers, disaster recovery infrastructure, cloud backup solution, active directory monitoring tool, server monitoring tool, and Veeam backup & replication services for uMngeni local municipality for a period of 36 Months",
    "department": "Umngeni Municipality",
-   "category": "Cloud Services",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -7381,7 +7435,7 @@
    "reference": "SAMSA/113(1)/2025/26",
    "title": "REQUEST FOR PROPOSALS FROM ACCREDITED SERVICE PROVIDERS TO REPLACE THREE (3) DELL R730 AND ONE (1) R740 SERVERS WITH FOUR (4) NEW DELL R760 SERVERS, INCLUDING A 5-YEAR PROSUPPORT AND 4HR MISSION CRITICAL WARRANTY (60 MONTHS), AND TO PROCURE ONCE-OFF PROFESSIONAL SERVICES FOR IMPLEMENTATION BY CERTIFIED DELL, VMWARE, VEEAM, AND DELL STORAGE PARTNERS FOR SAMSA.",
    "department": "South African Maritime Safety Authority",
-   "category": "Cloud Services",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "server",
