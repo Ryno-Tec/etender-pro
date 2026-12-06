@@ -1,64 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-06T14:05:25.038350+00:00",
+ "generatedAt": "2026-12-06T23:23:14.269771+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-13",
- "releasesScanned": 2253,
- "uniqueTenders": 2323,
- "count": 185,
+ "coveredFrom": "2026-11-24",
+ "releasesScanned": 1198,
+ "uniqueTenders": 1218,
+ "count": 179,
  "categories": {
-  "IT Services & Support": 21,
-  "Network & Infrastructure": 29,
+  "Network & Infrastructure": 28,
   "Telecoms & Unified Comms": 8,
-  "Software & Systems": 85,
-  "End-User Computing": 26,
+  "Software & Systems": 82,
+  "IT Services & Support": 16,
+  "End-User Computing": 29,
   "Cloud Services": 5,
   "Cybersecurity": 11
  },
  "onlineBriefings": 1,
- "carriedOver": 19,
+ "carriedOver": 71,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-179978",
-   "reference": "10376532",
-   "title": "RFQ FOR THE SUPPLY & DELIVERY OF THE ICT COMPONENTS ON ONCE -OFF BASIS IN THE METRORAIL GAUTENG REGION.",
-   "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-26T00:00:00+00:00",
-   "closingDate": "2026-12-07T10:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ FOR THE SUPPLY & DELIVERY OF THE  ICT COMPONENTS IN THE METRORAIL GAUTENG REGION..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=efe4574a-52be-42af-9c7f-bdf4ddc21d09.pdf&downloadedFileName=RFQ%20FOR%20THE%20SUPPLY%20%26%20DELIVERY%20OF%20THE%20%20ICT%20COMPONENTS%20IN%20THE%20METRORAIL%20GAUTENG%20REGION..pdf",
-     "format": "pdf",
-     "published": "2026-11-26T10:27:32Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-181092",
    "reference": "RFQ2216f",
@@ -575,145 +535,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-180736",
-   "reference": "R 10421146",
-   "title": "R 10421146 Request for Quotation for professional Services to Rebuild and Reconfigure the IBM FileNet Production Workflow/Front-End Server",
-   "department": "Rand Water",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "server"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b8aed340-4517-4132-908f-2c7acd8d1617.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:48:42Z"
-    },
-    {
-     "title": "R 10421146 Request for Quotation for professional Services to Rebuild and Reconfigure the IBM FileNet Production Workflow Front End Server.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=32c83a7b-2b3d-48bd-a838-7714c558ee04.pdf&downloadedFileName=R%2010421146%20Request%20for%20Quotation%20for%20professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20IBM%20FileNet%20Production%20Workflow%20Front%20End%20Server.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:47:50Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180742",
-   "reference": "R 10421145",
-   "title": "R 10421145 Request for Quotation for Professional Services to Rebuild and Reconfigure the Esri GIS Quality Assurance (QA) Environment",
-   "department": "Rand Water",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "gis"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "R 10421145 Request for Quotation for Professional Services to Rebuild and Reconfigure the Esri GIS Quality Assurance (QA) Environment.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f7d5d10d-7ae2-4e4b-b275-02b38d02db45.pdf&downloadedFileName=R%2010421145%20Request%20for%20Quotation%20for%20Professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20Esri%20GIS%20Quality%20Assurance%20%28QA%29%20Environment.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:55:54Z"
-    },
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c4a1b285-922d-4b00-9ec2-c6966562ef62.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:56:55Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180745",
-   "reference": "R 10421147",
-   "title": "R 10421147 Request for Quotation for professional Services to Rebuild and Reconfigure the SAP ECC 6 EHP 7 ESS/MSS",
-   "department": "Rand Water",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "ess",
-    "sap"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=722c64b7-e5fe-4e45-b9fc-03ea3f8ac595.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T15:08:01Z"
-    },
-    {
-     "title": "R 10421147 Request for Quotation for professional Services to Rebuild and Reconfigure the SAP ECC 6 EHP 7 ESS MSS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0702aea7-5e34-45e4-97a7-27011edc8c7a.pdf&downloadedFileName=R%2010421147%20Request%20for%20Quotation%20for%20professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20SAP%20ECC%206%20EHP%207%20ESS%20MSS.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T15:07:01Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-178541",
    "reference": "E3321DXECOUR1",
    "title": "Provision of access to the Government Property Information System and related Database for Land Development Cape Coastal Cluster for a period of 5 years on an as and when required basis.",
@@ -817,46 +638,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=0f3885f9-f8d2-4302-bb00-fea5e5d2c35a.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form%20%281%29.pdf",
      "format": "pdf",
      "published": "2026-11-17T15:23:08Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180841",
-   "reference": "RFQ/MICT/97/2026",
-   "title": "APPOINTMENT OF A SUBJECT MATTER EXPERT FACILITATOR TO REVIEW TWO REGISTERED OCCUPATIONAL PROGRAMMES – OCCUPATIONAL CERTIFICATE: SOFTWARE ENGINEER AND OCCUPATIONAL CERTIFICATE: SOFTWARE TESTER (PART QUALIFICATION)",
-   "department": "Media, Information and Communication Technologies Sector Education and training Authority (MICT SETA)",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "software"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2026-12-08T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ-MICT-97-2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6f705217-9b37-4513-a4f0-f5a789f62272.pdf&downloadedFileName=RFQ-MICT-97-2026.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T10:22:52Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1256,46 +1037,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=f5784f43-9e1c-4158-9ce4-bfe1e557737e.docx&downloadedFileName=RFQ-RENEWAL%20OF%20BARNOWL%20INTERNAL%20AUDIT%20LICENSES.docx",
      "format": "docx",
      "published": "2026-12-03T08:43:10Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180838",
-   "reference": "RFQ  4801/26",
-   "title": "Appointment of a service provider to provide an ICT certification examination service.",
-   "department": "South African Weather Service",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2026-12-09T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ 4801_unlocked (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9170c64d-ea40-4c0c-af34-84f57fff50e9.pdf&downloadedFileName=RFQ%204801_unlocked%20%281%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T10:09:57Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4275,7 +4016,7 @@
    "reference": "SASSA 10-26-ICT-KZN",
    "title": "INVITATION TO BID FOR THE PROCUREMENT OF FIVE HUNDRED (500) LAPTOPS FOR SASSA KWAZULU-NATAL REGION.",
    "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
+   "category": "End-User Computing",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -4316,7 +4057,7 @@
    "reference": "SASSA 15-26-ICT-KZN",
    "title": "INVITATION TO BID FOR THE PROCUREMENT OF FIFTY (50) DESKTOPS FOR SASSA KWAZULU-NATAL REGION",
    "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
+   "category": "End-User Computing",
    "company": "rtc",
    "matchedTerms": [
     "desktop",
@@ -4357,7 +4098,7 @@
    "reference": "SASSA 16-26-ICT-KZN",
    "title": "SASSA: 16-26-ICT-KZN: INVITATION TO BID FOR THE PROCUREMENT OF THREE HUNDRED (300) LAPTOPS FOR SASSA KWAZULU-NATAL REGION.",
    "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
+   "category": "End-User Computing",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -6540,6 +6281,12 @@
    },
    "documents": [
     {
+     "title": "TENDER DOCUMENT INFORMATION MANAGEMENT SYSTEMS FOR MUNICIPAL HEALTH .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0fb701e7-c50b-4eb3-883a-5c8cc48556de.pdf&downloadedFileName=TENDER%20DOCUMENT%20INFORMATION%20MANAGEMENT%20SYSTEMS%20FOR%20MUNICIPAL%20HEALTH%20.pdf",
+     "format": "pdf",
+     "published": "2026-12-06T15:57:44Z"
+    },
+    {
      "title": "INTERNAL ADVERT-INFORMATION MANAGEMENT SYSTEMS.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=2a5de166-be9d-4240-b555-6d1fbd40f387.pdf&downloadedFileName=INTERNAL%20ADVERT-INFORMATION%20MANAGEMENT%20SYSTEMS.pdf",
      "format": "pdf",
@@ -7294,16 +7041,16 @@
    },
    "documents": [
     {
-     "title": "TOR - CIPC 13 2026 2027 Laptops Desktops and Headsets Tender 2026-2027.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0041fb44-038c-4e33-b73c-c4545d807d42.pdf&downloadedFileName=TOR%20-%20CIPC%2013%202026%202027%20Laptops%20Desktops%20and%20Headsets%20Tender%202026-2027.pdf",
+     "title": "TOR - CIPC 13 2026 2027 Laptops Desktops and Headsets Tender 2026-2027 (2).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9547ed09-0171-468a-9ad3-b4839c94232b.pdf&downloadedFileName=TOR%20-%20CIPC%2013%202026%202027%20Laptops%20Desktops%20and%20Headsets%20Tender%202026-2027%20%282%29.pdf",
      "format": "pdf",
-     "published": "2026-12-03T20:03:18Z"
+     "published": "2026-12-06T19:50:26Z"
     },
     {
-     "title": "CIPC SBD Forms (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b98d957c-7988-4283-b44f-d9ca7e5348a0.pdf&downloadedFileName=CIPC%20SBD%20Forms%20%281%29.pdf",
+     "title": "CIPC SBD Forms (2).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d6ce177e-e06e-4cf3-b35c-cc899a2e8e0f.pdf&downloadedFileName=CIPC%20SBD%20Forms%20%282%29.pdf",
      "format": "pdf",
-     "published": "2026-12-03T20:03:18Z"
+     "published": "2026-12-06T19:50:26Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
