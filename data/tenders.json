@@ -1,163 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-07T15:58:09.187196+00:00",
+ "generatedAt": "2026-12-08T05:37:05.397881+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-20",
- "releasesScanned": 1649,
- "uniqueTenders": 1724,
- "count": 188,
+ "coveredFrom": "2026-11-07",
+ "releasesScanned": 2817,
+ "uniqueTenders": 2842,
+ "count": 191,
  "categories": {
-  "Network & Infrastructure": 25,
-  "Software & Systems": 86,
-  "IT Services & Support": 18,
-  "End-User Computing": 32,
+  "Software & Systems": 90,
+  "IT Services & Support": 25,
+  "End-User Computing": 29,
+  "Network & Infrastructure": 21,
   "Cloud Services": 7,
   "Cybersecurity": 13,
-  "Telecoms & Unified Comms": 7
+  "Telecoms & Unified Comms": 6
  },
  "onlineBriefings": 1,
- "carriedOver": 45,
+ "carriedOver": 8,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-180736",
-   "reference": "R 10421146",
-   "title": "R 10421146 Request for Quotation for professional Services to Rebuild and Reconfigure the IBM FileNet Production Workflow/Front-End Server",
-   "department": "Rand Water",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "server"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b8aed340-4517-4132-908f-2c7acd8d1617.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:48:42Z"
-    },
-    {
-     "title": "R 10421146 Request for Quotation for professional Services to Rebuild and Reconfigure the IBM FileNet Production Workflow Front End Server.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=32c83a7b-2b3d-48bd-a838-7714c558ee04.pdf&downloadedFileName=R%2010421146%20Request%20for%20Quotation%20for%20professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20IBM%20FileNet%20Production%20Workflow%20Front%20End%20Server.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:47:50Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180742",
-   "reference": "R 10421145",
-   "title": "R 10421145 Request for Quotation for Professional Services to Rebuild and Reconfigure the Esri GIS Quality Assurance (QA) Environment",
-   "department": "Rand Water",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "gis"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "R 10421145 Request for Quotation for Professional Services to Rebuild and Reconfigure the Esri GIS Quality Assurance (QA) Environment.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f7d5d10d-7ae2-4e4b-b275-02b38d02db45.pdf&downloadedFileName=R%2010421145%20Request%20for%20Quotation%20for%20Professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20Esri%20GIS%20Quality%20Assurance%20%28QA%29%20Environment.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:55:54Z"
-    },
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c4a1b285-922d-4b00-9ec2-c6966562ef62.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T14:56:55Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180745",
-   "reference": "R 10421147",
-   "title": "R 10421147 Request for Quotation for professional Services to Rebuild and Reconfigure the SAP ECC 6 EHP 7 ESS/MSS",
-   "department": "Rand Water",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "ess",
-    "sap"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-01T00:00:00+00:00",
-   "closingDate": "2026-12-07T23:30:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Returnable Schedules......2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=722c64b7-e5fe-4e45-b9fc-03ea3f8ac595.pdf&downloadedFileName=Returnable%20Schedules......2.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T15:08:01Z"
-    },
-    {
-     "title": "R 10421147 Request for Quotation for professional Services to Rebuild and Reconfigure the SAP ECC 6 EHP 7 ESS MSS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0702aea7-5e34-45e4-97a7-27011edc8c7a.pdf&downloadedFileName=R%2010421147%20Request%20for%20Quotation%20for%20professional%20Services%20to%20Rebuild%20and%20Reconfigure%20the%20SAP%20ECC%206%20EHP%207%20ESS%20MSS.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T15:07:01Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-178541",
    "reference": "E3321DXECOUR1",
@@ -1621,7 +1482,7 @@
    "reference": "RFT111/11/2025/26",
    "title": "Appointment of a systems integrator and turnkey service provider for ICT Infrastructure modernization, managed ICT hardware, software consumable and peripherals on an outright purchase or as service basis.",
    "department": "Madibeng Local Municipality",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -2194,6 +2055,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=0d92e8e5-8cee-42c3-bc89-ba473ba64db7.pdf&downloadedFileName=SBD%202.pdf",
      "format": "pdf",
      "published": "2026-11-20T14:28:37Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-178801",
+   "reference": "SMT29-26-27",
+   "title": "PROVISION OF A GRAP & mSCOA COMPLIANT ANNUAL FINANCIAL STATEMENTS SOFTWARE SOLUTION",
+   "department": "Swellendam Municipality",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "software"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-19T00:00:00+00:00",
+   "closingDate": "2026-12-11T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "SMT29-26-27_Advert.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=58578b8b-4a05-4f7b-93eb-0765126c6500.pdf&downloadedFileName=SMT29-26-27_Advert.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T09:19:06Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3051,6 +2952,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-181544",
+   "reference": "NRWDI/ICT/2026-19",
+   "title": "PROVISION OF AN ADVANCED eSIGNATURE DOCUMENT WORKFLOW SOLUTION FOR 12 MONTHS",
+   "department": "National Radioactive Waste Disposal Institute (NRWDI)",
+   "category": "IT Services & Support",
+   "company": "rtc",
+   "matchedTerms": [
+    "ict"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-07T00:00:00+00:00",
+   "closingDate": "2026-12-14T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "NRWDI RFQ FOR PROVISION OF ADVANCED eSIGNATURE DOCUMENT WORKFLOW SOLUTION PDF.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3002e111-4aa6-4bf8-8994-51f110f806f3.pdf&downloadedFileName=NRWDI%20RFQ%20FOR%20PROVISION%20OF%20ADVANCED%20eSIGNATURE%20DOCUMENT%20WORKFLOW%20SOLUTION%20PDF.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T18:27:47Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-181112",
    "reference": "SAST/RFQ/2026- 2027/634",
    "title": "Supply, installation, configuration, integration, training and commissioning of Sage 200 Evolution Retail Point of Sale (POS) for Front of House (FOH)",
@@ -3688,6 +3629,64 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-181545",
+   "reference": "HO/ICT /10375555/12/2026",
+   "title": "REQUEST FOR QUOTATION OF A SERVICE PROVIDER TO EXECUTE A SPEED GATES PILOT FOR THE REFURBISHMENT AND ACTIVATION OF EASYGATE LX 1800 SPEED GATES, ENABLEMENT OF TAP-IN/TAP-OUT TICKET VALIDATION AND INTEGRATION WITH THE PRASA TICKETING ECOSYSTEM",
+   "department": "Passenger Rail Agency of South Africa",
+   "category": "IT Services & Support",
+   "company": "rtc",
+   "matchedTerms": [
+    "ict"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-07T00:00:00+00:00",
+   "closingDate": "2026-12-15T10:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "COVER PAGE REQUEST FOR QUOTATION FOR SPEED GATES POC 10375555.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=783167a3-25c5-47bf-9998-48858ab563ed.docx&downloadedFileName=COVER%20PAGE%20REQUEST%20FOR%20QUOTATION%20FOR%20SPEED%20GATES%20POC%2010375555.docx",
+     "format": "docx",
+     "published": "2026-12-07T18:45:44Z"
+    },
+    {
+     "title": "SAP Ariba Sourcing User Guide - Supplier Responses E-Tender SPEED GATES POC 10375555.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0377b91d-6f98-4e89-bcfd-9d1d00e23fbd.pdf&downloadedFileName=SAP%20Ariba%20Sourcing%20User%20Guide%20-%20Supplier%20Responses%20E-Tender%20SPEED%20GATES%20POC%2010375555.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T18:44:17Z"
+    },
+    {
+     "title": "SCOPE OF WORK FOR  Speed-gates POC 10375555.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=65a96e27-b7b5-4535-afc6-ce37e2c7c207.docx&downloadedFileName=SCOPE%20OF%20WORK%20FOR%20%20Speed-gates%20POC%2010375555.docx",
+     "format": "docx",
+     "published": "2026-12-07T18:43:37Z"
+    },
+    {
+     "title": "COVER PAGE REQUEST FOR QUOTATION FOR SPEED GATES POC 10375555.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=84cd3e9b-0446-4412-9538-d62a1c3a49c5.docx&downloadedFileName=COVER%20PAGE%20REQUEST%20FOR%20QUOTATION%20FOR%20SPEED%20GATES%20POC%2010375555.docx",
+     "format": "docx",
+     "published": "2026-12-07T18:45:44Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-181085",
    "reference": "HO/ICT/10376302/11/26",
    "title": "REQUEST FOR QUOTATION OF A SERVICE PROVIDER TO SUPPLY AND DELIVER ICT EQUIPMENT FOR WESTERN CAPE",
@@ -4069,7 +4068,7 @@
    "reference": "SASSA 10-26-ICT-KZN",
    "title": "INVITATION TO BID FOR THE PROCUREMENT OF FIVE HUNDRED (500) LAPTOPS FOR SASSA KWAZULU-NATAL REGION.",
    "department": "South African Social Security Agency",
-   "category": "End-User Computing",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -4110,7 +4109,7 @@
    "reference": "SASSA 15-26-ICT-KZN",
    "title": "INVITATION TO BID FOR THE PROCUREMENT OF FIFTY (50) DESKTOPS FOR SASSA KWAZULU-NATAL REGION",
    "department": "South African Social Security Agency",
-   "category": "End-User Computing",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "desktop",
@@ -4151,7 +4150,7 @@
    "reference": "SASSA 16-26-ICT-KZN",
    "title": "SASSA: 16-26-ICT-KZN: INVITATION TO BID FOR THE PROCUREMENT OF THREE HUNDRED (300) LAPTOPS FOR SASSA KWAZULU-NATAL REGION.",
    "department": "South African Social Security Agency",
-   "category": "End-User Computing",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -4326,7 +4325,7 @@
    "reference": "IZIKO-RFQ- CSM20-2026 CLOUD VOIP TELEPHONE SOLUTIO",
    "title": "CLOUD VOIP TELEPHONE SOLUTION MICROSOFT TEAMS\r\nPHONE FOR IZIKO MUSEUMS SOUTH AFRICA",
    "department": "Iziko Museums of Cape Town",
-   "category": "Telecoms & Unified Comms",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "cloud",
@@ -5244,7 +5243,7 @@
    "reference": "RFQ 4800/26",
    "title": "Supply, delivery and installation of an 8KW Battery backup system at Balfour",
    "department": "South African Weather Service",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -7552,7 +7551,7 @@
    "reference": "COJ/EISD01/26-27",
    "title": "Appointment of a Service provider to Drill, install and Commission\r\nof Groundwater Monitoring Network System across the City of\r\nJohannesburg for a Period not exceeding one Year.",
    "department": "City Council of Johannesburg",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "network",
@@ -7846,6 +7845,52 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=01e86de6-ceb0-482e-bfeb-2a1431a148f7.pdf&downloadedFileName=BID%20DOCUMENT-MICT-SETA-CYB-12-2026.pdf",
      "format": "pdf",
      "published": "2026-12-07T13:44:36Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-181540",
+   "reference": "RAF-2026-00083",
+   "title": "APPOINTMENT OF A SUITABLY QUALIFIED SERVICE PROVIDER TO CONVERT AND MIGRATE THE RAF’S SAP ECC 6.0 AND SAP ASSOCIATED APPLICATIONS TO SAP S/4HANA PCE AND IMPLEMENT AND INTEGRATE SAP SUCCESSFACTORS MODULES.",
+   "department": "Road Accident Fund",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "sap"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-07T00:00:00+00:00",
+   "closingDate": "2027-01-22T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFB RAF 2026 00083 SAP Migration 07 12 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=87ecb5eb-ef53-47bf-be3d-2d0fb38f4f8f.pdf&downloadedFileName=RFB%20RAF%202026%2000083%20SAP%20Migration%2007%2012%202026.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T17:44:27Z"
+    },
+    {
+     "title": "ANNEXURE B QUESTION AND ANSWERS FROM PREVIOUS WITHDRAWN PROCESS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ff5e1743-49e5-48dd-b929-ff520e6efa0f.pdf&downloadedFileName=ANNEXURE%20B%20QUESTION%20AND%20ANSWERS%20FROM%20PREVIOUS%20WITHDRAWN%20PROCESS.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T17:44:53Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8206,7 +8251,7 @@
    "reference": "CS 02/2026",
    "title": "CS 02/2026: SUPPLY, DELIVER AND SETUP AN ENTERPRISE GIS SERVER FOR A PERIOD OF THREE YEARS",
    "department": "Alfred Duma Local Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "gis",
@@ -8321,6 +8366,47 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=bf87ec09-4b3f-4a37-8c9b-e9f3a7eba98d.pdf&downloadedFileName=LDPWRI-ICT-20692.pdf",
      "format": "pdf",
      "published": "2026-12-02T16:05:32Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180152",
+   "reference": "CS 03/2026",
+   "title": "CS 03/2026: SUPPLY, DELIVER AND SETUP A BACKUP SERVER FOR A PERIOD OF THREE YEARS",
+   "department": "Alfred Duma Local Municipality",
+   "category": "Network & Infrastructure",
+   "company": "rtc",
+   "matchedTerms": [
+    "backup",
+    "server"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-27T00:00:00+00:00",
+   "closingDate": "2027-01-26T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "CS 03 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=eff97c70-5c0d-418a-a3ae-714fed82c3c8.pdf&downloadedFileName=CS%2003%202026.pdf",
+     "format": "pdf",
+     "published": "2026-11-27T08:45:46Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8993,7 +9079,7 @@
    "reference": "RFB 3316-2026 (ERP NO 556021)",
    "title": "Request for Bid For the Proposal to Refresh and Upgrade the ADVA FSP3000 WDM Support and Maintenance at Numerus and BETA Data Centre for a Period of 3 Years. Non Compulsory Virtual Briefing Session Will Be Held on 14 December 2026 at 11h00am.",
    "department": "State Information Technology Agency",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "data centre",
@@ -9293,6 +9379,59 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=6eaaeffd-8ce2-4d40-9f15-f85e2ff01782.pdf&downloadedFileName=Addendum%20SD%20WAN%20Timeline%20of%20the%20Bid%20Process.pdf",
      "format": "pdf",
      "published": "2026-11-13T13:37:19Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-181552",
+   "reference": "HO/PGC/ICT/523/10/2026",
+   "title": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE UPGRADE OF PRASA’S EXISTING ENTERPRISE NETWORK TO ENABLE NETWORK TRAFFIC STEERING, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AS-AND-WHEN-REQUIRED BASIS.",
+   "department": "Passenger Rail Agency of South Africa",
+   "category": "IT Services & Support",
+   "company": "rtc",
+   "matchedTerms": [
+    "ict",
+    "network"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-07T00:00:00+00:00",
+   "closingDate": "2027-01-29T12:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Scope of Works - Enterprise Network.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=142b4df3-0823-4699-b901-283d65db96b1.pdf&downloadedFileName=Scope%20of%20Works%20-%20Enterprise%20Network.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T20:18:54Z"
+    },
+    {
+     "title": "SAP Ariba Sourcing User Guide - Supplier Responses E-Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d4923ece-473e-487b-9caa-52a7510d7ab3.pdf&downloadedFileName=SAP%20Ariba%20Sourcing%20User%20Guide%20-%20Supplier%20Responses%20E-Tender.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T20:18:09Z"
+    },
+    {
+     "title": "BID COVER - Enterprise Network.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f144e984-1046-4f87-a85f-fd10bd6ccf42.docx&downloadedFileName=BID%20COVER%20-%20Enterprise%20Network.docx",
+     "format": "docx",
+     "published": "2026-12-07T20:17:00Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
