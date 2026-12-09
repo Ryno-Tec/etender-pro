@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-08T22:31:49.506071+00:00",
+ "generatedAt": "2026-12-09T07:21:28.593495+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-17",
- "releasesScanned": 2150,
- "uniqueTenders": 2180,
+ "coveredFrom": "2026-11-25",
+ "releasesScanned": 1287,
+ "uniqueTenders": 1392,
  "count": 193,
  "categories": {
-  "Software & Systems": 86,
-  "Network & Infrastructure": 25,
+  "Software & Systems": 92,
+  "IT Services & Support": 23,
+  "Network & Infrastructure": 21,
   "Cloud Services": 7,
-  "End-User Computing": 28,
-  "Cybersecurity": 15,
-  "Telecoms & Unified Comms": 8,
-  "IT Services & Support": 24
+  "End-User Computing": 32,
+  "Telecoms & Unified Comms": 7,
+  "Cybersecurity": 11
  },
  "onlineBriefings": 1,
- "carriedOver": 23,
+ "carriedOver": 65,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -115,6 +115,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=f5784f43-9e1c-4158-9ce4-bfe1e557737e.docx&downloadedFileName=RFQ-RENEWAL%20OF%20BARNOWL%20INTERNAL%20AUDIT%20LICENSES.docx",
      "format": "docx",
      "published": "2026-12-03T08:43:10Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180838",
+   "reference": "RFQ  4801/26",
+   "title": "Appointment of a service provider to provide an ICT certification examination service.",
+   "department": "South African Weather Service",
+   "category": "IT Services & Support",
+   "company": "rtc",
+   "matchedTerms": [
+    "ict"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-02T00:00:00+00:00",
+   "closingDate": "2026-12-09T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ 4801_unlocked (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9170c64d-ea40-4c0c-af34-84f57fff50e9.pdf&downloadedFileName=RFQ%204801_unlocked%20%281%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-02T10:09:57Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -352,47 +392,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-180901",
-   "reference": "RFQ/ICT/26/27/241(1)",
-   "title": "PROVISION OF MIMECAST EMAIL CONTINUITY AND ARCHIVING SOLUTIONS FOR 12 MONTHS",
-   "department": "Manufacturing, Engineering and Related Services SETA (merSETA)",
-   "category": "Cybersecurity",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict",
-    "mimecast"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2026-12-09T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ-MIMECAST EMAIL CONTINUITY AND ARCHIVING SOLUTIONS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8b0f708f-2f68-4325-94b5-1276bf3c4ae2.pdf&downloadedFileName=RFQ-MIMECAST%20EMAIL%20CONTINUITY%20AND%20ARCHIVING%20SOLUTIONS.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T15:02:56Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-180717",
    "reference": "ICTUNIT01122026GP",
    "title": "Remediation of Finance audit findings and configuration of financial period capture and\r\nposting controls on Microsoft Dynamics GP (Great Plains) 2018",
@@ -428,48 +427,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=76c3cfbc-ae6d-4be8-8f1c-7c934e03ca61.pdf&downloadedFileName=RFQ%20-%20GP%202018%20Audit%20Remediation%20and%20Financial%20Period%20Controls%20-09.pdf",
      "format": "pdf",
      "published": "2026-12-01T13:54:14Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180857",
-   "reference": "RFQJW00105SM2026",
-   "title": "Provision of Treasury Management System Licenses, Maintenance and Support",
-   "department": "Johannesburg Water",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "license",
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2026-12-09T16:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQJW00105SM2026-Provision of Treasury Management System Licenses, Maintenance and Support.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c44dcbd0-c686-4539-8cfe-40e4c762f798.pdf&downloadedFileName=RFQJW00105SM2026-Provision%20of%20Treasury%20Management%20System%20Licenses%2C%20Maintenance%20and%20Support.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T11:49:23Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -934,59 +891,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=44c57265-7b35-4601-ac7e-72bc491cc72e.pdf&downloadedFileName=Request%20for%20Proposal.pdf",
      "format": "pdf",
      "published": "2026-12-01T13:36:19Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180354",
-   "reference": "BID/NC062/07/2026-2027",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE IMPLEMENTATION OF PERFORMANCE MANAGEMENT SYSTEM FOR THE NAMA KHOI MUNICIPALITY IN TERMS OF ALL APPLICABLE LEGISLATION FOR A PERIOD OF THREE (3) YEARS",
-   "department": "Nama Khoi Local Municipality",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-27T00:00:00+00:00",
-   "closingDate": "2026-12-11T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "BIDNC062-07-2026-2027 PERFORMANCE - Final - TENDER DOCUMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=228c7b38-be1d-4203-afcd-60c5910a19b1.pdf&downloadedFileName=BIDNC062-07-2026-2027%20PERFORMANCE%20-%20Final%20-%20TENDER%20DOCUMENT.pdf",
-     "format": "pdf",
-     "published": "2026-11-27T16:08:47Z"
-    },
-    {
-     "title": "ADDENDUM BID_NC062_07_2026-2027.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=95e005fb-7b45-45a9-ae0e-bad9ad2da867.pdf&downloadedFileName=ADDENDUM%20BID_NC062_07_2026-2027.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T16:28:51Z"
-    },
-    {
-     "title": "Final Advert.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=495b3f4b-31a7-4cfc-b298-dae31d3b6739.pdf&downloadedFileName=Final%20Advert.pdf",
-     "format": "pdf",
-     "published": "2026-11-27T16:08:47Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3718,7 +3622,7 @@
    "reference": "SASSA 10-26-ICT-KZN",
    "title": "INVITATION TO BID FOR THE PROCUREMENT OF FIVE HUNDRED (500) LAPTOPS FOR SASSA KWAZULU-NATAL REGION.",
    "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
+   "category": "End-User Computing",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -3759,7 +3663,7 @@
    "reference": "SASSA 15-26-ICT-KZN",
    "title": "INVITATION TO BID FOR THE PROCUREMENT OF FIFTY (50) DESKTOPS FOR SASSA KWAZULU-NATAL REGION",
    "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
+   "category": "End-User Computing",
    "company": "rtc",
    "matchedTerms": [
     "desktop",
@@ -3800,7 +3704,7 @@
    "reference": "SASSA 16-26-ICT-KZN",
    "title": "SASSA: 16-26-ICT-KZN: INVITATION TO BID FOR THE PROCUREMENT OF THREE HUNDRED (300) LAPTOPS FOR SASSA KWAZULU-NATAL REGION.",
    "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
+   "category": "End-User Computing",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -3933,7 +3837,7 @@
    "reference": "T71/11/26",
    "title": "APPOINTMENT OF A SERVICE PROVIDER UNDER A CO-SOURCING ARRANGEMENT TO PROVIDE INFORMATION TECHNOLOGY AUDIT, CYBERSECURITY, SAP SECURITY AND APPLICATION CONTROLS REVIEW SERVICES",
    "department": "Industrial Development Corporation of South Africa Limited",
-   "category": "Cybersecurity",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
@@ -3975,7 +3879,7 @@
    "reference": "IZIKO-RFQ- CSM20-2026 CLOUD VOIP TELEPHONE SOLUTIO",
    "title": "CLOUD VOIP TELEPHONE SOLUTION MICROSOFT TEAMS\r\nPHONE FOR IZIKO MUSEUMS SOUTH AFRICA",
    "department": "Iziko Museums of Cape Town",
-   "category": "Telecoms & Unified Comms",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "cloud",
@@ -4973,7 +4877,7 @@
    "reference": "RFQ 4800/26",
    "title": "Supply, delivery and installation of an 8KW Battery backup system at Balfour",
    "department": "South African Weather Service",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -6823,6 +6727,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-179847",
+   "reference": "NDA03/FIN01/26",
+   "title": "TERMS OF REFERENCE: THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND DELIVER A TOTAL OF 53 LAPTOPS AND 53 LAPTOP BACK-PACKS TO THE NATIONAL DEVELOPMENT AGENCY (NDA).",
+   "department": "National Development Agency",
+   "category": "End-User Computing",
+   "company": "rtc",
+   "matchedTerms": [
+    "laptop"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-25T00:00:00+00:00",
+   "closingDate": "2027-01-15T12:00:00+00:00",
+   "procurementMethod": "SITA contract",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "TORs 53 Laptop and 53 Backpacks_Final.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=13735efb-3eaf-44c9-b2fc-4a969576b79b.pdf&downloadedFileName=TORs%2053%20Laptop%20and%2053%20Backpacks_Final.pdf",
+     "format": "pdf",
+     "published": "2026-11-25T14:03:34Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-179864",
    "reference": "NDA03/FIN02/26",
    "title": "THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND DELIVER A TOTAL OF 53 LAPTOPS AND 53 LAPTOP BACK-PACKS TO THE NATIONAL DEVELOPMENT AGENCY (NDA).",
@@ -7006,7 +6950,7 @@
    "reference": "SAMSA/113(1)/2025/26",
    "title": "REQUEST FOR PROPOSALS FROM ACCREDITED SERVICE PROVIDERS TO REPLACE THREE (3) DELL R730 AND ONE (1) R740 SERVERS WITH FOUR (4) NEW DELL R760 SERVERS, INCLUDING A 5-YEAR PROSUPPORT AND 4HR MISSION CRITICAL WARRANTY (60 MONTHS), AND TO PROCURE ONCE-OFF PROFESSIONAL SERVICES FOR IMPLEMENTATION BY CERTIFIED DELL, VMWARE, VEEAM, AND DELL STORAGE PARTNERS FOR SAMSA.",
    "department": "South African Maritime Safety Authority",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "server",
@@ -7411,7 +7355,7 @@
    "reference": "COJ/EISD01/26-27",
    "title": "Appointment of a Service provider to Drill, install and Commission\r\nof Groundwater Monitoring Network System across the City of\r\nJohannesburg for a Period not exceeding one Year.",
    "department": "City Council of Johannesburg",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "network",
@@ -8117,7 +8061,7 @@
    "reference": "CS 02/2026",
    "title": "CS 02/2026: SUPPLY, DELIVER AND SETUP AN ENTERPRISE GIS SERVER FOR A PERIOD OF THREE YEARS",
    "department": "Alfred Duma Local Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "gis",
@@ -8199,7 +8143,7 @@
    "reference": "LDPWRI-ICT/20692",
    "title": "Appointment of service provider to supply, implement , operate, support and maintain a Next Generation Firewall-LED secure SD-WAN solution as a service for Head Office and 5 District Offices for a period of thirty-six months for a panel of service provider under RFB 1183/20222 SITA CONTRACT",
    "department": "Limpopo - Public Works",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -8371,7 +8315,7 @@
    "reference": "012/2026/27",
    "title": "Appointment of Service Provider to upgrade, install, and maintain anti-virus software for a period of three (03) years",
    "department": "King Sabata Dalindyebo Local Municipality",
-   "category": "Cybersecurity",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "anti-virus",
@@ -9131,6 +9075,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-181738",
+   "reference": "SASSA-18-26-ICT-WC",
+   "title": "Appointment of a service provider for the supply and delivery of biometric fingerprint scanners to be advertised for Western Cape.",
+   "department": "South African Social Security Agency",
+   "category": "IT Services & Support",
+   "company": "rtc",
+   "matchedTerms": [
+    "ict"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-09T00:00:00+00:00",
+   "closingDate": "2027-01-29T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "SASSA 18-26-ICT-WC Appointment of a service provider for the supply and delivery of biometric fingerprint scanners.PDF",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4d3519a9-f0d1-4198-987f-755340e93ec9.PDF&downloadedFileName=SASSA%2018-26-ICT-WC%20Appointment%20of%20a%20service%20provider%20for%20the%20supply%20and%20delivery%20of%20biometric%20fingerprint%20scanners.PDF",
+     "format": "pdf",
+     "published": "2026-12-09T08:06:47Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-181674",
    "reference": "DOT/18/2026/PT",
    "title": "APPOINTMENT OF A SERVICE PROVIDER /CONSULTANT FOR THE PROVISION OF TECHNICAL SUPPORT TO THE DEPARTMENT AND MONITORING OF INTEGRATED PUBLIC TRANSPORT NETWORKS(IPTN) IN CLUSTER B MUNICIPALITIES (ETHEKWINI, MANGAUNG, MSUNDUZI AND POLOKWANE) FOR A PERIOD OF 36 MONTHS.",
@@ -9254,7 +9238,7 @@
    "reference": "RFB 3316-2026 (ERP NO 556021)",
    "title": "Request for Bid For the Proposal to Refresh and Upgrade the ADVA FSP3000 WDM Support and Maintenance at Numerus and BETA Data Centre for a Period of 3 Years. Non Compulsory Virtual Briefing Session Will Be Held on 14 December 2026 at 11h00am.",
    "department": "State Information Technology Agency",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "data centre",

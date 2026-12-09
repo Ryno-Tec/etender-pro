@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-08T22:31:49.506071+00:00",
+ "generatedAt": "2026-12-09T07:21:28.593495+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-17",
- "releasesScanned": 2150,
- "uniqueTenders": 2180,
- "count": 269,
+ "coveredFrom": "2026-11-25",
+ "releasesScanned": 1287,
+ "uniqueTenders": 1392,
+ "count": 268,
  "categories": {
-  "Facilities Maintenance": 154,
-  "Supply & Consumables": 55,
-  "Agriculture": 41,
-  "Grounds & Landscaping": 19
+  "Facilities Maintenance": 149,
+  "Supply & Consumables": 59,
+  "Grounds & Landscaping": 20,
+  "Agriculture": 40
  },
  "onlineBriefings": 0,
- "carriedOver": 49,
+ "carriedOver": 105,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -705,95 +705,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=c5f44b25-f2c1-43f2-aebc-6421bd68c6bd.pdf&downloadedFileName=APPOINTMENT%20OF%20A%20QUALIFIED%20PLUMBING.pdf",
      "format": "pdf",
      "published": "2026-12-04T13:46:38Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180879",
-   "reference": "JDADPF/RM-SALISBURY/12/2026",
-   "title": "RFQ – EXTERIOR REPAIRS AND MAINTENANCE WORKS AT SALISBURY HOUSE FOR A PERIOD OF 3 MONTHS",
-   "department": "Johannesburg Development Agency",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "repairs",
-    "repairs and maintenance"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2026-12-09T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ  EXTERIOR REPAIRS AND MAINTENANCE WORKS AT SALISBURY HOUSE FOR A PERIOD OF 3 MONTHS FV.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f5bbc39f-4648-4914-a7e4-a541db0911aa.pdf&downloadedFileName=RFQ%20%20EXTERIOR%20REPAIRS%20AND%20MAINTENANCE%20WORKS%20AT%20SALISBURY%20HOUSE%20FOR%20A%20PERIOD%20OF%203%20MONTHS%20FV.pdf",
-     "format": "pdf",
-     "published": "2026-12-04T11:37:37Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180961",
-   "reference": "SGR/TRAIN-CLEANING/GER/YARD/01/12/2026",
-   "title": "APPOINTMENT OF CONTRACTOR FOR DAILY SEMI INTENSIVE AND PERIODIC INTENSIVE TRAIN CLEANING SERVICE PROVIDER IN SGR (GERMISTON STAGING YARD) FOR A PERIOD OF 24 MONTHS.",
-   "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "tractor"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2026-12-09T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "36.2. Master RFQ GERMISTON STAGING YARD TRAIN CLEANING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c650afe4-e130-4d5f-9a27-be0b7163dd0d.pdf&downloadedFileName=36.2.%20Master%20RFQ%20GERMISTON%20STAGING%20YARD%20TRAIN%20CLEANING.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T19:44:57Z"
-    },
-    {
-     "title": "Germiston Yard specification.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4726a6d8-fa23-493a-8377-e74b465d17b3.pdf&downloadedFileName=Germiston%20Yard%20specification.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T19:50:42Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1522,58 +1433,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-180382",
-   "reference": "RFQ 12270",
-   "title": "THE REFURBISHMENT OF PERIMETER ROAD FENCE LIGHTING PROJECT AT KING PHALO AIRPORT FOR A PERIOD OF EIGHTEEN - (18) MONTHS.",
-   "department": "Airports Company of South Africa",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "refurbish"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-27T00:00:00+00:00",
-   "closingDate": "2026-12-10T16:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "NEC3-ECC_- Perimeter Road Fence Lighting.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=524165f9-85f5-47ce-9c5d-5d1f85e59814.pdf&downloadedFileName=NEC3-ECC_-%20Perimeter%20Road%20Fence%20Lighting.pdf",
-     "format": "pdf",
-     "published": "2026-11-27T19:46:41Z"
-    },
-    {
-     "title": "ANNEXURE A- Price Schedule_UNPRICED Bill.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4635d120-f581-4358-ade5-6a4b567e7843.xlsx&downloadedFileName=ANNEXURE%20A-%20Price%20Schedule_UNPRICED%20Bill.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-07T12:00:40Z"
-    },
-    {
-     "title": "CIDB Bid document RFQ12270.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=964ffa9e-7f39-44ec-bbfe-b938179d8e2d.pdf&downloadedFileName=CIDB%20Bid%20document%20RFQ12270.pdf",
-     "format": "pdf",
-     "published": "2026-11-27T19:46:41Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-181196",
    "reference": "Q62-2026-27",
    "title": "ADVERTISEMENT: APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY AND DELIVERY OF HEAVY-DUTY INDUSTRIAL SELF-PROPELLED PETROL LAWNMOWERS, EACH COMPLETE WITH A COMPATIBLE TRAILING OPERATOR SEAT, SUITABLE FOR FREQUENT MUNICIPAL HORTICULTURAL AND GROUNDS MAINTENANCE OPERATIONS",
@@ -1963,7 +1822,7 @@
    "reference": "RFB010/26/27",
    "title": "PLACEMENT OF 3 X FULLY AUTOMATED IMMUNOHISTOCHEMISTRY STAINERS FOR CHRIS HANI BARAGWANTH ACADEMIC HOSPITAL INCLUDING REAGENTS, CONSUMABLES, SERVICE AND MAINTENANCE FOR A PERIOD OF FIVE (5) YEARS.",
    "department": "National Health Laboratory Service",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -4040,6 +3899,59 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-180198",
+   "reference": "27/2026/GAU/ROL",
+   "title": "REQUEST FOR QUOTATION (RFQ) FOR THE APPOINTMENT OF A CONTRACTOR (4GB) FOR DESIGN, DELIVERY AND INSTALLATION HALF LINE 8 AND 9 ROOF PLATFORM IN THE MAINTENANCE WORKSHOP FOR BRAAMFONTEIN ROLLING STOCK MAINTENANCE FACILITIES",
+   "department": "Passenger Rail Agency of South Africa",
+   "category": "Agriculture",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "tractor"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-27T00:00:00+00:00",
+   "closingDate": "2026-12-14T10:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "ANNEXURE_B BOQ BRR ROOF_ACCESS PIT 8_and_9.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c21c0ffc-5603-4fa9-9d8c-7d905f26a2cf.pdf&downloadedFileName=ANNEXURE_B%20BOQ%20BRR%20ROOF_ACCESS%20PIT%208_and_9.pdf",
+     "format": "pdf",
+     "published": "2026-11-27T11:18:44Z"
+    },
+    {
+     "title": "RFQ-27.2026.GAU-ROL.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7d510c50-4842-4bce-b78d-bf78c72df67e.pdf&downloadedFileName=RFQ-27.2026.GAU-ROL.pdf",
+     "format": "pdf",
+     "published": "2026-11-30T11:49:17Z"
+    },
+    {
+     "title": "Roof Access Design Drawings.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=96e076f9-dca6-4bba-a6de-e41aa21a4cf4.zip&downloadedFileName=Roof%20Access%20Design%20Drawings.zip",
+     "format": "zip",
+     "published": "2026-11-27T11:19:45Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-178309",
    "reference": "KZN ULM 21/26/27",
    "title": "THREE- YEAR CONTRACT - MOWING OF VERGES, CEMETERIES, RECREATIONAL FACILITIES AND OPEN SPACES IN GINGINDLOVU CLUSTER 2",
@@ -4630,52 +4542,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=8da0c831-57b6-495b-adf0-1e51685dd93c.pdf&downloadedFileName=RFQ103366273%20SUPPLY%20AND%20DELIVERY%20OF%20SPARE%20PARTS%20ELECTRICAL%20%26%20PLUMBING%2802%29.pdf",
      "format": "pdf",
      "published": "2026-12-04T10:20:50Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180576",
-   "reference": "RFQ/110/171/2026",
-   "title": "CONSTRUCTION OF STOREROOM AT TSHIVHASE AGRICULTURAL COOPERATIVE - THATHE VONDO",
-   "department": "South African Forestry Company Limited",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "agricultur"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-30T00:00:00+00:00",
-   "closingDate": "2026-12-14T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ1101712026 CONSTRUCTION OF STORE ROOM AT TSHIVASE THATHE VONDO  .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e8c182be-6f0d-4d94-9299-1d4e9a1a02e9.pdf&downloadedFileName=RFQ1101712026%20CONSTRUCTION%20OF%20STORE%20ROOM%20AT%20TSHIVASE%20THATHE%20VONDO%20%20.pdf",
-     "format": "pdf",
-     "published": "2026-11-30T15:58:44Z"
-    },
-    {
-     "title": "Building plan - Tshivhase cooperative.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9fbe54a9-d24b-4539-b138-9569a44c3ccf.pdf&downloadedFileName=Building%20plan%20-%20Tshivhase%20cooperative.pdf",
-     "format": "pdf",
-     "published": "2026-11-30T16:01:36Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -10118,7 +9984,7 @@
    "reference": "ZNB 3002/2026-H",
    "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
    "department": "Kwazulu Natal - Health",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "buildings",
@@ -10400,7 +10266,7 @@
    "reference": "NRF RIISA BUILD/54/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER WITH CIDB GRADE OF 3SH OR HIGHER FOR PROVISION OF GARDEN MAINTENANCE FOR A PERIOD OF 60 MONTHS AT THE NATIONAL RESEARCH FOUNDATION, PRETORIA",
    "department": "National Research Foundation",
-   "category": "Facilities Maintenance",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -11277,7 +11143,7 @@
    "reference": "SD03/2026",
    "title": "Terms of reference for the appointment of a service provider to render General Cleaning, Scheduled pest control, and sanitary waste disposal services at the Department of Social Development national head office, HSRC building, 134 Pretorius street, Pretoria, and the Gender based violence command Centre, Skietpoort street, Salvokop, for a period of 36months.",
    "department": "Social Development",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -12200,7 +12066,7 @@
    "reference": "RCCH30/2025",
    "title": "FOR THE REMOVAL OF WET WASTE, RECYCLING OF WASTE, REMOVAL OF SCRAP METAL, AND THE DEEP CLEANING, SANITISING, AND MAINTENANCE OF ALL GREASE MANAGEMENT SYSTEMS (FAT TRAPS) AT RED CROSS WAR MEMORIAL CHILDREN’S HOSPITAL FOR A PERIOD OF THREE (3) YEARS",
    "department": "Western Cape - Health",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -12897,6 +12763,49 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-181736",
+   "reference": "OTT/463/202711",
+   "title": ": External Repairs, Refurbishment and Painting of the Operations, Administration and Medical Buildings and Building 11 at Denel Aerospace (Overberg Test Range Campus)",
+   "department": "DENEL (Pty) Ltd",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "buildings",
+    "painting",
+    "refurbish",
+    "repairs"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-09T00:00:00+00:00",
+   "closingDate": "2027-01-29T11:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "OTT-463-202711 OTR Final Rev1 sm.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=526c2b32-9e2f-4c8d-914d-00d0ae8e543d.pdf&downloadedFileName=OTT-463-202711%20OTR%20Final%20Rev1%20sm.pdf",
+     "format": "pdf",
+     "published": "2026-12-09T07:47:29Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-181276",
    "reference": "TENDER MN 146/2026",
    "title": "TENDER MN 146/2026 - SUPPLY AND DELIVERY OF ELECTRICAL ARC FLASH, FLAME-RETARDANT AND MECHANICAL WORKSHOP PERSONAL PROTECTIVE CLOTHING FOR A PERIOD OF THREE (3) YEARS",
@@ -13053,6 +12962,59 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=8a9bfe3f-d3cb-44c2-a9f7-f9aca9a4b790.pdf&downloadedFileName=49S_2026_27%20-%20Notice%204.pdf",
      "format": "pdf",
      "published": "2026-11-10T08:16:00Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-181734",
+   "reference": "TDN-ID013234",
+   "title": "The Refurbishment Service to 1st Floor A6 Building Office Space.",
+   "department": "DENEL (Pty) Ltd",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "refurbish"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-09T00:00:00+00:00",
+   "closingDate": "2027-02-02T11:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "A6_First_Floor_Technical_Specification_Rev00.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=587dfbe3-2349-4064-b8ce-587dcea14a98.pdf&downloadedFileName=A6_First_Floor_Technical_Specification_Rev00.pdf",
+     "format": "pdf",
+     "published": "2026-12-09T07:00:54Z"
+    },
+    {
+     "title": "A6-1 SCM-FM Rev 1A Red LKine DWG for changes.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=50d64edc-db10-4849-9018-5e3d6753c72d.pdf&downloadedFileName=A6-1%20SCM-FM%20Rev%201A%20Red%20LKine%20DWG%20for%20changes.pdf",
+     "format": "pdf",
+     "published": "2026-12-09T07:00:54Z"
+    },
+    {
+     "title": "RFP_Office_Refurbishment_Version 01.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=96b0d0ea-a284-4596-8e2c-6c55e9864ef5.pdf&downloadedFileName=RFP_Office_Refurbishment_Version%2001.pdf",
+     "format": "pdf",
+     "published": "2026-12-09T07:00:54Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
