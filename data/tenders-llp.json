@@ -1,62 +1,21 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-16T05:20:21.072488+00:00",
+ "generatedAt": "2026-12-16T20:30:46.855650+00:00",
  "lookbackDays": 60,
  "coveredFrom": "2026-11-24",
- "releasesScanned": 2010,
- "uniqueTenders": 2015,
+ "releasesScanned": 2056,
+ "uniqueTenders": 2096,
  "count": 229,
  "categories": {
-  "Agriculture": 33,
-  "Supply & Consumables": 39,
-  "Facilities Maintenance": 141,
-  "Grounds & Landscaping": 16
+  "Supply & Consumables": 46,
+  "Facilities Maintenance": 135,
+  "Grounds & Landscaping": 16,
+  "Agriculture": 32
  },
  "onlineBriefings": 0,
  "carriedOver": 35,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-180502",
-   "reference": "19/1/1/105HQ (26/27)",
-   "title": "APPOINTMENT OF A CONTRACTOR FOR REPLACEMENT OF BURST GEYSERS AT SILVERPARK, PHUMULANI ADMIN BLOCK, BLOCK E STATIONARY STORE, BLOCK A 4TH FLOOR AND REPAIR OF FAULTY GEYSER AT VERITUS BLOCK E",
-   "department": "South African Police Service",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "repair",
-    "tractor"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-30T00:00:00+00:00",
-   "closingDate": "2026-12-16T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "GEYSERS QUOTATION DOCUMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4cbe0cc6-95ae-4e0b-8432-0434e356f0e2.pdf&downloadedFileName=GEYSERS%20QUOTATION%20DOCUMENT.pdf",
-     "format": "pdf",
-     "published": "2026-11-30T11:48:34Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-182083",
    "reference": "36479/TNP/2026-27",
@@ -383,6 +342,52 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=f5301683-b325-490b-b50c-db3987f1eef8.pdf&downloadedFileName=QUOTATION%20DOCUMENT.pdf",
      "format": "pdf",
      "published": "2026-11-30T12:03:12Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-179679",
+   "reference": "DLRRD (CRD-14) 2026/27",
+   "title": "THE APPOINTMENT OF A SERVICE PROVIDER TO RENDER HYGIENE SERVICES FOR THE DEPARTMENT OF LAND REFORM AND RURAL DEVELOPMENT SOUTH GAUTENG DEEDS REGISTRY: JOHANNESBURG FOR A PERIOD OF 36 MONTHS.",
+   "department": "Department of  Land Reform and Rural Development",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "hygiene services"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-24T00:00:00+00:00",
+   "closingDate": "2026-12-17T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "BID DOCUMENT _DLRRD (CRD-14)2026-2027.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=63235606-6cb3-45d2-a5ef-8dbf05358862.pdf&downloadedFileName=BID%20DOCUMENT%20_DLRRD%20%28CRD-14%292026-2027.pdf",
+     "format": "pdf",
+     "published": "2026-11-24T15:16:44Z"
+    },
+    {
+     "title": "Addendum Notice- Bid (DLRRD (CRD-14) 2026-27 (002).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bed06017-9869-469b-acb1-c6534558759a.pdf&downloadedFileName=Addendum%20Notice-%20Bid%20%28DLRRD%20%28CRD-14%29%202026-27%20%28002%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T15:43:51Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3734,7 +3739,7 @@
    "reference": "ZNB 3002/2026-H",
    "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
    "department": "Kwazulu Natal - Health",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "buildings",
@@ -5532,7 +5537,7 @@
    "reference": "SD03/2026",
    "title": "Terms of reference for the appointment of a service provider to render General Cleaning, Scheduled pest control, and sanitary waste disposal services at the Department of Social Development national head office, HSRC building, 134 Pretorius street, Pretoria, and the Gender based violence command Centre, Skietpoort street, Salvokop, for a period of 36months.",
    "department": "Social Development",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -8023,7 +8028,7 @@
    "reference": "RCCH30/2025",
    "title": "FOR THE REMOVAL OF WET WASTE, RECYCLING OF WASTE, REMOVAL OF SCRAP METAL, AND THE DEEP CLEANING, SANITISING, AND MAINTENANCE OF ALL GREASE MANAGEMENT SYSTEMS (FAT TRAPS) AT RED CROSS WAR MEMORIAL CHILDREN’S HOSPITAL FOR A PERIOD OF THREE (3) YEARS",
    "department": "Western Cape - Health",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -9583,7 +9588,7 @@
    "reference": "RFB008/26/27",
    "title": "PLACEMENT OF AN AUTOMATED CHROMOSOMAL MICROARRAY PLATFORM INCLUDING REAGENTS, CONSUMABLES, SERVICE AND MAINTENANCE FOR A PERIOD OF FIVE (5) YEARS FOR BRAAMFONTEIN HUMAN GENETICS LABORATORY.",
    "department": "National Health Laboratory Service",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -10163,7 +10168,7 @@
    "reference": "E3899GXGPLET",
    "title": "LETHABO POWER STATION UNDERGROUND SERVICES INFRASTRUCTURE (SEPTIC TANK, SEWERAGE SUMP’S STRUCTURE, SEWER MANHOLES, SEWER PIPELINE) CLEANING AND MAINTENANCE",
    "department": "ESKOM",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -13103,7 +13108,7 @@
    "reference": "BSM 40/27",
    "title": "SUPPLY AND DELIVERY OF WATER AND WASTEWATER LAB REAGENTS CONSUMABLES, SERVICING AND MAINTENANCE OF WASTEWATER LABORATORY EQUIPMENT AND SUPPLY OF NEW EQUIPMENT FROM DATE OF AWARD UNTIL 30 JUNE 2029.",
    "department": "Stellenbosch Municipality",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -13323,6 +13328,24 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=8536c115-eb4c-4419-be52-0290d6a5aa59.pdf&downloadedFileName=Copy%20of%20CIDB%20advert%20-Tender%20No%2075.12.2026.GAU-ELC.pdf",
      "format": "pdf",
      "published": "2026-12-15T16:57:01Z"
+    },
+    {
+     "title": "Scope of work-Specification  Tender No.75.12.2026.GAU-ELC.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=da7e779b-2f88-4f55-abbf-27daa7c59c57.pdf&downloadedFileName=Scope%20of%20work-Specification%20%20Tender%20No.75.12.2026.GAU-ELC.pdf",
+     "format": "pdf",
+     "published": "2026-12-16T10:46:24Z"
+    },
+    {
+     "title": "RFP clarification formTender-Questions and Answers -No 75.12.2026.GAU-ELC.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fd12c606-795d-4f08-a89b-6e1450b2e0d1.xlsx&downloadedFileName=RFP%20clarification%20formTender-Questions%20and%20Answers%20-No%2075.12.2026.GAU-ELC.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-16T10:40:21Z"
+    },
+    {
+     "title": "FORM-C - Tender No 75.12.2026.GAU-ELC   .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4d201bfb-b588-4062-a8dc-7c85ef313489.pdf&downloadedFileName=FORM-C%20-%20Tender%20No%2075.12.2026.GAU-ELC%20%20%20.pdf",
+     "format": "pdf",
+     "published": "2026-12-16T10:39:16Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -13360,10 +13383,28 @@
    },
    "documents": [
     {
+     "title": "FORM C-Tender No 76.12.2026.GAU-ELC.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=27a9a94e-fd1f-42af-af6f-556f6170cab3.pdf&downloadedFileName=FORM%20C-Tender%20No%2076.12.2026.GAU-ELC.pdf",
+     "format": "pdf",
+     "published": "2026-12-16T11:29:50Z"
+    },
+    {
+     "title": "RFP clarification form.Questions and Answers-Tender No 76.12.2026.GAU-(ELC).C  -.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a1e800aa-45af-4337-a90c-8f120b8bbc64.xlsx&downloadedFileName=RFP%20clarification%20form.Questions%20and%20Answers-Tender%20No%2076.12.2026.GAU-%28ELC%29.C%20%20-.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-16T11:32:16Z"
+    },
+    {
      "title": "Copy of CIDB advert -Tender No 76.12.2026.GAU-ELC.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=461e8614-f781-4d69-80c1-bd67f0761e28.pdf&downloadedFileName=Copy%20of%20CIDB%20advert%20-Tender%20No%2076.12.2026.GAU-ELC.pdf",
      "format": "pdf",
      "published": "2026-12-15T17:06:08Z"
+    },
+    {
+     "title": "Scope of work.Specification -Tender No .76.12.2026.GAU.ELC.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ad95a201-1a34-4719-a47f-dddb7cfd3393.pdf&downloadedFileName=Scope%20of%20work.Specification%20-Tender%20No%20.76.12.2026.GAU.ELC.pdf",
+     "format": "pdf",
+     "published": "2026-12-16T11:30:45Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -13401,10 +13442,28 @@
    },
    "documents": [
     {
+     "title": "FORM C -Tender No 77.12.2026.GAU-ELC   .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2b172096-f598-4c35-a66a-50774a4a1f47.pdf&downloadedFileName=FORM%20C%20-Tender%20No%2077.12.2026.GAU-ELC%20%20%20.pdf",
+     "format": "pdf",
+     "published": "2026-12-16T11:51:59Z"
+    },
+    {
+     "title": "Scope of work.Specification- 77.12.2026.GAU-ELC.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8fe4aa91-5232-4dea-9999-5247a730fddc.pdf&downloadedFileName=Scope%20of%20work.Specification-%2077.12.2026.GAU-ELC.pdf",
+     "format": "pdf",
+     "published": "2026-12-16T11:54:28Z"
+    },
+    {
      "title": "Copy of CIDB advert -Tender No 77.12.2026.GAU-ELC.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=ce3e05da-f0fe-4211-9cbb-533bfd62388c.pdf&downloadedFileName=Copy%20of%20CIDB%20advert%20-Tender%20No%2077.12.2026.GAU-ELC.pdf",
      "format": "pdf",
      "published": "2026-12-15T17:12:25Z"
+    },
+    {
+     "title": "RFP clarification form-Questions and Answers -Tender No 77.12.2026.GAU-(ELC)..xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5f5afea3-bbce-4dae-bfc2-e9df90f9f9c2.xlsx&downloadedFileName=RFP%20clarification%20form-Questions%20and%20Answers%20-Tender%20No%2077.12.2026.GAU-%28ELC%29..xlsx",
+     "format": "xlsx",
+     "published": "2026-12-16T11:52:37Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"

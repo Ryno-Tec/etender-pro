@@ -1,64 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-16T05:20:21.072488+00:00",
+ "generatedAt": "2026-12-16T20:30:46.855650+00:00",
  "lookbackDays": 60,
  "coveredFrom": "2026-11-24",
- "releasesScanned": 2010,
- "uniqueTenders": 2015,
+ "releasesScanned": 2056,
+ "uniqueTenders": 2096,
  "count": 157,
  "categories": {
-  "End-User Computing": 20,
-  "Software & Systems": 66,
-  "Cybersecurity": 14,
+  "Software & Systems": 78,
+  "End-User Computing": 19,
+  "Cybersecurity": 10,
   "Cloud Services": 4,
-  "Network & Infrastructure": 23,
-  "IT Services & Support": 22,
-  "Telecoms & Unified Comms": 8
+  "Network & Infrastructure": 20,
+  "IT Services & Support": 17,
+  "Telecoms & Unified Comms": 9
  },
  "onlineBriefings": 1,
  "carriedOver": 27,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-181673",
-   "reference": "SC2697/2026",
-   "title": "Purchase of New or Refurbished Mutli-Functional Wide Format Plotter Printers",
-   "department": "Overstrand Municipality",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "printers"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2026-12-16T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "SC2697.2026 Advert.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9b92d031-23f3-4520-b245-50a6c393ab8b.pdf&downloadedFileName=SC2697.2026%20Advert.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T15:38:12Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-181644",
    "reference": "INFQ013/26 AI",
@@ -95,6 +55,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=2a08a9ba-85b8-471f-a9d1-9c57317665b7.pdf&downloadedFileName=TENDER_DOC_TOWN_PLAN_%20INFQ%20013-26AI.pdf",
      "format": "pdf",
      "published": "2026-12-08T14:00:05Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-181504",
+   "reference": "RFQ0001328",
+   "title": "REQUEST TO APPOINT AN ACCREDITED SERVICE PROVIDER (SP) TO SERVICE AND REPAIR TURNER DESIGNS TRILOGY DESKTOP FLUOROMETER",
+   "department": "Marine Living Resources Fund",
+   "category": "End-User Computing",
+   "company": "rtc",
+   "matchedTerms": [
+    "desktop"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-07T00:00:00+00:00",
+   "closingDate": "2026-12-17T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ0001328.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f1a29d12-8979-430f-8551-b59aa8235ab1.pdf&downloadedFileName=RFQ0001328.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T15:03:07Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -436,7 +436,7 @@
    "reference": "RFQ 4800/26",
    "title": "Supply, delivery and installation of an 8KW Battery backup system at Balfour",
    "department": "South African Weather Service",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -696,7 +696,7 @@
    "reference": "IDTICTUNIT12092026",
    "title": "Appointment of a Microsoft Exchange Engineer to guide the migration of mailboxes from\r\nExchange Server 2013 (on-premises) to Exchange Online (Microsoft 365), provide weekly hands-on\r\ntraining to IDT Exchange engineers, and document and strengthen Exchange Online governance and\r\ncontrols, for a period of four (4) months",
    "department": "Independent Development Trust",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "microsoft",
@@ -826,7 +826,7 @@
    "reference": "RFQ-11282-3",
    "title": "Computer (CPU) with Monitor (All in one AI PC-Intel core 5235 1 TB SSD 32GB)",
    "department": "Statistics South Africa",
-   "category": "End-User Computing",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ai",
@@ -991,7 +991,7 @@
    "reference": "IDT-HO-ICT-MIGRATION-15 DECEMBER 2026",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE MIGRATION OF \r\nIDT’S ON-PREMISES MICROSOFT EXCHANGE 2013 ENVIRONMENT TO EXCHANGE   \r\nONLINE WITHIN THE IDT MICROSOFT 365 TENANT, INCLUDING PROJECT  \r\nMANAGEMENT, EXCHANGE SPECIALIST SUPPORT AND DOCUMENTATION, TO BE  \r\nDELIVERED WITHIN THREE (3) MONTHS FROM THE DATE OF AWARD",
    "department": "Independent Development Trust",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -2929,7 +2929,7 @@
    "reference": "RFT111/11/2025/26 ERRATUM",
    "title": "Appointment of a systems integrator and turnkey service provider for ICT Infrastructure modernization, managed ICT hardware, software consumable and peripherals on an outright purchase or as service basis.",
    "department": "Madibeng Local Municipality",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -3024,7 +3024,7 @@
    "reference": "SAMSA/113(1)/2025/26",
    "title": "REQUEST FOR PROPOSALS FROM ACCREDITED SERVICE PROVIDERS TO REPLACE THREE (3) DELL R730 AND ONE (1) R740 SERVERS WITH FOUR (4) NEW DELL R760 SERVERS, INCLUDING A 5-YEAR PROSUPPORT AND 4HR MISSION CRITICAL WARRANTY (60 MONTHS), AND TO PROCURE ONCE-OFF PROFESSIONAL SERVICES FOR IMPLEMENTATION BY CERTIFIED DELL, VMWARE, VEEAM, AND DELL STORAGE PARTNERS FOR SAMSA.",
    "department": "South African Maritime Safety Authority",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "server",
@@ -3512,7 +3512,7 @@
    "reference": "COJ/EISD01/26-27",
    "title": "Appointment of a Service provider to Drill, install and Commission\r\nof Groundwater Monitoring Network System across the City of\r\nJohannesburg for a Period not exceeding one Year.",
    "department": "City Council of Johannesburg",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "network",
@@ -3946,7 +3946,7 @@
    "reference": "NLC2026-014",
    "title": "REQUEST FOR PROPOSALS FOR THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY, INSTALL, CONFIGURE AND PROVIDE AFTER SALES & TECHNICAL SUPPORT OF AN ELECTRONIC DECLARATION OF INTEREST SYSTEM FOR THE NATIONAL LOTTERIES COMMISSION FOR A PERIOD OF FIVE (5) YEARS",
    "department": "National Lotteries Commission",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "system",
@@ -4797,7 +4797,7 @@
    "reference": "CS 02/2026",
    "title": "CS 02/2026: SUPPLY, DELIVER AND SETUP AN ENTERPRISE GIS SERVER FOR A PERIOD OF THREE YEARS",
    "department": "Alfred Duma Local Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "gis",
@@ -4928,7 +4928,7 @@
    "reference": "LDPWRI-ICT/20692 ADDENDEM",
    "title": "Appointment of Service Provider  to Supply, Implement, Support and Maintain a Next- Generation Firewall -LED Secure SD-WAN Solution as a service for Head Office and Five District Office for a period of 36 months",
    "department": "Limpopo - Public Works",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -5053,7 +5053,7 @@
    "reference": "LDPWRI-ICT/20692",
    "title": "Appointment of service provider to supply, implement , operate, support and maintain a Next Generation Firewall-LED secure SD-WAN solution as a service for Head Office and 5 District Offices for a period of thirty-six months for a panel of service provider under RFB 1183/20222 SITA CONTRACT",
    "department": "Limpopo - Public Works",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -5277,7 +5277,7 @@
    "reference": "012/2026/27",
    "title": "Appointment of Service Provider to upgrade, install, and maintain anti-virus software for a period of three (03) years",
    "department": "King Sabata Dalindyebo Local Municipality",
-   "category": "Cybersecurity",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "anti-virus",
@@ -6885,7 +6885,7 @@
    "reference": "RFB 3316-2026 (ERP NO 556021)",
    "title": "Request for Bid For the Proposal to Refresh and Upgrade the ADVA FSP3000 WDM Support and Maintenance at Numerus and BETA Data Centre for a Period of 3 Years. Non Compulsory Virtual Briefing Session Will Be Held on 14 December 2026 at 11h00am.",
    "department": "State Information Technology Agency",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "data centre",
@@ -7348,7 +7348,7 @@
    "reference": "SASSA-06-26-ICT-LP",
    "title": "Appointment of a service provider to supply and install a queue management system (QMS) and kiosks at nine (9) SASSA offices in the Limpopo Region.",
    "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -7390,7 +7390,7 @@
    "reference": "HO/PGC/ICT/524/10/2026",
    "title": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
+   "category": "Telecoms & Unified Comms",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -8083,7 +8083,7 @@
    "reference": "T 2027/016",
    "title": "SUPPLY, DELIVER, INSTALL, CONFIGURE, MIGRATE, COMMISSION, AND SUPPORT A COMPREHENSIVE CYBERSECURITY AND SD-WAN SOLUTION FOR THE CAPE WINELANDS DISTRICT MUNICIPALITY",
    "department": "Cape Winelands District Municipality",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
