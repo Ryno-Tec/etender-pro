@@ -1,225 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-17T11:33:11.638345+00:00",
+ "generatedAt": "2026-12-17T21:09:30.177889+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-21",
- "releasesScanned": 2201,
- "uniqueTenders": 2201,
- "count": 160,
+ "coveredFrom": "2026-10-27",
+ "releasesScanned": 3879,
+ "uniqueTenders": 3909,
+ "count": 157,
  "categories": {
-  "Software & Systems": 73,
+  "Software & Systems": 67,
+  "IT Services & Support": 23,
   "End-User Computing": 19,
-  "Cybersecurity": 10,
-  "Network & Infrastructure": 25,
-  "IT Services & Support": 19,
-  "Cloud Services": 6,
-  "Telecoms & Unified Comms": 8
+  "Network & Infrastructure": 24,
+  "Cloud Services": 5,
+  "Telecoms & Unified Comms": 9,
+  "Cybersecurity": 10
  },
  "onlineBriefings": 1,
- "carriedOver": 22,
+ "carriedOver": 1,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-181644",
-   "reference": "INFQ013/26 AI",
-   "title": "DEPARTMENT OF JUSTICE & CONSTITUTIONAL DEVELOPMENT: FREE STATE PROVINCE: SPRINGFONTEIN MAGISTRATE COURT: CONSOLIDATION OF PORTION 0 OF ERF 384, 385, 386, 387 AND 388 BETHULIE, RD",
-   "department": "Public Works",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "ai"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2026-12-17T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "TENDER_DOC_TOWN_PLAN_ INFQ 013-26AI.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2a08a9ba-85b8-471f-a9d1-9c57317665b7.pdf&downloadedFileName=TENDER_DOC_TOWN_PLAN_%20INFQ%20013-26AI.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T14:00:05Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181504",
-   "reference": "RFQ0001328",
-   "title": "REQUEST TO APPOINT AN ACCREDITED SERVICE PROVIDER (SP) TO SERVICE AND REPAIR TURNER DESIGNS TRILOGY DESKTOP FLUOROMETER",
-   "department": "Marine Living Resources Fund",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "desktop"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-07T00:00:00+00:00",
-   "closingDate": "2026-12-17T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ0001328.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f1a29d12-8979-430f-8551-b59aa8235ab1.pdf&downloadedFileName=RFQ0001328.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T15:03:07Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180924",
-   "reference": "DPSA004/2026",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE DEVELOPMENT OF THE DEPARTMENTAL INFORMATION SECURITY OFFICER (DISO) TRAINING PROGRAMME FOR THE PUBLIC SERVICE.",
-   "department": "Public Service & Administration",
-   "category": "Cybersecurity",
-   "company": "rtc",
-   "matchedTerms": [
-    "information security"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2026-12-17T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "COMPLETE  BID TEMPLATE FOR DPSA004 -2026 OCTOBER 2026 NEW DISO AMENDED SBD 3 POINT 3.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2b0715c3-5a86-40f1-9ed3-63de8b9b4ee9.pdf&downloadedFileName=COMPLETE%20%20BID%20TEMPLATE%20FOR%20DPSA004%20-2026%20OCTOBER%202026%20NEW%20DISO%20AMENDED%20SBD%203%20POINT%203.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T14:11:31Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181128",
-   "reference": "KZNGFA RFQ 2026 - 22",
-   "title": "SUPPLY AND DELIVERY OF LAPTOPS AND ACCESSORIES",
-   "department": "KZN Growth Fund Trust",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "laptop"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-03T00:00:00+00:00",
-   "closingDate": "2026-12-17T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ - Laptops and Accessories signed.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7e8e5494-5951-40d1-a607-3653ec7560e0.pdf&downloadedFileName=RFQ%20-%20Laptops%20and%20Accessories%20signed.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T15:55:08Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178333",
-   "reference": "BS13/10/2026",
-   "title": "RE - ADVERT: APPOINTMENT OF ONE ADDITIONAL SERVICE PROVIDER ON THE PANEL FOR THE\r\nREPAIR AND MAINTENANCE OF FIBRE NETWORK FOR A PERIOD OF THIRTY SIX (36) MONTHS AS\r\nAND WHEN REQUIRED",
-   "department": "Steve Tshwete Local Municipality",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "fibre",
-    "network"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-16T00:00:00+00:00",
-   "closingDate": "2026-12-17T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "advert 3 (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=603711b6-e7a9-4f80-a0a9-eca5cde10f1f.pdf&downloadedFileName=advert%203%20%281%29.pdf",
-     "format": "pdf",
-     "published": "2026-11-16T13:00:59Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-182135",
    "reference": "RFQ 806",
@@ -741,7 +540,7 @@
    "reference": "RFQ-11282-3",
    "title": "Computer (CPU) with Monitor (All in one AI PC-Intel core 5235 1 TB SSD 32GB)",
    "department": "Statistics South Africa",
-   "category": "Software & Systems",
+   "category": "End-User Computing",
    "company": "rtc",
    "matchedTerms": [
     "ai",
@@ -906,7 +705,7 @@
    "reference": "IDT-HO-ICT-MIGRATION-15 DECEMBER 2026",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE MIGRATION OF \r\nIDT’S ON-PREMISES MICROSOFT EXCHANGE 2013 ENVIRONMENT TO EXCHANGE   \r\nONLINE WITHIN THE IDT MICROSOFT 365 TENANT, INCLUDING PROJECT  \r\nMANAGEMENT, EXCHANGE SPECIALIST SUPPORT AND DOCUMENTATION, TO BE  \r\nDELIVERED WITHIN THREE (3) MONTHS FROM THE DATE OF AWARD",
    "department": "Independent Development Trust",
-   "category": "Cloud Services",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -2708,6 +2507,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-179847",
+   "reference": "NDA03/FIN01/26",
+   "title": "TERMS OF REFERENCE: THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND DELIVER A TOTAL OF 53 LAPTOPS AND 53 LAPTOP BACK-PACKS TO THE NATIONAL DEVELOPMENT AGENCY (NDA).",
+   "department": "National Development Agency",
+   "category": "End-User Computing",
+   "company": "rtc",
+   "matchedTerms": [
+    "laptop"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-25T00:00:00+00:00",
+   "closingDate": "2027-01-15T12:00:00+00:00",
+   "procurementMethod": "SITA contract",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "TORs 53 Laptop and 53 Backpacks_Final.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=13735efb-3eaf-44c9-b2fc-4a969576b79b.pdf&downloadedFileName=TORs%2053%20Laptop%20and%2053%20Backpacks_Final.pdf",
+     "format": "pdf",
+     "published": "2026-11-25T14:03:34Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-179864",
    "reference": "NDA03/FIN02/26",
    "title": "THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND DELIVER A TOTAL OF 53 LAPTOPS AND 53 LAPTOP BACK-PACKS TO THE NATIONAL DEVELOPMENT AGENCY (NDA).",
@@ -2844,7 +2683,7 @@
    "reference": "RFT111/11/2025/26 ERRATUM",
    "title": "Appointment of a systems integrator and turnkey service provider for ICT Infrastructure modernization, managed ICT hardware, software consumable and peripherals on an outright purchase or as service basis.",
    "department": "Madibeng Local Municipality",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -3372,6 +3211,113 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-175891",
+   "reference": "RFB 3301/ 2026 - (ERP No 530015)",
+   "title": "Appointment of a Service Provider to Provide a New Integrated Video Conferencing and Audio-Visual Solution for SAPS UBUNYE Auditorium.The Closing Date Has Being Extended Till 19 January 2027",
+   "department": "State Information Technology Agency",
+   "category": "Telecoms & Unified Comms",
+   "company": "rtc",
+   "matchedTerms": [
+    "erp",
+    "video conferenc"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-10-27T00:00:00+00:00",
+   "closingDate": "2027-01-19T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFB 3301-2026 Invitation Letter.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ee304928-4cca-4923-bbfb-05198b57c924.pdf&downloadedFileName=RFB%203301-2026%20Invitation%20Letter.pdf",
+     "format": "pdf",
+     "published": "2026-10-27T14:35:57Z"
+    },
+    {
+     "title": "RFB 3301-2026 Invitation Letter Updated.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=71d2db30-2bdc-4488-98cb-0bd88bafc05a.pdf&downloadedFileName=RFB%203301-2026%20Invitation%20Letter%20Updated.pdf",
+     "format": "pdf",
+     "published": "2026-11-18T13:31:04Z"
+    },
+    {
+     "title": "RFB 3301-2026 - Fraud awareness_notice to all bidders_June 2026 Signed.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=72def0f5-845c-4d15-abf5-0ff621cce15a.pdf&downloadedFileName=RFB%203301-2026%20-%20Fraud%20awareness_notice%20to%20all%20bidders_June%202026%20Signed.pdf",
+     "format": "pdf",
+     "published": "2026-10-27T14:35:57Z"
+    },
+    {
+     "title": "RFB 3301-2026 Invitation Letter Updated 02.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=20fea462-3681-4eca-a9ee-1bbbfb4197f1.pdf&downloadedFileName=RFB%203301-2026%20Invitation%20Letter%20Updated%2002.pdf",
+     "format": "pdf",
+     "published": "2026-12-10T11:04:44Z"
+    },
+    {
+     "title": "RFB 3301-2026 - Final Price response.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=26167723-520c-45ec-839c-29d2a6e0348b.xlsx&downloadedFileName=RFB%203301-2026%20-%20Final%20Price%20response.xlsx",
+     "format": "xlsx",
+     "published": "2026-10-27T14:36:32Z"
+    },
+    {
+     "title": "RFB 3301-2026 Final Bid Spec Updated 01.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=113d31f4-6849-4fe4-9ac1-504b2aa34f47.docx&downloadedFileName=RFB%203301-2026%20Final%20Bid%20Spec%20Updated%2001.docx",
+     "format": "docx",
+     "published": "2026-12-10T11:04:44Z"
+    },
+    {
+     "title": "RFB 3301-2026 - Revised Pricing Schedule _Rev01.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c1dcbea9-3cba-4e6a-8fe8-61084c49acb9.xlsx&downloadedFileName=RFB%203301-2026%20-%20Revised%20Pricing%20Schedule%20_Rev01.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-10T11:04:44Z"
+    },
+    {
+     "title": "RFB 3301-2026 - Final Bid Spec.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=00bb6d4c-14f6-4e13-8b68-6f24bc6a13a7.docx&downloadedFileName=RFB%203301-2026%20-%20Final%20Bid%20Spec.docx",
+     "format": "docx",
+     "published": "2026-10-27T14:35:57Z"
+    },
+    {
+     "title": "RFB 3301-2026_Erratum.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f013419c-aba9-4378-b29d-b3e47f02e413.docx&downloadedFileName=RFB%203301-2026_Erratum.docx",
+     "format": "docx",
+     "published": "2026-12-10T11:04:44Z"
+    },
+    {
+     "title": "RFB 3301-2026 Standard Bidding Document Upated 02.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=667c32a8-32ba-49bb-b258-cda9e65725cb.docx&downloadedFileName=RFB%203301-2026%20Standard%20Bidding%20Document%20Upated%2002.docx",
+     "format": "docx",
+     "published": "2026-12-10T11:04:44Z"
+    },
+    {
+     "title": "RFB 3301-2026 - Standard Bidding Document Upated.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8add6bc2-ffaf-42ef-87a4-d1fe189c3342.docx&downloadedFileName=RFB%203301-2026%20-%20Standard%20Bidding%20Document%20Upated.docx",
+     "format": "docx",
+     "published": "2026-11-18T13:31:04Z"
+    },
+    {
+     "title": "RFB 3301-2026 - Standard Bidding Document for RFB 3301 2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=84867d03-bca0-4b87-8e09-fc19a88ac8ab.docx&downloadedFileName=RFB%203301-2026%20-%20Standard%20Bidding%20Document%20for%20RFB%203301%202026.docx",
+     "format": "docx",
+     "published": "2026-10-27T14:35:57Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180958",
    "reference": "MNQ/SCM/42/26-27",
    "title": "PROVISION OF VULNERABILITY ASSESSMENT, PENETRATION TESTING AND CYBERSECURITY ASSESSMENT SERVICES FOR A PERIOD OF THREE YEARS",
@@ -3458,6 +3404,203 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=e85f2ec1-a313-4b70-b6d0-0805fae62a81.pdf&downloadedFileName=RFQ202627-R0055%20%5BTOR%5D.pdf",
      "format": "pdf",
      "published": "2026-12-11T12:09:34Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-176325",
+   "reference": "E3770CXMWP",
+   "title": "Provision of Data Centers, Server Rooms and Portable Modular Data Centres (PMDC) support and maintenance contract for a period of 5 years",
+   "department": "ESKOM",
+   "category": "Network & Infrastructure",
+   "company": "rtc",
+   "matchedTerms": [
+    "data center",
+    "server"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-10-29T00:00:00+00:00",
+   "closingDate": "2027-01-20T10:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Q&A 1 and Q&A 2_03Dec2026.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d8d116eb-59b6-45b0-bac4-04727eaa6961.xlsx&downloadedFileName=Q%26A%201%20and%20Q%26A%202_03Dec2026.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-03T14:57:41Z"
+    },
+    {
+     "title": "Annexure B -Annexure Q.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5cc6fdb7-f5b5-47f9-8f46-1653f50167e1.docx&downloadedFileName=Annexure%20B%20-Annexure%20Q.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:57:59Z"
+    },
+    {
+     "title": "559-1789391746 Third-Party Security Risk Assessment Questionnaire_Rev 7.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=805aa963-adca-4a58-86c6-1694ddaff030.docx&downloadedFileName=559-1789391746%20Third-Party%20Security%20Risk%20Assessment%20Questionnaire_Rev%207.docx",
+     "format": "docx",
+     "published": "2026-11-12T13:06:12Z"
+    },
+    {
+     "title": "PAYE Questionnaire for Service Contracts 2025_2026 -Annexure K.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fe5bbb22-75d8-4b34-94fa-31b3355c4372.doc&downloadedFileName=PAYE%20Questionnaire%20for%20Service%20Contracts%202025_2026%20-Annexure%20K.doc",
+     "format": "doc",
+     "published": "2026-10-29T20:52:06Z"
+    },
+    {
+     "title": "20260409 _DataCentre&Servermntnce support-GIT- Form A_Cat 2 -Annexure W.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5f52960a-609f-4a9c-a6da-3e8ff4091f8b.docx&downloadedFileName=20260409%20_DataCentre%26Servermntnce%20support-GIT-%20Form%20A_Cat%202%20-Annexure%20W.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:55:16Z"
+    },
+    {
+     "title": "SOW_Data Center and server rooms national contract - Annexure N.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b431fa69-ddd7-4b0a-a210-42ddcc19f542.pdf&downloadedFileName=SOW_Data%20Center%20and%20server%20rooms%20national%20contract%20-%20Annexure%20N.pdf",
+     "format": "pdf",
+     "published": "2026-10-29T20:59:33Z"
+    },
+    {
+     "title": "Data Center Support Costing Schedule v0.3 - Annexure G.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7176e0e0-c778-4af3-a7d4-5bfa06486d97.xlsx&downloadedFileName=Data%20Center%20Support%20Costing%20Schedule%20v0.3%20-%20Annexure%20G.xlsx",
+     "format": "xlsx",
+     "published": "2026-10-29T20:59:33Z"
+    },
+    {
+     "title": "Request to Extend Enquiry Closing Date -E3770CXMWP -DATA CENTERS (003).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=85bf199c-ccc6-4d5d-a645-671d9006d3ff.pdf&downloadedFileName=Request%20to%20Extend%20Enquiry%20Closing%20Date%20-E3770CXMWP%20-DATA%20CENTERS%20%28003%29.pdf",
+     "format": "pdf",
+     "published": "2026-11-18T16:11:28Z"
+    },
+    {
+     "title": "Request for Proposal (RFP)Data Centers Server Rooms and Portable Modular Data Centres.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c6f951ba-9a69-4914-ba9a-6ca939561334.pdf&downloadedFileName=Request%20for%20Proposal%20%28RFP%29Data%20Centers%20Server%20Rooms%20and%20Portable%20Modular%20Data%20Centres.pdf",
+     "format": "pdf",
+     "published": "2026-10-29T20:24:38Z"
+    },
+    {
+     "title": "Q&A1_30Nov2026.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=45400710-ef2c-45c3-b724-77087467721d.xlsx&downloadedFileName=Q%26A1_30Nov2026.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-30T14:40:11Z"
+    },
+    {
+     "title": "Group Technology SHE Tender Requirements Low Risk  Proffessional Services Contracts.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0d60794f-a77a-49e8-b917-77fae00c2e5d.docx&downloadedFileName=Group%20Technology%20SHE%20Tender%20Requirements%20Low%20Risk%20%20Proffessional%20Services%20Contracts.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:57:59Z"
+    },
+    {
+     "title": "Eskom - Standard Conditions of Tender (August 2024) - Annexure Y.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=84fde086-8cab-4aa6-972d-83f928614b4d.pdf&downloadedFileName=Eskom%20-%20Standard%20Conditions%20of%20Tender%20%28August%202024%29%20-%20Annexure%20Y.pdf",
+     "format": "pdf",
+     "published": "2026-10-29T20:52:06Z"
+    },
+    {
+     "title": "Q&A1_Q&A2__Q&A3_11Dec26.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=16232677-3d4d-4adf-99b8-83ffd4f0e249.xlsx&downloadedFileName=Q%26A1_Q%26A2__Q%26A3_11Dec26.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-11T12:03:20Z"
+    },
+    {
+     "title": "Tender closing Extension E3770CXMWP.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f132836f-f422-4c01-9312-8f341d61fbe7.pdf&downloadedFileName=Tender%20closing%20Extension%20E3770CXMWP.pdf",
+     "format": "pdf",
+     "published": "2026-12-10T13:22:07Z"
+    },
+    {
+     "title": "20260409_ DataCentre&ServerRoomsupprt-GIT-Cat 2_ Rev 7 -Annexure U.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b6adb4e7-a6db-4f4d-8950-94c5109b63c5.pdf&downloadedFileName=20260409_%20DataCentre%26ServerRoomsupprt-GIT-Cat%202_%20Rev%207%20-Annexure%20U.pdf",
+     "format": "pdf",
+     "published": "2026-10-29T20:55:16Z"
+    },
+    {
+     "title": "E-Tenderers E-Tendering Training Acknowledgement Form -Annexure M.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6268722e-12fa-4ae8-b884-a06eec14c5bd.docx&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form%20-Annexure%20M.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:52:05Z"
+    },
+    {
+     "title": "240-109253698 CQP Template 2021 -Annexure V.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=71ccfaa7-f70c-4e37-b917-b0f176c88a2d.docx&downloadedFileName=240-109253698%20CQP%20Template%202021%20-Annexure%20V.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:55:16Z"
+    },
+    {
+     "title": "Components_per_site_DCSR_Tender_UPDATED_11DEC2026.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=01e95032-e448-41c5-9eee-b2f080606adb.xlsx&downloadedFileName=Components_per_site_DCSR_Tender_UPDATED_11DEC2026.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-11T12:32:17Z"
+    },
+    {
+     "title": "E-tendering Help Manual for supplier - Annexure L.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ff9fee8f-2c5e-4f64-9e0a-b4dc63152a52.docx&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20-%20Annexure%20L.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:52:05Z"
+    },
+    {
+     "title": "Schedule Q 240-IT002 rev 4 latest_2024 - Annexure Y.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=785fd78b-66ac-4466-9a79-b949c367c517.docx&downloadedFileName=Schedule%20Q%20240-IT002%20rev%204%20latest_2024%20-%20Annexure%20Y.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:59:33Z"
+    },
+    {
+     "title": "Service_Level_Agrement__between_Eskom_&_service_provider -Annexure T.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ad84ae17-7da5-412f-9835-be7c500973f0.pdf&downloadedFileName=Service_Level_Agrement__between_Eskom_%26_service_provider%20-Annexure%20T.pdf",
+     "format": "pdf",
+     "published": "2026-10-29T20:59:33Z"
+    },
+    {
+     "title": "SDL&I Template for Bidders - Data centre_Server rooms_PMDC v0.1 - Annexure P.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8f8015a1-3b91-4bc1-8fe1-c835510cbd8b.docx&downloadedFileName=SDL%26I%20Template%20for%20Bidders%20-%20Data%20centre_Server%20rooms_PMDC%20v0.1%20-%20Annexure%20P.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:56:24Z"
+    },
+    {
+     "title": "240-105658000 Supplier Quality Management Specification (3).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=835feec9-ab36-4d91-8210-d0d2db5cd31b.pdf&downloadedFileName=240-105658000%20Supplier%20Quality%20Management%20Specification%20%283%29.pdf",
+     "format": "pdf",
+     "published": "2026-10-29T20:55:16Z"
+    },
+    {
+     "title": "Server rooms maintenance contract_TEC -Annexure X.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0c331462-2ffc-4438-8114-daf2d41db430.xlsx&downloadedFileName=Server%20rooms%20maintenance%20contract_TEC%20-Annexure%20X.xlsx",
+     "format": "xlsx",
+     "published": "2026-10-29T20:59:33Z"
+    },
+    {
+     "title": "Occupational Health and Safety Act Section 37(2)Agreement Form - Rev 7 -Annexure S.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e13fb89b-fa25-47da-ba30-dfcb722b3fb8.docx&downloadedFileName=Occupational%20Health%20and%20Safety%20Act%20Section%2037%282%29Agreement%20Form%20-%20Rev%207%20-Annexure%20S.docx",
+     "format": "docx",
+     "published": "2026-10-29T20:57:59Z"
+    },
+    {
+     "title": "Components_per_site_DCSR_Tender_30Nov2026.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=08623e2f-9b34-4edc-8d29-f616122f0831.xlsx&downloadedFileName=Components_per_site_DCSR_Tender_30Nov2026.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-30T14:41:16Z"
+    },
+    {
+     "title": "NEC  Professional Services Contract - Data Center, Server Room and PMDC - Annexure R.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3fece453-a182-4016-887c-fb72636ba4ca.doc&downloadedFileName=NEC%20%20Professional%20Services%20Contract%20-%20Data%20Center%2C%20Server%20Room%20and%20PMDC%20-%20Annexure%20R.doc",
+     "format": "doc",
+     "published": "2026-10-29T20:52:06Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3947,7 +4090,7 @@
    "reference": "NLC2026-014",
    "title": "REQUEST FOR PROPOSALS FOR THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY, INSTALL, CONFIGURE AND PROVIDE AFTER SALES & TECHNICAL SUPPORT OF AN ELECTRONIC DECLARATION OF INTEREST SYSTEM FOR THE NATIONAL LOTTERIES COMMISSION FOR A PERIOD OF FIVE (5) YEARS",
    "department": "National Lotteries Commission",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "system",
@@ -5320,7 +5463,7 @@
    "reference": "012/2026/27",
    "title": "Appointment of Service Provider to upgrade, install, and maintain anti-virus software for a period of three (03) years",
    "department": "King Sabata Dalindyebo Local Municipality",
-   "category": "Software & Systems",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "anti-virus",
@@ -7238,59 +7381,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-177064",
-   "reference": "REF 507/05/11/2026",
-   "title": "REQUEST FOR PROPOSAL TO PROVIDE, INSTALL AND MAINTAIN A HIGH-AVAILABILITY WAN AND INTERNET SOLUTIONS TO THE DENEL GROUP FOR A PERIOD OF FIVE (5) YEARS",
-   "department": "DENEL (Pty) Ltd",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "internet",
-    "wan"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-05T00:00:00+00:00",
-   "closingDate": "2027-01-29T11:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Addendum SD WAN closing date.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8bbad7d6-3a95-4d1e-ae94-018ff5d6d268.pdf&downloadedFileName=Addendum%20SD%20WAN%20closing%20date.pdf",
-     "format": "pdf",
-     "published": "2026-12-01T11:25:43Z"
-    },
-    {
-     "title": "SD WAN TENDER DOCUMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fe02e538-728c-471c-a0ad-86ac2db86b22.pdf&downloadedFileName=SD%20WAN%20TENDER%20DOCUMENT.pdf",
-     "format": "pdf",
-     "published": "2026-11-05T15:39:53Z"
-    },
-    {
-     "title": "Addendum SD WAN Timeline of the Bid Process.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6eaaeffd-8ce2-4d40-9f15-f85e2ff01782.pdf&downloadedFileName=Addendum%20SD%20WAN%20Timeline%20of%20the%20Bid%20Process.pdf",
-     "format": "pdf",
-     "published": "2026-11-13T13:37:19Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-179561",
    "reference": "HES-FIN 03/2627",
    "title": "THE PROVISION OF A METER READING MANAGEMENT SYSTEM FROM 01 JULY 2027 UP TO 30 JUNE 2030",
@@ -7449,7 +7539,7 @@
    "reference": "SASSA-06-26-ICT-LP",
    "title": "Appointment of a service provider to supply and install a queue management system (QMS) and kiosks at nine (9) SASSA offices in the Limpopo Region.",
    "department": "South African Social Security Agency",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -7677,6 +7767,12 @@
      "published": "2026-11-16T16:26:11Z"
     },
     {
+     "title": "RFB 3310-2026_ERP 554011 Standard Bidding Document Revised.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a05045b0-0a2b-4e84-8901-3e16a606d6b1.docx&downloadedFileName=RFB%203310-2026_ERP%20554011%20Standard%20Bidding%20Document%20Revised.docx",
+     "format": "docx",
+     "published": "2026-12-15T16:17:51Z"
+    },
+    {
      "title": "RFB 3310 -2026 Bid Specification.docx",
      "url": "https://www.etenders.gov.za/home/Download?blobName=e61d1721-b5e8-48a5-b89d-5839a593edb8.docx&downloadedFileName=RFB%203310%20-2026%20Bid%20Specification.docx",
      "format": "docx",
@@ -7693,6 +7789,30 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=daac9a56-0dc3-44ff-a6c0-8f49ef80542a.xlsx&downloadedFileName=RFB%203310-2026%20Price%20response.xlsx",
      "format": "xlsx",
      "published": "2026-11-16T16:27:48Z"
+    },
+    {
+     "title": "RFB 3310-2026_ERP 554011 - Erratum to be published _Erratum_01.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2b7b7a9b-a390-48a8-9b7d-98a88a0e7bc7.pdf&downloadedFileName=RFB%203310-2026_ERP%20554011%20-%20Erratum%20to%20be%20published%20_Erratum_01.pdf",
+     "format": "pdf",
+     "published": "2026-12-15T16:17:51Z"
+    },
+    {
+     "title": "RFB 3310-2026_ERP 554011 - Invitation to bidder letter Revised.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3fb4aa9d-4121-4424-9493-9e3dd0f8be41.pdf&downloadedFileName=RFB%203310-2026_ERP%20554011%20-%20Invitation%20to%20bidder%20letter%20Revised.pdf",
+     "format": "pdf",
+     "published": "2026-12-15T16:20:27Z"
+    },
+    {
+     "title": "RFB 3310-2026_ERP 554011 - Revised Bid Specification _Rev01.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2273e288-ce87-40a5-ace0-be08d2f0d487.docx&downloadedFileName=RFB%203310-2026_ERP%20554011%20-%20Revised%20Bid%20Specification%20_Rev01.docx",
+     "format": "docx",
+     "published": "2026-12-15T16:17:51Z"
+    },
+    {
+     "title": "RFB 3310-2026_ERP 554011 -  Questions and Answers pack.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=afa527aa-e9db-40cc-970f-d177ecd7c8a9.docx&downloadedFileName=RFB%203310-2026_ERP%20554011%20-%20%20Questions%20and%20Answers%20pack.docx",
+     "format": "docx",
+     "published": "2026-12-15T16:22:41Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -7934,10 +8054,610 @@
    },
    "documents": [
     {
+     "title": "Annexure O_MSA_Schedule G (Transition).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9c52685f-a9f3-4373-afb9-00918052b1ff.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20G%20%28Transition%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure R_Supplier Quality Management_Cat 1_List of Returnables Rev 7.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d3db1f57-3e28-425c-9cbf-0312c0d35f90.xlsx&downloadedFileName=Annexure%20R_Supplier%20Quality%20Management_Cat%201_List%20of%20Returnables%20Rev%207.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:52Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule E (Governance).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ba5a1eb6-59f8-4c88-be32-076dcf732dfa.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20E%20%28Governance%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule A (Definitions).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a6bec3ea-b53b-4058-8298-08bb32d86de1.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20A%20%28Definitions%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule O (HR Provisions).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b71eb55d-3772-400e-991e-091bb05a9fdb.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20O%20%28HR%20Provisions%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule M (Critical Deliverables).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=09adcf53-cea0-466a-9213-096b00649186.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20M%20%28Critical%20Deliverables%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Terms & Conditions.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2ed1a4d1-10b6-469e-8a3d-09c27e5c6939.pdf&downloadedFileName=Annexure%20O_MSA_Terms%20%26%20Conditions.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_chedule C (Performance Standards).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=53df4964-b754-4392-b8a1-0c5858e3d82c.pdf&downloadedFileName=Annexure%20O_MSA_chedule%20C%20%28Performance%20Standards%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure W_Standard Conditions of Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=06b08408-6c64-44e2-8edf-11bd57166e25.pdf&downloadedFileName=Annexure%20W_Standard%20Conditions%20of%20Tender.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:46Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule D (Charges).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2a24bae2-726f-4ff1-9eeb-14cee250b822.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20D%20%28Charges%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_chedule C (Performance Standards).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=72b9b810-dafa-4c24-8ac4-15b22b171a22.pdf&downloadedFileName=Annexure%20O_MSA_chedule%20C%20%28Performance%20Standards%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure N_Scope of Work (Appendix B-1(Service Catalogue) EUC FE.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fe7db8a1-8766-4f81-9d18-162ef44cca2f.pdf&downloadedFileName=Annexure%20N_Scope%20of%20Work%20%28Appendix%20B-1%28Service%20Catalogue%29%20EUC%20FE.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule J (Parent Company Guarantee).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=cd44bedf-12eb-4a51-8b66-16d24921de27.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20J%20%28Parent%20Company%20Guarantee%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule G (Transition).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dc3c29ff-9450-4c47-a23a-180fbec96670.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20G%20%28Transition%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule P (Operator Agreement).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6254d219-ac40-4067-b92a-190b691bd3e2.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20P%20%28Operator%20Agreement%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure R_240-109253698 CQP Template Rev 3.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=01b74e5f-5b3f-4e67-b953-19d365cfd3dd.docx&downloadedFileName=Annexure%20R_240-109253698%20CQP%20Template%20Rev%203.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure AA_Certification Compliance Affidavit.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7d7aa20f-e9a4-43ed-8720-1be6ea81a116.pdf&downloadedFileName=Annexure%20AA_Certification%20Compliance%20Affidavit.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure R_Supplier Quality Management_Cat 1_List of Returnables Rev 7.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6ff6080a-40a6-46df-b5e1-1fd5bfe77736.xlsx&downloadedFileName=Annexure%20R_Supplier%20Quality%20Management_Cat%201_List%20of%20Returnables%20Rev%207.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:45Z"
+    },
+    {
+     "title": "Annexure B_Supplier Tender Receiving Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=90354d31-3a37-41a8-b0d0-21f698d1a146.docx&downloadedFileName=Annexure%20B_Supplier%20Tender%20Receiving%20Acknowledgement%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:42Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule I (Exit Assistance).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=71fa733a-9228-4e4c-ace6-24c009f79b31.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20I%20%28Exit%20Assistance%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure Q_SDLI Template for Bidders.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=193dd402-4640-4079-8aa5-26902be2ff3c.docx&downloadedFileName=Annexure%20Q_SDLI%20Template%20for%20Bidders.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:45Z"
+    },
+    {
+     "title": "Annexure B_Supplier Tender Receiving Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dc5669a0-cfa3-4506-a172-283da69aa929.docx&downloadedFileName=Annexure%20B_Supplier%20Tender%20Receiving%20Acknowledgement%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure K_Supplier Evaluation Pack.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ab6e49f2-6abe-49b9-b92c-2dfbfb79b026.xls&downloadedFileName=Annexure%20K_Supplier%20Evaluation%20Pack.xls",
+     "format": "xls",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule R (Information Security Requirements).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a9fefce0-d006-40c0-ac8f-301f03c67f0a.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20R%20%28Information%20Security%20Requirements%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule L (Cooperation Agreement).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e081d9f6-841e-411d-8b13-30fcb0de100b.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20L%20%28Cooperation%20Agreement%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule J (Parent Company Guarantee).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2f4dbed9-4b4a-4d2e-8d07-310bde435dee.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20J%20%28Parent%20Company%20Guarantee%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule I (Exit Assistance).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=84bc9d14-6908-4302-8d98-34a234f3bbd4.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20I%20%28Exit%20Assistance%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure K_Supplier Evaluation Pack.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=03fc9448-3374-4f0c-85b2-3bca115cadc7.xls&downloadedFileName=Annexure%20K_Supplier%20Evaluation%20Pack.xls",
+     "format": "xls",
+     "published": "2026-12-17T13:03:43Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule O (HR Provisions).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c24017f0-d7ce-4710-9092-3ebcce061b28.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20O%20%28HR%20Provisions%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure R_240-68099512 Form A Cat 1 Rev 9.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e6f8710c-01ac-47db-aa55-3f0e7fbcc01e.docx&downloadedFileName=Annexure%20R_240-68099512%20Form%20A%20Cat%201%20Rev%209.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:45Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule S (Supplier Development).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b74f414a-0133-4149-9198-3fc2700be7f8.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20S%20%28Supplier%20Development%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure D_Integrity Declaration Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=885cb83a-dd2d-4598-9759-408cce1c2d47.docx&downloadedFileName=Annexure%20D_Integrity%20Declaration%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure A_Authorisation Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8c9c839d-ef6c-4e24-bc0a-43c526ef58c8.docx&downloadedFileName=Annexure%20A_Authorisation%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:42Z"
+    },
+    {
+     "title": "Annexure I_SBD 6.1 Preference Points Claim Form in terms of The PPR 2022.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=68f47b64-0ae9-4a5a-bccf-46dd1f0609d3.docx&downloadedFileName=Annexure%20I_SBD%206.1%20Preference%20Points%20Claim%20Form%20in%20terms%20of%20The%20PPR%202022.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure C_Tenderer_s Particulars.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4cb372df-e6b2-49a5-9a85-476fe1037830.docx&downloadedFileName=Annexure%20C_Tenderer_s%20Particulars.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule B (Service Description).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8b5fc077-1cb6-41f5-aae5-493bf644bd4c.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20B%20%28Service%20Description%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure AA_Certification Compliance Affidavit.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2172244b-0476-458d-9666-495309ff3898.pdf&downloadedFileName=Annexure%20AA_Certification%20Compliance%20Affidavit.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:42Z"
+    },
+    {
+     "title": "Annexure H_SBD 1_Invitation to Bid.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0903c038-268a-4f8a-9db7-4992c70fcaab.docx&downloadedFileName=Annexure%20H_SBD%201_Invitation%20to%20Bid.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure I_SBD 6.1 Preference Points Claim Form in terms of The PPR 2022.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=18533850-cc23-45fc-8a71-4cebb386a161.docx&downloadedFileName=Annexure%20I_SBD%206.1%20Preference%20Points%20Claim%20Form%20in%20terms%20of%20The%20PPR%202022.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:43Z"
+    },
+    {
+     "title": "Annexure S_Schedule Q(Supplementary Terms).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f4cbafbb-0567-4b45-aeff-4df9be45901f.docx&downloadedFileName=Annexure%20S_Schedule%20Q%28Supplementary%20Terms%29.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:52Z"
+    },
+    {
+     "title": "Annexure U_Technical Returnable_Annexure K.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f064f8e4-05e6-4ee7-81ac-4ee0fb622f7e.pdf&downloadedFileName=Annexure%20U_Technical%20Returnable_Annexure%20K.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:52Z"
+    },
+    {
+     "title": "Annexure H_SBD 1_Invitation to Bid.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2659ec0d-45ff-4d00-b374-4f10fe088099.docx&downloadedFileName=Annexure%20H_SBD%201_Invitation%20to%20Bid.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:43Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule E (Governance).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ef4240ab-b27e-42cb-a5f9-5012d2f944ac.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20E%20%28Governance%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule F (Change Management).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=aa3419b0-641e-40e7-a4ec-560d07866787.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20F%20%28Change%20Management%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure U_Technical Evaluation Criteria.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=51fcf644-0b52-47b1-9b7b-57b99058bdfb.xlsx&downloadedFileName=Annexure%20U_Technical%20Evaluation%20Criteria.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure N_Scope of Work (Appendix B-1(Service Catalogue) EUC FE.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d494d960-1b11-47f9-b903-57dcac0eb7f4.pdf&downloadedFileName=Annexure%20N_Scope%20of%20Work%20%28Appendix%20B-1%28Service%20Catalogue%29%20EUC%20FE.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule N (Value and Competitiveness Rider).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=351a4601-021a-46b2-bfdc-5877fd22ccf1.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20N%20%28Value%20and%20Competitiveness%20Rider%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure P_Appendix D-1_EUC FE_Pricing Schedule.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=012e14c1-8a2f-4e89-8a7c-5a1b1775b671.xlsx&downloadedFileName=Annexure%20P_Appendix%20D-1_EUC%20FE_Pricing%20Schedule.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:45Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule L (Cooperation Agreement).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b41ce58b-a29e-4d30-9a4d-5c7c0b291869.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20L%20%28Cooperation%20Agreement%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure K_Supplier Evaluation Pack.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=363d6f24-454b-4747-81aa-5dfbcd4901a8.xls&downloadedFileName=Annexure%20K_Supplier%20Evaluation%20Pack.xls",
+     "format": "xls",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule R (Information Security Requirements).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dd7b2033-6eb2-4f99-981c-617257a6d7c6.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20R%20%28Information%20Security%20Requirements%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure E_CPA Requirements for Local Goods and Services.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3f2a2553-2611-4d64-939d-62320b4ffe16.docx&downloadedFileName=Annexure%20E_CPA%20Requirements%20for%20Local%20Goods%20and%20Services.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule G (Transition).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fcdb9532-9e3f-4193-84c0-66c2e209a31f.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20G%20%28Transition%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule E (Governance).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dea199a5-fde2-4cb7-9659-687feeb20583.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20E%20%28Governance%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure Q_SDLI Template for Bidders.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5f85cda4-d7aa-4877-9347-6a327a24caab.docx&downloadedFileName=Annexure%20Q_SDLI%20Template%20for%20Bidders.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure Z_Eskom Hardware and Software.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3e874d6f-2373-4836-9f4e-6a7c6d1ff7b7.xlsx&downloadedFileName=Annexure%20Z_Eskom%20Hardware%20and%20Software.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:46Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule S (Supplier Development).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5a975862-5935-4bcc-9be3-6af76aa9be68.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20S%20%28Supplier%20Development%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure R_SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7be78751-16eb-4000-b68b-6be5412b505f.pdf&downloadedFileName=Annexure%20R_SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule S (Supplier Development).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c4a2db9b-2cdb-474a-99dd-6bf3124fd896.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20S%20%28Supplier%20Development%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure T_Service Level Requirements (Appendix C-1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ec92de83-3ee7-4770-893e-6d30d86925ab.pdf&downloadedFileName=Annexure%20T_Service%20Level%20Requirements%20%28Appendix%20C-1%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:52Z"
+    },
+    {
+     "title": "Annexure P_Appendix D-1_EUC FE_Pricing Schedule.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d8f9c028-f89d-4ef8-8b2b-6ea9714988e3.xlsx&downloadedFileName=Annexure%20P_Appendix%20D-1_EUC%20FE_Pricing%20Schedule.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule M (Critical Deliverables).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a1221ddb-2bd4-4de7-99b1-6f07a954fb14.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20M%20%28Critical%20Deliverables%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure X_RACI Matrix (Appendix L-1).xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=cb7c6cc7-7a61-4afd-9aca-702859fb8c0c.xlsx&downloadedFileName=Annexure%20X_RACI%20Matrix%20%28Appendix%20L-1%29.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:46Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule A (Definitions).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bdbb457c-e18b-4f64-ae67-70ca12866667.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20A%20%28Definitions%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule F (Change Management).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a59ee822-c079-4499-a808-729d0530a574.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20F%20%28Change%20Management%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure B_Supplier Tender Receiving Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a4069578-315c-4303-8cef-734c44cdc9b8.docx&downloadedFileName=Annexure%20B_Supplier%20Tender%20Receiving%20Acknowledgement%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure Z_Eskom Hardware and Software.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3c430b59-00f6-497a-8555-79207f56cd71.xlsx&downloadedFileName=Annexure%20Z_Eskom%20Hardware%20and%20Software.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:53Z"
+    },
+    {
+     "title": "Annexure L_Tenderers E-Tendering Training Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=879d3756-fcd3-4f16-877e-7ce8c02b8016.docx&downloadedFileName=Annexure%20L_Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure D_Integrity Declaration Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=09cfd6c9-e775-491e-9337-7ced79257bf2.docx&downloadedFileName=Annexure%20D_Integrity%20Declaration%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule K (Performance Bond).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=99ae69f6-fa06-40d1-b153-7f59e80292d0.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20K%20%28Performance%20Bond%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
      "title": "Annexure P_Appendix D-1_EUC FE_Pricing Schedule.xlsx",
      "url": "https://www.etenders.gov.za/home/Download?blobName=6a061c8d-f161-4e8f-9388-803a8f102179.xlsx&downloadedFileName=Annexure%20P_Appendix%20D-1_EUC%20FE_Pricing%20Schedule.xlsx",
      "format": "xlsx",
      "published": "2026-12-15T17:15:04Z"
+    },
+    {
+     "title": "Annexure U_Technical Evaluation Criteria.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c8cf5331-0334-4588-9d07-84eb0d3a705d.xlsx&downloadedFileName=Annexure%20U_Technical%20Evaluation%20Criteria.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:46Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule I (Exit Assistance).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f3f03170-99f9-4391-850d-85c5325fb394.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20I%20%28Exit%20Assistance%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure A_Authorisation Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=34c090f8-4fa9-45e8-a05a-866baf44cbc1.docx&downloadedFileName=Annexure%20A_Authorisation%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule B (Service Description).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=497af38b-f42e-426a-8ccc-87cc6d923f40.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20B%20%28Service%20Description%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure L_Tenderers E-Tendering Training Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=776fbaac-98d9-4cdc-b139-886669d86bff.docx&downloadedFileName=Annexure%20L_Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:43Z"
+    },
+    {
+     "title": "Annexure O_MSA_Terms & Conditions.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=618ea2ff-ad74-45ef-bb2b-8b2a4a9fd6e0.pdf&downloadedFileName=Annexure%20O_MSA_Terms%20%26%20Conditions.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule J (Parent Company Guarantee).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=338f8a8d-8d0d-4c41-af1e-8b86ef463038.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20J%20%28Parent%20Company%20Guarantee%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure S_Schedule Q(Supplementary Terms).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d3292f6e-c0d4-46eb-a1b6-8c9e05b3760d.docx&downloadedFileName=Annexure%20S_Schedule%20Q%28Supplementary%20Terms%29.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule N (Value and Competitiveness Rider).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3a2388b6-771e-45b4-9dab-8ff8550ae637.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20N%20%28Value%20and%20Competitiveness%20Rider%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure I_SBD 6.1 Preference Points Claim Form in terms of The PPR 2022.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c1667d74-7770-4dbe-b20f-91e9d0100976.docx&downloadedFileName=Annexure%20I_SBD%206.1%20Preference%20Points%20Claim%20Form%20in%20terms%20of%20The%20PPR%202022.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure U_Technical Returnable_Annexure K.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bd002a1e-bc18-46b6-b2f5-929480ccad07.pdf&downloadedFileName=Annexure%20U_Technical%20Returnable_Annexure%20K.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure W_Standard Conditions of Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=be7122a5-85bd-4eaf-bda5-92e6206e0418.pdf&downloadedFileName=Annexure%20W_Standard%20Conditions%20of%20Tender.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure M_E-tendering Help Manual for supplier.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8261aa7f-8aff-424b-9040-93a4ab9e4c8b.docx&downloadedFileName=Annexure%20M_E-tendering%20Help%20Manual%20for%20supplier.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:43Z"
+    },
+    {
+     "title": "Annexure H_SBD 1_Invitation to Bid.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=42b5905d-22f4-4297-beb2-9509f8ce518e.docx&downloadedFileName=Annexure%20H_SBD%201_Invitation%20to%20Bid.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure C_Tenderer_s Particulars.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c47187c9-e4a7-49a3-b175-95c7d8ef55c8.docx&downloadedFileName=Annexure%20C_Tenderer_s%20Particulars.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:42Z"
+    },
+    {
+     "title": "Annexure R_240-109253698 CQP Template Rev 3.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ad7ab925-7ad1-4cb0-bcfe-96794e89f1f3.docx&downloadedFileName=Annexure%20R_240-109253698%20CQP%20Template%20Rev%203.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule A (Definitions).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6f83d27b-742e-4a33-a1dc-972efe223524.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20A%20%28Definitions%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule D (Charges).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4e504aaf-1e95-4c25-afdc-97bba1425645.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20D%20%28Charges%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure V_SHE Tender Requirements.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=44717d86-cfc0-407d-8d12-988da72947df.docx&downloadedFileName=Annexure%20V_SHE%20Tender%20Requirements.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:52Z"
+    },
+    {
+     "title": "Annexure R_SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=82fbb872-863c-4534-8411-9a736985c4a4.pdf&downloadedFileName=Annexure%20R_SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:52Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule N (Value and Competitiveness Rider).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=99494c19-31de-4210-b0a9-9d4af5e01ba4.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20N%20%28Value%20and%20Competitiveness%20Rider%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule P (Operator Agreement).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3684dc09-41ca-4da4-b15a-9d99c072ff68.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20P%20%28Operator%20Agreement%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_chedule C (Performance Standards).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=15723c4a-344a-4b90-945f-9e2e1a4875f0.pdf&downloadedFileName=Annexure%20O_MSA_chedule%20C%20%28Performance%20Standards%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure M_E-tendering Help Manual for supplier.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6952cf24-6769-4add-95aa-a39edbfcd2e2.docx&downloadedFileName=Annexure%20M_E-tendering%20Help%20Manual%20for%20supplier.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule M (Critical Deliverables).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b4bb1c28-578e-42c9-bf61-a7b467977f39.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20M%20%28Critical%20Deliverables%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure L_Tenderers E-Tendering Training Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=cb13df45-c92a-4101-9a09-a913d1d2dda0.docx&downloadedFileName=Annexure%20L_Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure R_SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f8fb0380-2aae-4671-beb2-aa4f18d87536.pdf&downloadedFileName=Annexure%20R_SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:45Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule L (Cooperation Agreement).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9e2dc574-a204-4c09-81f3-aa862488839e.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20L%20%28Cooperation%20Agreement%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule R (Information Security Requirements).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=22a7ec6a-a977-4382-bda0-ad8bdbb13534.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20R%20%28Information%20Security%20Requirements%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule D (Charges).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f3986b5e-b9bd-4de7-a576-afaded9ec90b.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20D%20%28Charges%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
     },
     {
      "title": "Annexure U_Technical Evaluation Criteria (003).xlsx",
@@ -7946,10 +8666,238 @@
      "published": "2026-12-15T17:17:50Z"
     },
     {
+     "title": "Annexure E_CPA Requirements for Local Goods and Services.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f4d56da0-b7bd-40b6-8705-b1444163f615.docx&downloadedFileName=Annexure%20E_CPA%20Requirements%20for%20Local%20Goods%20and%20Services.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:43Z"
+    },
+    {
+     "title": "Annexure N_Scope of Work (Appendix B-1(Service Catalogue) EUC FE.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=22fd9b0e-595f-4e36-aecc-b2052f5b4f28.pdf&downloadedFileName=Annexure%20N_Scope%20of%20Work%20%28Appendix%20B-1%28Service%20Catalogue%29%20EUC%20FE.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure U_Technical Returnable_Annexure K.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=27b72b90-91d4-4337-9d69-b54ce77f1a57.pdf&downloadedFileName=Annexure%20U_Technical%20Returnable_Annexure%20K.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:46Z"
+    },
+    {
+     "title": "Annexure T_Service Level Requirements (Appendix C-1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5564eb53-ef2d-4076-86b5-bb403e3291e4.pdf&downloadedFileName=Annexure%20T_Service%20Level%20Requirements%20%28Appendix%20C-1%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:45Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule O (HR Provisions).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3f26c8c6-d655-4951-aeb8-c099d71f1f40.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20O%20%28HR%20Provisions%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule K (Performance Bond).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e01ffde6-6894-4dc1-b859-c2ff42831e04.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20K%20%28Performance%20Bond%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure X_RACI Matrix (Appendix L-1).xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8ac759ad-9552-4865-8edf-c31d53175b98.xlsx&downloadedFileName=Annexure%20X_RACI%20Matrix%20%28Appendix%20L-1%29.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:53Z"
+    },
+    {
+     "title": "Annexure V_SHE Tender Requirements.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6c6a0abc-d4dd-4b66-8e13-c57714600c6f.docx&downloadedFileName=Annexure%20V_SHE%20Tender%20Requirements.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:46Z"
+    },
+    {
+     "title": "Annexure U_Technical Evaluation Criteria.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=def4715c-494c-42c9-82c5-ca098705e5fc.xlsx&downloadedFileName=Annexure%20U_Technical%20Evaluation%20Criteria.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:52Z"
+    },
+    {
+     "title": "Annexure M_E-tendering Help Manual for supplier.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e356cb07-0725-4f6f-a02c-ccfb2dd240b9.docx&downloadedFileName=Annexure%20M_E-tendering%20Help%20Manual%20for%20supplier.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure R_240-68099512 Form A Cat 1 Rev 9.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7a3b85c3-0991-4dff-a21f-ceb87b66570b.docx&downloadedFileName=Annexure%20R_240-68099512%20Form%20A%20Cat%201%20Rev%209.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure Q_SDLI Template for Bidders.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=977d0a83-2a67-4c41-a035-d224d94fe507.docx&downloadedFileName=Annexure%20Q_SDLI%20Template%20for%20Bidders.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure R_240-109253698 CQP Template Rev 3.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e628bf62-40f4-48b8-92ec-d2423d00d59b.docx&downloadedFileName=Annexure%20R_240-109253698%20CQP%20Template%20Rev%203.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:45Z"
+    },
+    {
+     "title": "Annexure AA_Certification Compliance Affidavit.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bb49ddde-d32e-4cdb-a041-d52b2831ad59.pdf&downloadedFileName=Annexure%20AA_Certification%20Compliance%20Affidavit.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure S_Schedule Q(Supplementary Terms).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0bd588fa-42d7-4372-a5bf-d536b12c0386.docx&downloadedFileName=Annexure%20S_Schedule%20Q%28Supplementary%20Terms%29.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:45Z"
+    },
+    {
+     "title": "Annexure F_CPA (IG) for Foreign Goods and Services.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=98b975c6-c119-4620-b799-d57671729c65.docx&downloadedFileName=Annexure%20F_CPA%20%28IG%29%20for%20Foreign%20Goods%20and%20Services.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:43Z"
+    },
+    {
+     "title": "Annexure C_Tenderer_s Particulars.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ee711a7d-cf33-4fb1-8e66-d6b4105573e6.docx&downloadedFileName=Annexure%20C_Tenderer_s%20Particulars.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure X_RACI Matrix (Appendix L-1).xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3bc2a861-07f5-4a80-93d3-d7a76fc31a7f.xlsx&downloadedFileName=Annexure%20X_RACI%20Matrix%20%28Appendix%20L-1%29.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule H (Transformation).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0711ef6a-ba18-457d-9064-d93f083917e2.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20H%20%28Transformation%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure F_CPA (IG) for Foreign Goods and Services.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fcb8ad87-8c29-403d-ad8c-daceed52dd01.docx&downloadedFileName=Annexure%20F_CPA%20%28IG%29%20for%20Foreign%20Goods%20and%20Services.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure R_240-68099512 Form A Cat 1 Rev 9.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=552c55d0-324a-452a-b26b-dc3e9211cf2e.docx&downloadedFileName=Annexure%20R_240-68099512%20Form%20A%20Cat%201%20Rev%209.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure D_Integrity Declaration Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=df325ced-10ad-41c0-a5e9-dd329b98bda1.docx&downloadedFileName=Annexure%20D_Integrity%20Declaration%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:42Z"
+    },
+    {
+     "title": "Annexure V_SHE Tender Requirements.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=95c181a1-6910-4fe2-a980-dd8c8be4ff8c.docx&downloadedFileName=Annexure%20V_SHE%20Tender%20Requirements.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure R_Supplier Quality Management_Cat 1_List of Returnables Rev 7.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=32ea64d7-1313-4479-bc4a-e046ccf1193e.xlsx&downloadedFileName=Annexure%20R_Supplier%20Quality%20Management_Cat%201_List%20of%20Returnables%20Rev%207.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule F (Change Management).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5264eaaf-28a6-419b-b530-e3b0b394d22e.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20F%20%28Change%20Management%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure W_Standard Conditions of Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=804fcf01-ac12-4ff6-905a-e9ae47365a65.pdf&downloadedFileName=Annexure%20W_Standard%20Conditions%20of%20Tender.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:52Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule P (Operator Agreement).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d8118cc5-a6fe-4a3d-a70d-ebe72830fb5a.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20P%20%28Operator%20Agreement%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure P_Appendix D-1_EUC FE_Pricing Schedule.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d143b181-0405-4aed-8e5a-ec8005ddec06.xlsx&downloadedFileName=Annexure%20P_Appendix%20D-1_EUC%20FE_Pricing%20Schedule.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule H (Transformation).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fca1b205-9aca-44d2-973a-ee41ae73680a.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20H%20%28Transformation%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule H (Transformation).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6d5d8038-2c3b-4843-b1aa-f0f95031bb7b.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20H%20%28Transformation%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
+     "title": "Annexure E_CPA Requirements for Local Goods and Services.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=71291c5c-f4ba-49af-bc8b-f170b9a55b53.docx&downloadedFileName=Annexure%20E_CPA%20Requirements%20for%20Local%20Goods%20and%20Services.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule B (Service Description).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7ac7c739-5ad0-44fc-9e34-f3a3d308fce8.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20B%20%28Service%20Description%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Terms & Conditions.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c6a18084-205d-4a07-9d04-f4065de1e3ce.pdf&downloadedFileName=Annexure%20O_MSA_Terms%20%26%20Conditions.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule K (Performance Bond).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=17041c55-5bcf-4926-a043-f54b91a06490.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20K%20%28Performance%20Bond%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:44Z"
+    },
+    {
      "title": "Invitation to Tender (ITT) End User Computing Front End Services (003).pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=9d89fadf-bf4b-4634-9f33-fa253bf364ad.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20End%20User%20Computing%20Front%20End%20Services%20%28003%29.pdf",
      "format": "pdf",
      "published": "2026-12-15T17:26:50Z"
+    },
+    {
+     "title": "Annexure A_Authorisation Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9899a2bb-0dc5-4d66-905c-fbd4984bbe69.docx&downloadedFileName=Annexure%20A_Authorisation%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:47Z"
+    },
+    {
+     "title": "Annexure T_Service Level Requirements (Appendix C-1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f11d3f68-ffb0-452a-adf0-fcb935e5a60e.pdf&downloadedFileName=Annexure%20T_Service%20Level%20Requirements%20%28Appendix%20C-1%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:03:50Z"
+    },
+    {
+     "title": "Annexure F_CPA (IG) for Foreign Goods and Services.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=43c527a1-f099-4799-89c6-ff42dcec2bf2.docx&downloadedFileName=Annexure%20F_CPA%20%28IG%29%20for%20Foreign%20Goods%20and%20Services.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:03:49Z"
+    },
+    {
+     "title": "Annexure Z_Eskom Hardware and Software.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1e0e47e7-59d3-4085-be8d-ff88315ff589.xlsx&downloadedFileName=Annexure%20Z_Eskom%20Hardware%20and%20Software.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:03:50Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8197,10 +9145,118 @@
    },
    "documents": [
     {
+     "title": "Annexure N_Appendix B-1 (Service Specifications) (SCOPE).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d530443c-9797-47dc-be64-02c0d76a2fd6.pdf&downloadedFileName=Annexure%20N_Appendix%20B-1%20%28Service%20Specifications%29%20%28SCOPE%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure C_Tenderer_s Particulars.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b6903c9a-ed75-4a55-9216-0d498566dbc4.docx&downloadedFileName=Annexure%20C_Tenderer_s%20Particulars.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:47Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule M (Critical Deliverables).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b5d37686-d195-4059-ae86-0e26abe39b06.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20M%20%28Critical%20Deliverables%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:50Z"
+    },
+    {
+     "title": "Annexure K_Supplier Evaluation Pack.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d685a247-a3c2-45ae-ac68-14748f30455a.xls&downloadedFileName=Annexure%20K_Supplier%20Evaluation%20Pack.xls",
+     "format": "xls",
+     "published": "2026-12-17T13:10:48Z"
+    },
+    {
      "title": "Amended Invitation to Tender (ITT)_Service Desk and Monitoring (004) (003).pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=81857743-b87d-4854-bc10-15d0bab0ab38.pdf&downloadedFileName=Amended%20Invitation%20to%20Tender%20%28ITT%29_Service%20Desk%20and%20Monitoring%20%28004%29%20%28003%29.pdf",
      "format": "pdf",
      "published": "2026-12-17T10:25:59Z"
+    },
+    {
+     "title": "Annexure A_Authorisation Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=66da49f8-3f4f-4da0-a164-188199b37db7.docx&downloadedFileName=Annexure%20A_Authorisation%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:47Z"
+    },
+    {
+     "title": "Annexure R_240-109253698 CQP Template Rev 3.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=254686ad-3936-442f-88cc-2522135896d1.docx&downloadedFileName=Annexure%20R_240-109253698%20CQP%20Template%20Rev%203.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule B (Service Description).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fd63b4e3-9d81-4756-83ba-324208517042.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20B%20%28Service%20Description%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule P (Operator Agreement).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8145a6d1-b722-4d27-a6bc-345405ad6a23.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20P%20%28Operator%20Agreement%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:50Z"
+    },
+    {
+     "title": "Annexure L_Tenderers E-Tendering Training Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=49e1dbb7-7541-4c85-8ef0-357b9970a0fe.docx&downloadedFileName=Annexure%20L_Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:48Z"
+    },
+    {
+     "title": "Annexure R_SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=da66250a-f3db-4ebf-b2f2-3634bdfdad18.pdf&downloadedFileName=Annexure%20R_SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:51Z"
+    },
+    {
+     "title": "Annexure F_CPA (IG) for Foreign Goods and Services.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=448b39fe-00b5-4f98-9528-40c02089659d.docx&downloadedFileName=Annexure%20F_CPA%20%28IG%29%20for%20Foreign%20Goods%20and%20Services.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:47Z"
+    },
+    {
+     "title": "Annexure R_Supplier Quality Management_Cat 1_List of Returnables Rev 7.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=de268943-f859-48a7-b19f-47cdad73b3d3.xlsx&downloadedFileName=Annexure%20R_Supplier%20Quality%20Management_Cat%201_List%20of%20Returnables%20Rev%207.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:10:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule F (Change Management).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1941ec50-e29b-422b-8f07-4ed3b74513ab.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20F%20%28Change%20Management%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Invitation to Tender (ITT)_Service Desk and Monitoring.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=87d0e6a4-30fc-4caf-9adb-514afbd88cc1.docx&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29_Service%20Desk%20and%20Monitoring.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:52Z"
+    },
+    {
+     "title": "Annexure M_E-tendering Help Manual for supplier.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a7de5b9a-a3e9-4bd4-8cfc-62bd3a7b937b.docx&downloadedFileName=Annexure%20M_E-tendering%20Help%20Manual%20for%20supplier.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Terms & Conditions.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=38e520c4-5d4a-4533-96e5-63d2bd59f156.pdf&downloadedFileName=Annexure%20O_MSA_Terms%20%26%20Conditions.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:50Z"
+    },
+    {
+     "title": "Annexure B_Supplier Tender Receiving Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e79fe362-4572-4f56-8e50-646eb30e25dc.docx&downloadedFileName=Annexure%20B_Supplier%20Tender%20Receiving%20Acknowledgement%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:47Z"
+    },
+    {
+     "title": "Annexure E_CPA Requirements for Local Goods and Services.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0066426a-2b2f-4a10-baa1-65a4122b1fc6.docx&downloadedFileName=Annexure%20E_CPA%20Requirements%20for%20Local%20Goods%20and%20Services.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:47Z"
     },
     {
      "title": "Annexure U_Technical Evaluation Criteria.xlsx",
@@ -8209,16 +9265,178 @@
      "published": "2026-12-15T16:56:04Z"
     },
     {
+     "title": "Annexure O_MSA_Schedule R (Information Security Requirements).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=45477ab8-a2e0-4956-84a6-70ca821c54e8.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20R%20%28Information%20Security%20Requirements%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:50Z"
+    },
+    {
+     "title": "Annexure U_Technical Returnable.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=43e58c47-7a67-40ff-b3a6-7fd167659fa0.docx&downloadedFileName=Annexure%20U_Technical%20Returnable.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:52Z"
+    },
+    {
+     "title": "Annexure U_Technical Evaluation Criteria.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f1db9da2-8bf9-4dcf-9241-82470b3e3bbb.xlsx&downloadedFileName=Annexure%20U_Technical%20Evaluation%20Criteria.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:10:52Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule J (Parent Company Guarantee).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b350f2d2-2a34-45fe-bfdb-82fdd491a9e6.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20J%20%28Parent%20Company%20Guarantee%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule K (Performance Bond).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5244ab6a-cdf2-4d1b-a140-8330d3a3d1ce.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20K%20%28Performance%20Bond%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule C (Performance Standards).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=409d2dd1-1d56-4aba-8d3f-8517f90ba31a.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20C%20%28Performance%20Standards%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
      "title": "Annexure N_Pricing Schedule_SDM.xlsx",
      "url": "https://www.etenders.gov.za/home/Download?blobName=56e78bbd-66ce-438f-a9e0-87ebde4b47e6.xlsx&downloadedFileName=Annexure%20N_Pricing%20Schedule_SDM.xlsx",
      "format": "xlsx",
      "published": "2026-12-15T15:35:12Z"
     },
     {
+     "title": "Annexure O_MSA_Schedule E (Governance).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d27e64f9-34da-41b4-b719-8a9d805a554a.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20E%20%28Governance%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure Q_SDLI template for bidders_Service desk and Monitoring.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=60985c37-a746-4a04-ada3-8ad15cdef8a6.docx&downloadedFileName=Annexure%20Q_SDLI%20template%20for%20bidders_Service%20desk%20and%20Monitoring.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:51Z"
+    },
+    {
+     "title": "Annexure H_SBD 1_Invitation to Bid.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5538f77a-a67d-47d3-a3cd-9004c633f3e6.docx&downloadedFileName=Annexure%20H_SBD%201_Invitation%20to%20Bid.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:47Z"
+    },
+    {
+     "title": "Annexure J_SBD 4 - Tenderer_s Disclosure.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=30be91ce-797a-486b-aae5-91bd0082ec35.docx&downloadedFileName=Annexure%20J_SBD%204%20-%20Tenderer_s%20Disclosure.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule H (Transformation).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fea93754-cf37-4fec-bdfd-97f97dd4c8f0.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20H%20%28Transformation%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
      "title": "Annexure O_MSA_Terms  Conditions.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=5e15c9e4-3c97-43b2-80d8-99d8982fcefe.pdf&downloadedFileName=Annexure%20O_MSA_Terms%20%20Conditions.pdf",
      "format": "pdf",
      "published": "2026-12-15T16:59:45Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule D (Charges).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=62c10733-5016-4d76-9683-9d6003b51a11.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20D%20%28Charges%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure V_SHE Tender Requirements.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=955a57ee-0074-46e2-b42c-9fd872cd830b.docx&downloadedFileName=Annexure%20V_SHE%20Tender%20Requirements.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:52Z"
+    },
+    {
+     "title": "Annexure R_240-68099512 Form A Cat 1 Rev 9.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9f1efe4f-cba9-4a82-8922-a7c9917d9871.docx&downloadedFileName=Annexure%20R_240-68099512%20Form%20A%20Cat%201%20Rev%209.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:51Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule A (Definitions).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7c742bc1-4f34-4fc1-ba75-aa4a50ba8e28.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20A%20%28Definitions%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule O (HR Provisions).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dc22feb8-10ba-4454-86bd-b79a0b90c233.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20O%20%28HR%20Provisions%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:50Z"
+    },
+    {
+     "title": "Annexure P_Pricing Schedule_SD&M.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0c4a6d76-f276-46b0-b2a8-cb17ea38faeb.xlsx&downloadedFileName=Annexure%20P_Pricing%20Schedule_SD%26M.xlsx",
+     "format": "xlsx",
+     "published": "2026-12-17T13:10:50Z"
+    },
+    {
+     "title": "Annexure T_SD&M_Service Level Requirements.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ba3b74c8-4332-46c1-b181-cb6453394ab5.docx&downloadedFileName=Annexure%20T_SD%26M_Service%20Level%20Requirements.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:52Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule I (Exit Assistance).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ef53b4ad-f296-4ac5-bc41-da69a971a4c2.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20I%20%28Exit%20Assistance%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure W_Standard Conditions of Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=edc3433a-0e2e-4d5f-98ae-df0321f8de05.pdf&downloadedFileName=Annexure%20W_Standard%20Conditions%20of%20Tender.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:52Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule G (Transition).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5a0e24e6-c5ff-431b-94e1-e63ab325681d.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20G%20%28Transition%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure D_Integrity Declaration Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f751fa10-fbe9-4707-86bc-e662def74bee.docx&downloadedFileName=Annexure%20D_Integrity%20Declaration%20Form.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:47Z"
+    },
+    {
+     "title": "Annexure S_Schedule Q(Supplementary Terms).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f890dbc8-2af0-4689-855c-e71229ca7cba.docx&downloadedFileName=Annexure%20S_Schedule%20Q%28Supplementary%20Terms%29.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:52Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule L (Cooperation Agreement).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c700a6a1-cbe5-454f-8b29-e7378fe1bdfd.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20L%20%28Cooperation%20Agreement%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:49Z"
+    },
+    {
+     "title": "Annexure I_SBD 6.1 Preference Points Claim Form in terms of The PPR 2022.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2de58ee8-f002-4b81-b686-f5a617f3f1f0.docx&downloadedFileName=Annexure%20I_SBD%206.1%20Preference%20Points%20Claim%20Form%20in%20terms%20of%20The%20PPR%202022.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:10:48Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule S (Supplier Development).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b5dbb90f-674e-487c-9bf2-f812fea64131.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20S%20%28Supplier%20Development%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:50Z"
+    },
+    {
+     "title": "Annexure O_MSA_Schedule N (Value and Competitiveness Rider).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0239945c-9d01-44a8-affb-ff395edd0f5c.pdf&downloadedFileName=Annexure%20O_MSA_Schedule%20N%20%28Value%20and%20Competitiveness%20Rider%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T13:10:50Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
