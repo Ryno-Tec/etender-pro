@@ -1,279 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-18T11:08:53.686620+00:00",
+ "generatedAt": "2026-12-18T21:07:29.432345+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-27",
- "releasesScanned": 1729,
- "uniqueTenders": 1749,
- "count": 152,
+ "coveredFrom": "2026-11-06",
+ "releasesScanned": 3302,
+ "uniqueTenders": 3357,
+ "count": 146,
  "categories": {
-  "Software & Systems": 74,
-  "IT Services & Support": 22,
-  "End-User Computing": 19,
-  "Network & Infrastructure": 12,
-  "Telecoms & Unified Comms": 11,
+  "End-User Computing": 18,
+  "Software & Systems": 67,
+  "Network & Infrastructure": 10,
+  "IT Services & Support": 25,
+  "Telecoms & Unified Comms": 10,
   "Cybersecurity": 10,
-  "Cloud Services": 4
+  "Cloud Services": 6
  },
  "onlineBriefings": 1,
- "carriedOver": 37,
+ "carriedOver": 3,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-182135",
-   "reference": "RFQ 806",
-   "title": "Request for Quotation: Procurement of a Customer Relationship Management (CRM) Platform for a Period of Three (3) Years",
-   "department": "Freedom Park Trust",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "crm"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-11T00:00:00+00:00",
-   "closingDate": "2026-12-18T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "CRM PLATFORM.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ff91e0d2-a8f0-4e73-9943-e89f51782b9c.pdf&downloadedFileName=CRM%20PLATFORM.pdf",
-     "format": "pdf",
-     "published": "2026-12-11T13:02:28Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182191",
-   "reference": "IDT-HO-ICT-IDT- PRF DraaS",
-   "title": "PROCUREMENT FOR THE PRF DRaaS SERVICES",
-   "department": "Independent Development Trust",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-11T00:00:00+00:00",
-   "closingDate": "2026-12-18T11:00:00+00:00",
-   "procurementMethod": "SITA contract",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "IDT-HO-ICT-IDT- PRF DraaS – 11 – 12 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d71c9b54-3c74-4768-bb1c-9b0b626a4dff.pdf&downloadedFileName=IDT-HO-ICT-IDT-%20PRF%20DraaS%20%E2%80%93%2011%20%E2%80%93%2012%202026.pdf",
-     "format": "pdf",
-     "published": "2026-12-11T14:56:27Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181397",
-   "reference": "ATNS/RFQ12/2026/27/TS-GCE",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY, DELIVERY AND WARRANTY OF GENERAL COMPUTER EQUIPMENT",
-   "department": "Air Traffic and Navigation Services Company Limited",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "computer"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-07T00:00:00+00:00",
-   "closingDate": "2026-12-18T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Addendum No 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b6c4d4b7-48cf-45ab-b012-3e64bae09f75.pdf&downloadedFileName=Addendum%20No%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-11T12:16:57Z"
-    },
-    {
-     "title": "TS - RFQ  General Computer Equipment.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9d01783d-3694-4e60-82e7-f281985e764d.pdf&downloadedFileName=TS%20-%20RFQ%20%20General%20Computer%20Equipment.pdf",
-     "format": "pdf",
-     "published": "2026-12-06T11:36:47Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181200",
-   "reference": "RFQ 4800/26",
-   "title": "Supply, delivery and installation of an 8KW Battery backup system at Balfour",
-   "department": "South African Weather Service",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "backup",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-03T00:00:00+00:00",
-   "closingDate": "2026-12-18T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ 4800_unlocked.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2ba22f60-a9e7-4a68-9806-cb5737d46510.pdf&downloadedFileName=RFQ%204800_unlocked.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T19:04:23Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181876",
-   "reference": "IDTICTUNIT09122026",
-   "title": "Appointment of a service provider for the migration of IDT’s on-premises Microsoft\r\nExchange 2013 environment to Exchange Online within the IDT Microsoft 365 tenant, including project\r\nmanagement, Exchange specialist support and documentation, to be delivered within three (3) months\r\nfrom the date of award",
-   "department": "Independent Development Trust",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "microsoft",
-    "microsoft 365"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-09T00:00:00+00:00",
-   "closingDate": "2026-12-18T12:00:00+00:00",
-   "procurementMethod": "SITA contract",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ - IDT Exchange Online Migration Services .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=895dcfff-e31e-4d9a-a8c9-d80b6589a238.pdf&downloadedFileName=RFQ%20-%20IDT%20Exchange%20Online%20Migration%20Services%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-09T16:56:45Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178597",
-   "reference": "UGU-05-1735-2026",
-   "title": "PROVISION OF NETWORK EQUIPMENT AND SMART BOARDROOMS",
-   "department": "Ugu Disctrict Munucipality",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "network",
-    "network equipment"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-18T00:00:00+00:00",
-   "closingDate": "2026-12-18T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "UGU-07-1735-2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bd34fa99-4137-46da-a921-4b1ffe60737c.docx&downloadedFileName=UGU-07-1735-2026.docx",
-     "format": "docx",
-     "published": "2026-11-18T05:34:00Z"
-    },
-    {
-     "title": "PRICING SCHEDULE UGU-07-1735-2026.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=303577c3-4eac-4aa3-ba2d-c40ce2625533.xlsx&downloadedFileName=PRICING%20SCHEDULE%20UGU-07-1735-2026.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-18T05:35:09Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-182210",
    "reference": "RFQ-11282-3",
@@ -435,48 +180,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=f8b300a9-1b82-4e6f-95df-8aa2e662d04b.pdf&downloadedFileName=RFQ%20For%20Appointment%20of%20a%20Disaster%20Recovery%20.pdf",
      "format": "pdf",
      "published": "2026-12-15T16:19:53Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182470",
-   "reference": "IDT-HO-ICT-MIGRATION-15 DECEMBER 2026",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE MIGRATION OF \r\nIDT’S ON-PREMISES MICROSOFT EXCHANGE 2013 ENVIRONMENT TO EXCHANGE   \r\nONLINE WITHIN THE IDT MICROSOFT 365 TENANT, INCLUDING PROJECT  \r\nMANAGEMENT, EXCHANGE SPECIALIST SUPPORT AND DOCUMENTATION, TO BE  \r\nDELIVERED WITHIN THREE (3) MONTHS FROM THE DATE OF AWARD",
-   "department": "Independent Development Trust",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict",
-    "microsoft",
-    "microsoft 365"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2026-12-22T12:00:00+00:00",
-   "procurementMethod": "SITA contract",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "IDT-HO-ICT-MIGRATION-15 DECEMBER 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a18bb265-242e-4b7a-96f0-2221b8a943ce.pdf&downloadedFileName=IDT-HO-ICT-MIGRATION-15%20DECEMBER%202026.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:26:25Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -692,6 +395,59 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=dbf259bb-b0b1-4c54-a6e5-a4624f507627.pdf&downloadedFileName=4.%20KKDM%2004-26%20TENDER%20DOCUMENT%20AUTOMATED%20PERFORMANCE%20MANAGEMENT%20SYSTEM%20AND%20RISK%20MANAGEMENT%20SYSTEM%20%28E-PMS%20AND%20E-RISK%29.pdf",
      "format": "pdf",
      "published": "2026-11-26T20:10:54Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180354",
+   "reference": "BID/NC062/07/2026-2027",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE IMPLEMENTATION OF PERFORMANCE MANAGEMENT SYSTEM FOR THE NAMA KHOI MUNICIPALITY IN TERMS OF ALL APPLICABLE LEGISLATION FOR A PERIOD OF THREE (3) YEARS",
+   "department": "Nama Khoi Local Municipality",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "management system",
+    "system"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-27T00:00:00+00:00",
+   "closingDate": "2027-01-08T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "BIDNC062-07-2026-2027 PERFORMANCE - Final - TENDER DOCUMENT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=228c7b38-be1d-4203-afcd-60c5910a19b1.pdf&downloadedFileName=BIDNC062-07-2026-2027%20PERFORMANCE%20-%20Final%20-%20TENDER%20DOCUMENT.pdf",
+     "format": "pdf",
+     "published": "2026-11-27T16:08:47Z"
+    },
+    {
+     "title": "ADDENDUM BID_NC062_07_2026-2027.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=95e005fb-7b45-45a9-ae0e-bad9ad2da867.pdf&downloadedFileName=ADDENDUM%20BID_NC062_07_2026-2027.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T16:28:51Z"
+    },
+    {
+     "title": "Final Advert.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=495b3f4b-31a7-4cfc-b298-dae31d3b6739.pdf&downloadedFileName=Final%20Advert.pdf",
+     "format": "pdf",
+     "published": "2026-11-27T16:08:47Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1014,7 +770,7 @@
    "reference": "UMN 03/2026-27",
    "title": "Appointment of a Service Provider for the procurement, installation and commissioning of enterprise servers, disaster recovery infrastructure, cloud backup solution, active directory monitoring tool, server monitoring tool, and Veeam backup & replication services for uMngeni local municipality for a period of 36 Months",
    "department": "Umngeni Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Cloud Services",
    "company": "rtc",
    "matchedTerms": [
     "backup",
@@ -2369,7 +2125,7 @@
    "reference": "RFT111/11/2025/26 ERRATUM",
    "title": "Appointment of a systems integrator and turnkey service provider for ICT Infrastructure modernization, managed ICT hardware, software consumable and peripherals on an outright purchase or as service basis.",
    "department": "Madibeng Local Municipality",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -2464,7 +2220,7 @@
    "reference": "SAMSA/113(1)/2025/26",
    "title": "REQUEST FOR PROPOSALS FROM ACCREDITED SERVICE PROVIDERS TO REPLACE THREE (3) DELL R730 AND ONE (1) R740 SERVERS WITH FOUR (4) NEW DELL R760 SERVERS, INCLUDING A 5-YEAR PROSUPPORT AND 4HR MISSION CRITICAL WARRANTY (60 MONTHS), AND TO PROCURE ONCE-OFF PROFESSIONAL SERVICES FOR IMPLEMENTATION BY CERTIFIED DELL, VMWARE, VEEAM, AND DELL STORAGE PARTNERS FOR SAMSA.",
    "department": "South African Maritime Safety Authority",
-   "category": "Software & Systems",
+   "category": "Cloud Services",
    "company": "rtc",
    "matchedTerms": [
     "server",
@@ -3499,6 +3255,12 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=2013bffe-4ea8-4e28-8a19-158a4d795d57.zip&downloadedFileName=ADVERT.SASSA.14.26.ICT.HO%20..zip",
      "format": "zip",
      "published": "2026-12-07T16:17:50Z"
+    },
+    {
+     "title": "BID QUERIES FOR SASSA14-26-ICT-HO -CCAAS.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4d5c3cc6-c815-475f-b67a-cca68acccf40.zip&downloadedFileName=BID%20QUERIES%20FOR%20SASSA14-26-ICT-HO%20-CCAAS.zip",
+     "format": "zip",
+     "published": "2026-12-18T18:20:59Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3776,7 +3538,7 @@
    "reference": "NLC2026-014",
    "title": "REQUEST FOR PROPOSALS FOR THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY, INSTALL, CONFIGURE AND PROVIDE AFTER SALES & TECHNICAL SUPPORT OF AN ELECTRONIC DECLARATION OF INTEREST SYSTEM FOR THE NATIONAL LOTTERIES COMMISSION FOR A PERIOD OF FIVE (5) YEARS",
    "department": "National Lotteries Commission",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "system",
@@ -7243,7 +7005,7 @@
    "reference": "SASSA-06-26-ICT-LP",
    "title": "Appointment of a service provider to supply and install a queue management system (QMS) and kiosks at nine (9) SASSA offices in the Limpopo Region.",
    "department": "South African Social Security Agency",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -7285,7 +7047,7 @@
    "reference": "HO/PGC/ICT/524/10/2026",
    "title": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Telecoms & Unified Comms",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
