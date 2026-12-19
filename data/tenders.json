@@ -1,24 +1,95 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-19T16:03:29.471417+00:00",
+ "generatedAt": "2026-12-19T20:25:25.903822+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-12-04",
- "releasesScanned": 1012,
- "uniqueTenders": 1012,
- "count": 143,
+ "coveredFrom": "2026-11-15",
+ "releasesScanned": 2713,
+ "uniqueTenders": 2713,
+ "count": 146,
  "categories": {
-  "Software & Systems": 65,
-  "Network & Infrastructure": 14,
-  "IT Services & Support": 21,
-  "Telecoms & Unified Comms": 9,
-  "Cybersecurity": 11,
-  "End-User Computing": 17,
+  "End-User Computing": 18,
+  "Software & Systems": 66,
+  "Network & Infrastructure": 10,
+  "IT Services & Support": 22,
+  "Telecoms & Unified Comms": 11,
+  "Cybersecurity": 13,
   "Cloud Services": 6
  },
  "onlineBriefings": 1,
- "carriedOver": 68,
+ "carriedOver": 4,
  "briefingFieldsSeen": {},
  "tenders": [
+  {
+   "id": "ocds-9t57fa-182210",
+   "reference": "RFQ-11282-3",
+   "title": "Computer (CPU) with Monitor (All in one AI PC-Intel core 5235 1 TB SSD 32GB)",
+   "department": "Statistics South Africa",
+   "category": "End-User Computing",
+   "company": "rtc",
+   "matchedTerms": [
+    "ai",
+    "computer"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-14T00:00:00+00:00",
+   "closingDate": "2026-12-21T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Specification.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f504144e-ae0c-48c6-be45-46f828fdc555.pdf&downloadedFileName=Specification.pdf",
+     "format": "pdf",
+     "published": "2026-12-14T14:17:39Z"
+    },
+    {
+     "title": "Standard Bidding Document(SBD3.1) -Firm Prices.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5ec41cbb-a159-40c4-90b2-51028a50d2ac.docx&downloadedFileName=Standard%20Bidding%20Document%28SBD3.1%29%20-Firm%20Prices.docx",
+     "format": "docx",
+     "published": "2026-12-14T14:17:39Z"
+    },
+    {
+     "title": "Standard Bidding Document(SBD6.1) new.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9985deee-c4fa-4d4e-be48-599ca0d4bd4e.docx&downloadedFileName=Standard%20Bidding%20Document%28SBD6.1%29%20new.docx",
+     "format": "docx",
+     "published": "2026-12-14T14:17:39Z"
+    },
+    {
+     "title": "Standard Bidding Document(SBD6.1) new.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=07fe9d7c-a63c-4eef-8f33-792a71d7baf2.pdf&downloadedFileName=Standard%20Bidding%20Document%28SBD6.1%29%20new.pdf",
+     "format": "pdf",
+     "published": "2026-12-14T14:17:39Z"
+    },
+    {
+     "title": "Standard Bidding Document (SDB) 4_Annexure A.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=973e7d02-c4a9-4f8c-bffc-9573f2f55e90.doc&downloadedFileName=Standard%20Bidding%20Document%20%28SDB%29%204_Annexure%20A.doc",
+     "format": "doc",
+     "published": "2026-12-14T14:17:39Z"
+    },
+    {
+     "title": "Standard Bidding Document(SBD1).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=962e68b6-4022-4df0-a4f3-c742158040e4.docx&downloadedFileName=Standard%20Bidding%20Document%28SBD1%29.docx",
+     "format": "docx",
+     "published": "2026-12-14T14:17:39Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
   {
    "id": "ocds-9t57fa-179251",
    "reference": "EHC/M356/12/2026",
@@ -118,7 +189,7 @@
    "reference": "IDT-HO-ICT- PRF DraaS -15-12 2026",
    "title": "PROCUREMENT FOR THE DISASTER RECOVERY AS A SERVICE (DRaaS)",
    "department": "Independent Development Trust",
-   "category": "Network & Infrastructure",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "disaster recovery",
@@ -1251,6 +1322,59 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=ea94939d-8c73-4adc-a37a-89b060b81933.pdf&downloadedFileName=RFP%203319-2009-2026%20-%20Fraud%20awareness_notice%20to%20all%20bidders_June%202026%20Signed.pdf",
      "format": "pdf",
      "published": "2026-11-27T15:36:13Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182251",
+   "reference": "E3993DXMWP",
+   "title": "Request for market information and indicative, non-binding pricing for the supply, licensing, configuration, integration, migration, testing, commissioning, training, support and lifecycle services for a utility-grade Distributed Energy Resource Management System (DERMS) to interoperate with Eskom’s existing GE Vernova PowerOn Advanced Distribution Management System (ADMS) and associated control-centre environment at Blankenbergvlei, Kimberley.",
+   "department": "ESKOM",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "management system",
+    "system"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-14T00:00:00+00:00",
+   "closingDate": "2027-01-14T10:00:00+00:00",
+   "procurementMethod": "Request for Information",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFI Multi-Vendor DERMS Integration with Existing GE Vernova PowerOn ADMS-S.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3f1e9685-7f47-4a32-b7f3-3d5ce8042b7b.pdf&downloadedFileName=RFI%20Multi-Vendor%20DERMS%20Integration%20with%20Existing%20GE%20Vernova%20PowerOn%20ADMS-S.pdf",
+     "format": "pdf",
+     "published": "2026-12-14T15:37:43Z"
+    },
+    {
+     "title": "E-Tendering Training Acknowledgement Form.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=45f252da-12ec-4376-9189-459d4ef98c79.pdf&downloadedFileName=E-Tendering%20Training%20Acknowledgement%20Form.pdf",
+     "format": "pdf",
+     "published": "2026-12-14T15:37:42Z"
+    },
+    {
+     "title": "E-tendering Help Manual for supplier Annexture A.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=927e4ddf-f476-4b8d-8ca8-6ce3ee1832f6.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20Annexture%20A.pdf",
+     "format": "pdf",
+     "published": "2026-12-14T15:37:42Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3012,6 +3136,47 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-182234",
+   "reference": "CSOS004-2026R",
+   "title": "THE APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF HOSTED TELEPHONY (WITH CONTACT CENTRE) AND WAN SOLUTION FOR A PERIOD OF THREE YEARS.",
+   "department": "Community Schemes Ombud Service",
+   "category": "Telecoms & Unified Comms",
+   "company": "rtc",
+   "matchedTerms": [
+    "telephony",
+    "wan"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-14T00:00:00+00:00",
+   "closingDate": "2027-01-20T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "CSOS004-2026R SDWAN.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=edce7a20-e031-4207-adee-79c5bab72d42.pdf&downloadedFileName=CSOS004-2026R%20SDWAN.pdf",
+     "format": "pdf",
+     "published": "2026-12-14T14:47:29Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-182198",
    "reference": "COO(PMS)18/03/2526",
    "title": "RE-ADVERT:  APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF THE ELECTRONIC/ AUTOMATED PERFORMANCE MANAGEMENT SYSTEM FOR THE MCLM FOR A PERIOD OF THREE YEARS.",
@@ -4480,7 +4645,7 @@
    "reference": "LDPWRI-ICT/20692",
    "title": "Appointment of service provider to supply, implement , operate, support and maintain a Next Generation Firewall-LED secure SD-WAN solution as a service for Head Office and 5 District Offices for a period of thirty-six months for a panel of service provider under RFB 1183/20222 SITA CONTRACT",
    "department": "Limpopo - Public Works",
-   "category": "Network & Infrastructure",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -4764,7 +4929,7 @@
    "reference": "012/2026/27",
    "title": "Appointment of Service Provider to upgrade, install, and maintain anti-virus software for a period of three (03) years",
    "department": "King Sabata Dalindyebo Local Municipality",
-   "category": "Software & Systems",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "anti-virus",
@@ -6305,7 +6470,7 @@
    "reference": "DOT/18/2026/PT",
    "title": "APPOINTMENT OF A SERVICE PROVIDER /CONSULTANT FOR THE PROVISION OF TECHNICAL SUPPORT TO THE DEPARTMENT AND MONITORING OF INTEGRATED PUBLIC TRANSPORT NETWORKS(IPTN) IN CLUSTER B MUNICIPALITIES (ETHEKWINI, MANGAUNG, MSUNDUZI AND POLOKWANE) FOR A PERIOD OF 36 MONTHS.",
    "department": "Transport",
-   "category": "Network & Infrastructure",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "network",
@@ -6430,7 +6595,7 @@
    "reference": "RFB 3316-2026 (ERP NO 556021)",
    "title": "Request for Bid For the Proposal to Refresh and Upgrade the ADVA FSP3000 WDM Support and Maintenance at Numerus and BETA Data Centre for a Period of 3 Years. Non Compulsory Virtual Briefing Session Will Be Held on 14 December 2026 at 11h00am.",
    "department": "State Information Technology Agency",
-   "category": "Network & Infrastructure",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "data centre",
@@ -6882,7 +7047,7 @@
    "reference": "HO/PGC/ICT/524/10/2026",
    "title": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
+   "category": "Telecoms & Unified Comms",
    "company": "rtc",
    "matchedTerms": [
     "ict",
