@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-20T01:33:23.123872+00:00",
+ "generatedAt": "2026-12-20T10:44:26.314883+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-28",
- "releasesScanned": 1513,
- "uniqueTenders": 1623,
- "count": 216,
+ "coveredFrom": "2026-12-02",
+ "releasesScanned": 1265,
+ "uniqueTenders": 1310,
+ "count": 215,
  "categories": {
+  "Facilities Maintenance": 138,
   "Grounds & Landscaping": 15,
-  "Facilities Maintenance": 116,
-  "Agriculture": 44,
-  "Supply & Consumables": 41
+  "Agriculture": 28,
+  "Supply & Consumables": 34
  },
  "onlineBriefings": 0,
- "carriedOver": 56,
+ "carriedOver": 79,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -21,7 +21,7 @@
    "reference": "37086/TNP/2026-27-RR",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE TO SUPPLY LABOUR FORCE AND MATERIAL FOR REACTIVE MAINTENANCE AT THE TSITSIKAMMA SECTION OF GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF 12 MONTHS",
    "department": "South African National Parks",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -268,7 +268,7 @@
    "reference": "E3018DXGOU- Letter to Extend Validity Period of Te",
    "title": "Letter to Extend Validity Period of Tender E3018DXGOU - Provision of Cleaning, Gardening and Hygiene Contract for Gauteng Cluster, as and when required basis for a period of 3 years",
    "department": "ESKOM",
-   "category": "Supply & Consumables",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -673,6 +673,72 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=cfbdd220-8bd8-42f4-80b0-e760dfef1b7e.pdf&downloadedFileName=GCC%20Preliminaries_merged%20%281%29.pdf",
      "format": "pdf",
      "published": "2026-12-08T13:09:07Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180828",
+   "reference": "AGRI187/26",
+   "title": "RFQ for Maintenance and repairs of the generators at Tarlton, Rand West and Eikenhof Agri-parks for safety compliance, CIDB Grading Designation of 1ME, 1EP or EB or Higher",
+   "department": "Gauteng - Agriculture and Rural Development",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "maintenance and repairs",
+    "repairs"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-02T00:00:00+00:00",
+   "closingDate": "2027-01-11T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "10 Dec Latest Revise BoQ.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5d80b3da-d851-4550-8849-0a5cce14a73c.pdf&downloadedFileName=10%20Dec%20Latest%20Revise%20BoQ.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T19:48:31Z"
+    },
+    {
+     "title": "10 Dec Revised Tar, RW, Eik Agripark Annexure A.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=de0ea936-bdbf-4e37-bcd2-737f7b92db90.pdf&downloadedFileName=10%20Dec%20Revised%20Tar%2C%20RW%2C%20Eik%20Agripark%20Annexure%20A.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T19:48:31Z"
+    },
+    {
+     "title": "TOR -Maintenance and repairs of the generators at Tarlton, Rand West and Eikenhof Agriparks for safety compliance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fcc1d4cf-3146-42bd-8776-86a956b6eb97.pdf&downloadedFileName=TOR%20-Maintenance%20and%20repairs%20of%20the%20generators%20at%20Tarlton%2C%20Rand%20West%20and%20Eikenhof%20Agriparks%20for%20safety%20compliance.pdf",
+     "format": "pdf",
+     "published": "2026-12-02T09:19:51Z"
+    },
+    {
+     "title": "Revised Tar, RW, Ek Agripark Aneexure A.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5a578906-fc9b-4d14-9a54-f3b41601a0a8.pdf&downloadedFileName=Revised%20Tar%2C%20RW%2C%20Ek%20Agripark%20Aneexure%20A.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T09:29:50Z"
+    },
+    {
+     "title": "REVISED RFQ FOR AGRI PARKS GENERATORS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=687576e6-a5af-45d1-a530-f84d6a94b288.pdf&downloadedFileName=REVISED%20RFQ%20FOR%20AGRI%20PARKS%20GENERATORS.pdf",
+     "format": "pdf",
+     "published": "2026-12-09T17:04:25Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1472,118 +1538,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182442",
-   "reference": "E3975GXLPMAT",
-   "title": "REFURBISH TUBULAR AIR HEATERS PHASE 1 AT MATIMBA POWER STATION FOR A PERIOD OF 5 YEARS",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "refurbish"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2027-01-15T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "240-109253698 Template for a Typical Contract Quality Plan.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a2b8733a-5f6e-4936-a5af-0c60564e50ae.docx&downloadedFileName=240-109253698%20Template%20for%20a%20Typical%20Contract%20Quality%20Plan.docx",
-     "format": "docx",
-     "published": "2026-12-15T15:51:04Z"
-    },
-    {
-     "title": "Supplier Development Localisation  Industrialisation (SDLI) Strategy  Refurbish Tubular Air Heaters Phase 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b370bd35-921a-44bc-9b85-13d1bc623dbe.pdf&downloadedFileName=Supplier%20Development%20Localisation%20%20Industrialisation%20%28SDLI%29%20Strategy%20%20Refurbish%20Tubular%20Air%20Heaters%20Phase%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T15:51:07Z"
-    },
-    {
-     "title": "Tender Technical Evaluation Strategy for Refurbish Tubular Air Heaters Phase 1 Rev 3 latest.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bfa0c7da-17da-47cc-a1fe-1e9c4f4f8161.pdf&downloadedFileName=Tender%20Technical%20Evaluation%20Strategy%20for%20Refurbish%20Tubular%20Air%20Heaters%20Phase%201%20Rev%203%20latest.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T15:51:08Z"
-    },
-    {
-     "title": "Eskom Standards.zip",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=298663e5-861e-4a5a-9d28-53fdaabf7dcb.zip&downloadedFileName=Eskom%20Standards.zip",
-     "format": "zip",
-     "published": "2026-12-15T15:51:04Z"
-    },
-    {
-     "title": "240-12248652_List of Tender Returnables_Cat 1_ Rev 7.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=17694338-f351-4616-89bc-5f42b99580f0.docx&downloadedFileName=240-12248652_List%20of%20Tender%20Returnables_Cat%201_%20Rev%207.docx",
-     "format": "docx",
-     "published": "2026-12-15T15:51:04Z"
-    },
-    {
-     "title": "240-68099512 Form A_Cat 1_ Rev 9.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5adec716-dc9b-4ba2-b978-5ffc2872a1e7.pdf&downloadedFileName=240-68099512%20Form%20A_Cat%201_%20Rev%209.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T15:51:04Z"
-    },
-    {
-     "title": "60944-001-00_dgn (2).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d1b59534-5f46-4cf2-bf99-60050bbac178.pdf&downloadedFileName=60944-001-00_dgn%20%282%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T15:51:04Z"
-    },
-    {
-     "title": "ITT TAH 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2339d843-e9a8-4822-8309-6bb3ec46187f.pdf&downloadedFileName=ITT%20TAH%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T15:51:07Z"
-    },
-    {
-     "title": "NEC - Turbular Air Heater Phase 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6472913a-41bc-4409-a102-7bb9812e088e.pdf&downloadedFileName=NEC%20-%20Turbular%20Air%20Heater%20Phase%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T15:51:07Z"
-    },
-    {
-     "title": "60944-002-00_dgn (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7f3b7d08-28f0-4a87-8ad2-a3a61672248e.pdf&downloadedFileName=60944-002-00_dgn%20%281%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T15:51:04Z"
-    },
-    {
-     "title": "F240042 REV3 ENVIRONMENTAL EVALUATION HIGH RISK ACTIVITY (10).xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d044dbc2-4c6f-417b-8245-af5d0c245625.xlsx&downloadedFileName=F240042%20REV3%20ENVIRONMENTAL%20EVALUATION%20HIGH%20RISK%20ACTIVITY%20%2810%29.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-15T15:51:07Z"
-    },
-    {
-     "title": "TECHNICAL EVALUATION STRATEGY FOR TAH EXECUTION (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=258c8d5b-9b71-4ebd-95c5-bce5401e652d.pdf&downloadedFileName=TECHNICAL%20EVALUATION%20STRATEGY%20FOR%20TAH%20EXECUTION%20%281%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T15:51:08Z"
-    },
-    {
-     "title": "F170004 GENERIC SCOPE OF WORK REV1_Refurbish TAH Phase 1 Revised.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=42d065ec-8ea2-4764-9362-ffee0a78677c.pdf&downloadedFileName=F170004%20GENERIC%20SCOPE%20OF%20WORK%20REV1_Refurbish%20TAH%20Phase%201%20Revised.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T10:11:45Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-180752",
    "reference": "RFT115/11/2025/26",
    "title": "Appointment for a panel of ten (10) service providers for maintenance of building facilities at Madibeng Local Municipalities as an when required for a period of 36 months (3 years).",
@@ -1815,46 +1769,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182500",
-   "reference": "ATNS/RFQ16/2026/27-Stationery",
-   "title": "Appointment of a Service Provider for the Supply and Delivery of Safety, Health & Environment Unit Stationery",
-   "department": "Air Traffic and Navigation Services Company Limited",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "stationery"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2027-01-15T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ for ATNS SHE Stationery.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1c24260c-55d3-428e-a8d0-bdbede135f5b.pdf&downloadedFileName=RFQ%20for%20ATNS%20SHE%20Stationery.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T17:15:37Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-181447",
    "reference": "NST26/027",
    "title": "SUPPLY AND DELIVERY OF PERSONAL PROTECTIVE CLOTHING TO NDPWI NELSPRUIT REGIONAL OFFICE FOR A PERIOD OF TWENTY FOUR (24) MONTHS",
@@ -1931,52 +1845,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=c2196bbb-905d-450f-82dd-158a2602749a.pdf&downloadedFileName=RFQ%2016%20-%202026%202026%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20FENCING.pdf",
      "format": "pdf",
      "published": "2026-12-07T12:15:14Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180919",
-   "reference": "Re-Advert CD24/2026",
-   "title": "CENTLEC (SOC) Ltd (hereafter referred to as CENTLEC) a Municipal Entity distributing electricity in Mangaung invites bids for supply and delivery of office stationery for a period of thirty-six (36) months.",
-   "department": "CENTLEC SOC LTD",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "stationery"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2027-01-15T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Re-Advert CD24-2026 - CALL FOR BIDS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2ecae3e8-58f7-4bb7-84e9-48db19c1a276.pdf&downloadedFileName=Re-Advert%20CD24-2026%20-%20CALL%20FOR%20BIDS.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T15:44:14Z"
-    },
-    {
-     "title": "Re-Advert CD24-2026 - BID DOCUMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3b5d0f1e-de95-425a-92bb-bb44bbc048cd.pdf&downloadedFileName=Re-Advert%20CD24-2026%20-%20BID%20DOCUMENT.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T15:44:14Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -2466,7 +2334,7 @@
    "reference": "09/12/2027/GAU-ROL",
    "title": "REQUEST FOR QUOTATION (RFQ) FOR APPOINTMENT OF A CONTRACTOR (4GB) FOR DESIGN, DELIVERY AND INSTALLATION HALF LINE 8 AND 9 ROOF PLATFORM IN THE MAINTENANCE WORKSHOP FOR BRAAMFONTEIN ROLLING STOCK MAINTENANCE FACILITIES",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -3181,7 +3049,7 @@
    "reference": "GGDA/14/2026-27/GB PANEL",
    "title": "TENDER TO APPOINT A PANEL OF CONTRACTORS FOR GENERAL BUILDING (GB) WITH A CIDB GRADING 6 TO 9 FOR A PERIOD OF THREE (3) YEARS FOR THE GAUTENG GROWTH AND DEVELOPMENT AGENCY GROUP",
    "department": "Gauteng Growth and Development Agency (GGDA)",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -3228,7 +3096,7 @@
    "reference": "GGDA/15/2026-27/MAINTENANCE PANEL",
    "title": "TENDER TO APPOINT A PANEL OF CONTRACTORS FOR CLASSES OF MAINTENANCE WORK CE, EB, EP, GB, ME, SI AND SQ WITH A CIDB GRADING 1 TO 5 FOR A PERIOD OF THREE (3) YEARS FOR THE GAUTENG GROWTH AND DEVELOPMENT AGENCY GROUP",
    "department": "Gauteng Growth and Development Agency (GGDA)",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -3275,7 +3143,7 @@
    "reference": "NRF RIISA BUILD/54/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER WITH CIDB GRADE OF 3SH OR HIGHER FOR PROVISION OF GARDEN MAINTENANCE FOR A PERIOD OF 60 MONTHS AT THE NATIONAL RESEARCH FOUNDATION, PRETORIA",
    "department": "National Research Foundation",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -4529,7 +4397,7 @@
    "reference": "DOH(FS)24/2026/2027",
    "title": "APPOINTMENT OF SUITABLE AND QUALIFIED SERVICE PROVIDER/CONTRACTOR/S FOR SUPPLY, INSTALLATION, AND MAINTENANCE OF CLOSED-CIRCUIT TELEVISION (CCTV), BIOMETRIC ACCESS CONTROL (BOOM GATE), BIOMETRIC CLOCKING SYSTEM, ELECTRIC DETECTION AND SECURITY CLINICS IN THE DEPARTMENT OF HEALTH FACILITIES.",
    "department": "Free State - Health",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -4700,7 +4568,7 @@
    "reference": "SD03/2026",
    "title": "Terms of reference for the appointment of a service provider to render General Cleaning, Scheduled pest control, and sanitary waste disposal services at the Department of Social Development national head office, HSRC building, 134 Pretorius street, Pretoria, and the Gender based violence command Centre, Skietpoort street, Salvokop, for a period of 36months.",
    "department": "Social Development",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -5054,7 +4922,7 @@
    "reference": "MKH006/2026/27",
    "title": "Appointment of panel of contractors to implement new infrastructure and upgrade existing infrastructure projects for a period of 36 months.",
    "department": "MKHAMBATHINI LOCAL MUNICIPALITY",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "tractors",
@@ -6447,6 +6315,53 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=a9203ca4-be4d-4758-9ba0-7ff46e5dd41a.pdf&downloadedFileName=PWRT2046%20%283%29.pdf",
      "format": "pdf",
      "published": "2026-12-11T10:11:33Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180913",
+   "reference": "MNQ/SCM/35/26-27",
+   "title": "APPOINTMENT OF A CONTRACTOR FOR THE FENCING OF NTABEZULU HORSE RACING FIELD",
+   "department": "Mnquma Local Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "fencing",
+    "tractor"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-02T00:00:00+00:00",
+   "closingDate": "2027-01-25T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "AD-NTABEZULU.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f5b5cf18-0cea-43ca-9e9f-2d42d18aec69.pdf&downloadedFileName=AD-NTABEZULU.pdf",
+     "format": "pdf",
+     "published": "2026-12-02T15:28:15Z"
+    },
+    {
+     "title": "BID DOC-APPOINTMENT OF A CONTRACTOR FOR THE FENCING OF NTABEZULU HORSE RACING.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0a352c8b-f877-4348-9ac5-3cdd5d87bd76.pdf&downloadedFileName=BID%20DOC-APPOINTMENT%20OF%20A%20CONTRACTOR%20FOR%20THE%20FENCING%20OF%20NTABEZULU%20HORSE%20RACING.pdf",
+     "format": "pdf",
+     "published": "2026-12-11T10:41:36Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8692,7 +8607,7 @@
    "reference": "SSC WC 17 (2026/2027)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR CONSTRUCTION OF FENCING AND DRILLING, EQUIPPING AND ENHANCING OF A BOREHOLE FOR THE FARM RUITERBOSCH NO. 60 (PORTION 41) MOSSEL BAY LOCAL MUNICIPALITY, GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -8735,7 +8650,7 @@
    "reference": "SSC WC 18 ( 2026/ 2027)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR CONSTRUCTION OF FENCING AND PROVISION OF ANIMAL HANDLING FACILITY FOR THE REMAINDER OF FARM HUYSOORD NO. 487 BITOU LOCAL MUNICIPALITY, GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -8778,7 +8693,7 @@
    "reference": "SSC WC 21 (2026/2027) DLRRD",
    "title": "APPOINTMENT OF A CONTRACTOR FOR SUPPLY, DELIVERY, AND INSTALLATION OF 7 KM STOCK-PROOF BOUNDARY AND INNER-CAMP FENCING FOR SMALL STOCK FARM 454 (NOCTURNE) IN GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -8866,7 +8781,7 @@
    "reference": "RFB008/26/27",
    "title": "PLACEMENT OF AN AUTOMATED CHROMOSOMAL MICROARRAY PLATFORM INCLUDING REAGENTS, CONSUMABLES, SERVICE AND MAINTENANCE FOR A PERIOD OF FIVE (5) YEARS FOR BRAAMFONTEIN HUMAN GENETICS LABORATORY.",
    "department": "National Health Laboratory Service",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -9446,7 +9361,7 @@
    "reference": "E3899GXGPLET",
    "title": "LETHABO POWER STATION UNDERGROUND SERVICES INFRASTRUCTURE (SEPTIC TANK, SEWERAGE SUMP’S STRUCTURE, SEWER MANHOLES, SEWER PIPELINE) CLEANING AND MAINTENANCE",
    "department": "ESKOM",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -9756,7 +9671,7 @@
    "reference": "SSC WC 20 (2026/2027) DLRRD",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE PROVISION OF 14 HOUSES IN DYSSELSDORP IN OUDTSHOORN LOCAL MUNICIPALITY, GARDEN ROUTE DISTRICT",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -11408,7 +11323,7 @@
    "reference": "RAF/2026/00087",
    "title": "APPOINTMENT OF A CONTRACTOR TO DESIGN, SUPPLY, INSTALL, TEST, COMMISSION, AND HAND OVER A FULLY INTEGRATED LIFE SAFETY SYSTEM AT HATFIELD OFFICES, PRETORIA WITH TWELVE (12) MONTHS PREVENTATIVE MAINTENANCE ALLOWANCE POST-HANDOVER.",
    "department": "Road Accident Fund",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -11951,7 +11866,7 @@
    "reference": "FTM/T15/26/27",
    "title": "Re-advertisement: Appointment for a Panel of Civil Engineering Contractors for Routine Roads and Stormwater and Related Works Maintenance with CIDB Grading 2CE - 4CE for a period of 36 months.",
    "department": "Fetakgomo Tubatse Local Municipality",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -11992,7 +11907,7 @@
    "reference": "FTM/T16/26/27",
    "title": "Panel of civil, building and structural contractors with CIDB grading of 4CE or higher for a period of thirty – six (36) months.",
    "department": "Fetakgomo Tubatse Local Municipality",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -12307,7 +12222,7 @@
    "reference": "ARC/15/11/2026",
    "title": "The Appointment Panel for Maintenance of Glasshouses, Tunnels, Protected and Specialized Growing Environments for Plants for a period of Five (5) years",
    "department": "Agricultural Research Council",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -12525,7 +12440,7 @@
    "reference": "BSM 40/27",
    "title": "SUPPLY AND DELIVERY OF WATER AND WASTEWATER LAB REAGENTS CONSUMABLES, SERVICING AND MAINTENANCE OF WASTEWATER LABORATORY EQUIPMENT AND SUPPLY OF NEW EQUIPMENT FROM DATE OF AWARD UNTIL 30 JUNE 2029.",
    "department": "Stellenbosch Municipality",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -12731,7 +12646,7 @@
    "reference": "75/12/2026/GAU-(ELC)",
    "title": "REQUEST FOR PROPOSAL (RFP) FOR THE APPOINTMENT OF A CONTRACTOR FOR REPAIR, SUPPLY AND INSTALL ELECTRICAL CABLES ON AN AS-AND-WHEN REQUIRED BASIS FOR A PERIOD OF THIRTY-SIX (36) MONTHS IN THE GAUTENG REGION.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "repair",
@@ -12790,7 +12705,7 @@
    "reference": "76/12/2026/GAU-(ELC)",
    "title": "Request For Proposal (RFP) for the appointment of a contractor for repairs of electrical equipment for 6.6kv, 11kv or 22kv distribution substations on an as and when required basis for a period of 24 months in the Gauteng region",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -12849,7 +12764,7 @@
    "reference": "77/12/2026/GAU-(ELC)",
    "title": "REQUEST FOR PROPOSAL (RFP) – FOR THE APPOINTMENT OF A CONTRACTOR FOR THE REPAIRS OF 3KV DC TRACTION SUBSTATION ON AN AS AND WHEN REQUIRED BASIS FOR A PERIOD OF 12 MONTHS IN THE GAUTENG REGION.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "repairs",
