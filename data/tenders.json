@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-20T20:40:29.173575+00:00",
+ "generatedAt": "2026-12-21T01:52:05.787718+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-27",
- "releasesScanned": 1728,
- "uniqueTenders": 1753,
+ "coveredFrom": "2026-11-10",
+ "releasesScanned": 3089,
+ "uniqueTenders": 3159,
  "count": 146,
  "categories": {
-  "Software & Systems": 68,
-  "Network & Infrastructure": 10,
-  "IT Services & Support": 25,
-  "Telecoms & Unified Comms": 10,
-  "Cybersecurity": 10,
-  "End-User Computing": 17,
+  "End-User Computing": 18,
+  "Software & Systems": 64,
+  "Network & Infrastructure": 14,
+  "IT Services & Support": 24,
+  "Telecoms & Unified Comms": 11,
+  "Cybersecurity": 9,
   "Cloud Services": 6
  },
  "onlineBriefings": 1,
- "carriedOver": 36,
+ "carriedOver": 3,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -24,7 +24,7 @@
    "reference": "RFQ-11282-3",
    "title": "Computer (CPU) with Monitor (All in one AI PC-Intel core 5235 1 TB SSD 32GB)",
    "department": "Statistics South Africa",
-   "category": "Software & Systems",
+   "category": "End-User Computing",
    "company": "rtc",
    "matchedTerms": [
     "ai",
@@ -3052,7 +3052,7 @@
    "reference": "COJ/EISD01/26-27",
    "title": "Appointment of a Service provider to Drill, install and Commission\r\nof Groundwater Monitoring Network System across the City of\r\nJohannesburg for a Period not exceeding one Year.",
    "department": "City Council of Johannesburg",
-   "category": "Software & Systems",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "network",
@@ -4389,7 +4389,7 @@
    "reference": "CS 02/2026",
    "title": "CS 02/2026: SUPPLY, DELIVER AND SETUP AN ENTERPRISE GIS SERVER FOR A PERIOD OF THREE YEARS",
    "department": "Alfred Duma Local Municipality",
-   "category": "Software & Systems",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "gis",
@@ -6595,7 +6595,7 @@
    "reference": "RFB 3316-2026 (ERP NO 556021)",
    "title": "Request for Bid For the Proposal to Refresh and Upgrade the ADVA FSP3000 WDM Support and Maintenance at Numerus and BETA Data Centre for a Period of 3 Years. Non Compulsory Virtual Briefing Session Will Be Held on 14 December 2026 at 11h00am.",
    "department": "State Information Technology Agency",
-   "category": "Software & Systems",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "data centre",
@@ -7047,7 +7047,7 @@
    "reference": "HO/PGC/ICT/524/10/2026",
    "title": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
+   "category": "Telecoms & Unified Comms",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -8912,7 +8912,7 @@
    "reference": "T 2027/016",
    "title": "SUPPLY, DELIVER, INSTALL, CONFIGURE, MIGRATE, COMMISSION, AND SUPPORT A COMPREHENSIVE CYBERSECURITY AND SD-WAN SOLUTION FOR THE CAPE WINELANDS DISTRICT MUNICIPALITY",
    "department": "Cape Winelands District Municipality",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
