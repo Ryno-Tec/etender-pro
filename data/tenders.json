@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-21T12:26:07.302323+00:00",
+ "generatedAt": "2026-12-21T23:36:24.384853+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-12-18",
- "releasesScanned": 27,
- "uniqueTenders": 37,
- "count": 144,
+ "coveredFrom": "2026-12-16",
+ "releasesScanned": 73,
+ "uniqueTenders": 213,
+ "count": 141,
  "categories": {
   "Network & Infrastructure": 14,
-  "IT Services & Support": 24,
+  "IT Services & Support": 23,
   "Telecoms & Unified Comms": 11,
-  "Software & Systems": 63,
+  "Software & Systems": 61,
   "Cybersecurity": 9,
   "End-User Computing": 17,
   "Cloud Services": 6
  },
  "onlineBriefings": 1,
- "carriedOver": 142,
+ "carriedOver": 129,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -2307,46 +2307,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182618",
-   "reference": "CO446/12/2026",
-   "title": "B-BBEE Software Management Tool for SANSA",
-   "department": "South African National Space Agency",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "software"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-01-18T16:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ - BEE System..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d913a5f1-992b-4cc6-910c-8aab735f4ade.pdf&downloadedFileName=RFQ%20-%20BEE%20System..pdf",
-     "format": "pdf",
-     "published": "2026-12-17T12:12:26Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182009",
    "reference": "EEC/T11/2026",
    "title": "Appointment of a service provider for Leasing of Printers for a period of sixty (60) months.",
@@ -3321,55 +3281,9 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182591",
-   "reference": "CD47/2026",
-   "title": "CENTLEC (SOC) Ltd (hereafter referred to as CENTLEC) a Municipal Entity distributing electricity within Mangaung Metro invites a qualified and experienced service provider for the supply and delivery of ICT hardware equipment for a period of thirty-six (36) months.",
-   "department": "CENTLEC SOC LTD",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-01-22T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "CD47-2026 - CALL FOR BIDS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4085ba35-09f5-455f-9e01-040ce76d4cc5.pdf&downloadedFileName=CD47-2026%20-%20CALL%20FOR%20BIDS.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T09:20:50Z"
-    },
-    {
-     "title": "CD47-2026 - BID DOCUMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2e61df21-a283-4e55-ad42-9498ee3065ec.pdf&downloadedFileName=CD47-2026%20-%20BID%20DOCUMENT.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T09:20:50Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182438",
    "reference": "MLM 12/2026/27",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER TO PROVIDE INTERNET, BULK SMS SERVICES, VOIP AND CLOUD HOSTED BBX SERVICES FOR A PERIOD OF THREE YEARS.",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER TO PROVIDE INTERNET, BULK SMS SERVICES, VOIP AND CLOUD HOSTED PBX SERVICES FOR A PERIOD OF THREE YEARS.",
    "department": "Metsimaholo Local Municipality",
    "category": "Telecoms & Unified Comms",
    "company": "rtc",
@@ -3399,6 +3313,12 @@
     "note": ""
    },
    "documents": [
+    {
+     "title": "MLM 12.2026.27 -INTERNET SERVICES.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=35c1e7d4-6a62-452f-869e-03bc540f7ba9.pdf&downloadedFileName=MLM%2012.2026.27%20-INTERNET%20SERVICES.pdf",
+     "format": "pdf",
+     "published": "2026-12-21T11:22:07Z"
+    },
     {
      "title": "2026.2027 TENDERS ADVERT - NO.3.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=6b95d63a-37e4-4fad-b945-37f829a0e4c2.pdf&downloadedFileName=2026.2027%20TENDERS%20ADVERT%20-%20NO.3.pdf",
@@ -4753,48 +4673,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=75dbe73e-acc7-4dd7-9c5e-fbff259205f9.pdf&downloadedFileName=Annexure%20K%20Service%20Level%20Requirements%20-%20Vunveralbility%20Management.pdf",
      "format": "pdf",
      "published": "2026-12-04T13:26:24Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182602",
-   "reference": "5-2-2-1 DLRRD 0024 (2026-2027)",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER TO PROVIDE SYSTEM SUPPORT ON THE LAND ADMINISTRATION WEB APPLICATION AND DATABASE INTEGRITY FOR THE DEPARTMENT OF LAND REFORM AND RURAL DEVELOPMENT FOR THE PERIOD OF THREE YEARS.",
-   "department": "Department of  Land Reform and Rural Development",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "database",
-    "system",
-    "web application"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-01-27T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "5-2-2-1 DLRRD 0024 (2026-2027).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4840d874-b156-4ffd-8847-f180c930c52f.pdf&downloadedFileName=5-2-2-1%20DLRRD%200024%20%282026-2027%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T10:32:07Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"

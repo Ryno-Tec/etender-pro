@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-21T12:26:07.302323+00:00",
+ "generatedAt": "2026-12-21T23:36:24.384853+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-12-18",
- "releasesScanned": 27,
- "uniqueTenders": 37,
- "count": 219,
+ "coveredFrom": "2026-12-16",
+ "releasesScanned": 73,
+ "uniqueTenders": 213,
+ "count": 217,
  "categories": {
-  "Grounds & Landscaping": 14,
-  "Supply & Consumables": 47,
-  "Facilities Maintenance": 115,
-  "Agriculture": 43
+  "Grounds & Landscaping": 15,
+  "Supply & Consumables": 45,
+  "Facilities Maintenance": 118,
+  "Agriculture": 39
  },
  "onlineBriefings": 0,
- "carriedOver": 216,
+ "carriedOver": 187,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -220,47 +220,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=f7c37af2-e042-45fe-aca0-42048d50fbf6.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20of%20Tender%20E2451DXGOU.pdf",
      "format": "pdf",
      "published": "2026-12-08T15:57:32Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182606",
-   "reference": "PSB26/021",
-   "title": "KOPPIES MAGISTRATE OFFICE: REPAIR AND RENOVATION ( CIVIL ENGINEERING SERVICES).",
-   "department": "Public Works",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "renovat",
-    "repair"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-01-04T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "PSB26-021 DOC.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=76d8ae26-39f4-4829-9537-e0c440c08e68.pdf&downloadedFileName=PSB26-021%20DOC.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T10:56:52Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3724,6 +3683,49 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-182881",
+   "reference": "6/1/1/2027/34",
+   "title": "Appointment of a panel of contractors for general building maintenance services to Emfuleni Local Municipality for the period of thirty six(36) months on an as and when required basis.",
+   "department": "Emfuleni Local Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "building maintenance",
+    "maintenance",
+    "tractors"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-19T00:00:00+00:00",
+   "closingDate": "2027-01-20T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "IMG-20261219-WA0050.jpg",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=abd3c233-a083-4b4b-bfad-cff2648195bc.jpg&downloadedFileName=IMG-20261219-WA0050.jpg",
+     "format": "jpg",
+     "published": "2026-12-19T22:15:28Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-178078",
    "reference": "E3808GXLPMAT",
    "title": "Maintenance and repair of Demineralised Train vessels as and when required for\r\na period of five (05) years.",
@@ -4968,47 +4970,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=038a472d-9e85-4791-b6aa-e8a0b9870e99.pdf&downloadedFileName=MISA.BWS.ILM.EC.028.2026.27%20Boreholes%20Mtshayelo%20Ngquza%20Hill%20LM%20.pdf",
      "format": "pdf",
      "published": "2026-11-19T18:03:06Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182587",
-   "reference": "00399/26 re-advert",
-   "title": "Supply Of Frozen, Dry Goods, Consumables & Cleaning Suppliers For Joburg City Theatre",
-   "department": "JOBURG THEATRE (SOC) LTD",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "consumables"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-01-22T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "399- Supply Of Frozen Dry Goods Consumables  Cleaning Suppliers for Joburg City Theatre_READVERT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ed839701-9bec-4104-ba08-b37a2ac80d29.pdf&downloadedFileName=399-%20Supply%20Of%20Frozen%20Dry%20Goods%20Consumables%20%20Cleaning%20Suppliers%20for%20Joburg%20City%20Theatre_READVERT.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T07:51:25Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8725,46 +8686,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182684",
-   "reference": "FIN/SCM 08/2025",
-   "title": "SUPPLY AND DELIVERY OF PROTECTIVE CLOTHING – PHASE 2 (RE-ADVERT)",
-   "department": "Solplaatje Local Municipality",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "protective clothing"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-01-29T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "FIN SCM08 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b7fd1c69-1472-4109-ba9b-70b5c28b71f6.pdf&downloadedFileName=FIN%20SCM08%202026.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T18:40:57Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-181429",
    "reference": "E3948GXMPKOM",
    "title": "Provision of Compressor plant refurbishment, maintenance services, supply, and delivery of\r\nspares at Komati Power Station.",
@@ -8851,7 +8772,7 @@
    "reference": "SSC WC 17 (2026/2027)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR CONSTRUCTION OF FENCING AND DRILLING, EQUIPPING AND ENHANCING OF A BOREHOLE FOR THE FARM RUITERBOSCH NO. 60 (PORTION 41) MOSSEL BAY LOCAL MUNICIPALITY, GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -8894,7 +8815,7 @@
    "reference": "SSC WC 18 ( 2026/ 2027)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR CONSTRUCTION OF FENCING AND PROVISION OF ANIMAL HANDLING FACILITY FOR THE REMAINDER OF FARM HUYSOORD NO. 487 BITOU LOCAL MUNICIPALITY, GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -8937,7 +8858,7 @@
    "reference": "SSC WC 21 (2026/2027) DLRRD",
    "title": "APPOINTMENT OF A CONTRACTOR FOR SUPPLY, DELIVERY, AND INSTALLATION OF 7 KM STOCK-PROOF BOUNDARY AND INNER-CAMP FENCING FOR SMALL STOCK FARM 454 (NOCTURNE) IN GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -9915,7 +9836,7 @@
    "reference": "SSC WC 20 (2026/2027) DLRRD",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE PROVISION OF 14 HOUSES IN DYSSELSDORP IN OUDTSHOORN LOCAL MUNICIPALITY, GARDEN ROUTE DISTRICT",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
