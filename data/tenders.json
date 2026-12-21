@@ -1,149 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-21T01:52:05.787718+00:00",
+ "generatedAt": "2026-12-21T12:26:07.302323+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-10",
- "releasesScanned": 3089,
- "uniqueTenders": 3159,
- "count": 146,
+ "coveredFrom": "2026-12-18",
+ "releasesScanned": 27,
+ "uniqueTenders": 37,
+ "count": 144,
  "categories": {
-  "End-User Computing": 18,
-  "Software & Systems": 64,
   "Network & Infrastructure": 14,
   "IT Services & Support": 24,
   "Telecoms & Unified Comms": 11,
+  "Software & Systems": 63,
   "Cybersecurity": 9,
+  "End-User Computing": 17,
   "Cloud Services": 6
  },
  "onlineBriefings": 1,
- "carriedOver": 3,
+ "carriedOver": 142,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-182210",
-   "reference": "RFQ-11282-3",
-   "title": "Computer (CPU) with Monitor (All in one AI PC-Intel core 5235 1 TB SSD 32GB)",
-   "department": "Statistics South Africa",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "ai",
-    "computer"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2026-12-21T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Specification.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f504144e-ae0c-48c6-be45-46f828fdc555.pdf&downloadedFileName=Specification.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:17:39Z"
-    },
-    {
-     "title": "Standard Bidding Document(SBD3.1) -Firm Prices.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5ec41cbb-a159-40c4-90b2-51028a50d2ac.docx&downloadedFileName=Standard%20Bidding%20Document%28SBD3.1%29%20-Firm%20Prices.docx",
-     "format": "docx",
-     "published": "2026-12-14T14:17:39Z"
-    },
-    {
-     "title": "Standard Bidding Document(SBD6.1) new.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9985deee-c4fa-4d4e-be48-599ca0d4bd4e.docx&downloadedFileName=Standard%20Bidding%20Document%28SBD6.1%29%20new.docx",
-     "format": "docx",
-     "published": "2026-12-14T14:17:39Z"
-    },
-    {
-     "title": "Standard Bidding Document(SBD6.1) new.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=07fe9d7c-a63c-4eef-8f33-792a71d7baf2.pdf&downloadedFileName=Standard%20Bidding%20Document%28SBD6.1%29%20new.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:17:39Z"
-    },
-    {
-     "title": "Standard Bidding Document (SDB) 4_Annexure A.doc",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=973e7d02-c4a9-4f8c-bffc-9573f2f55e90.doc&downloadedFileName=Standard%20Bidding%20Document%20%28SDB%29%204_Annexure%20A.doc",
-     "format": "doc",
-     "published": "2026-12-14T14:17:39Z"
-    },
-    {
-     "title": "Standard Bidding Document(SBD1).docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=962e68b6-4022-4df0-a4f3-c742158040e4.docx&downloadedFileName=Standard%20Bidding%20Document%28SBD1%29.docx",
-     "format": "docx",
-     "published": "2026-12-14T14:17:39Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-179251",
-   "reference": "EHC/M356/12/2026",
-   "title": "Request to procure, supply and activate 45 Microsoft Business Premium Licenses for a period of 24 Months. EHC/M356/12/2026",
-   "department": "Ekurhuieni Housing Company",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "license",
-    "microsoft",
-    "microsoft business premium licens"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-20T00:00:00+00:00",
-   "closingDate": "2026-12-21T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "MBDs1to9.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=23e43fc1-813e-452d-ac0b-3278b6cb4348.pdf&downloadedFileName=MBDs1to9.pdf",
-     "format": "pdf",
-     "published": "2026-11-20T17:21:45Z"
-    },
-    {
-     "title": "MBD 6.1 IN TERMS OF PPR2022 amended.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=09b0f10e-d587-4668-a5e3-6c28ffc60f6e.docx&downloadedFileName=MBD%206.1%20IN%20TERMS%20OF%20PPR2022%20amended.docx",
-     "format": "docx",
-     "published": "2026-11-20T17:22:44Z"
-    },
-    {
-     "title": "Microsoft advert .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e6b76afc-b36a-4d15-a379-a1e1a1b6dcea.pdf&downloadedFileName=Microsoft%20advert%20.pdf",
-     "format": "pdf",
-     "published": "2026-11-20T17:21:09Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-182433",
    "reference": "IDT-HO-IT-11-15-2026",

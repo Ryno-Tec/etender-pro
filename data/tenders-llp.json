@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-21T01:52:05.787718+00:00",
+ "generatedAt": "2026-12-21T12:26:07.302323+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-10",
- "releasesScanned": 3089,
- "uniqueTenders": 3159,
- "count": 218,
+ "coveredFrom": "2026-12-18",
+ "releasesScanned": 27,
+ "uniqueTenders": 37,
+ "count": 219,
  "categories": {
   "Grounds & Landscaping": 14,
+  "Supply & Consumables": 47,
   "Facilities Maintenance": 115,
-  "Agriculture": 43,
-  "Supply & Consumables": 46
+  "Agriculture": 43
  },
  "onlineBriefings": 0,
- "carriedOver": 9,
+ "carriedOver": 216,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -95,6 +95,48 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=0c3bad95-e02f-4370-b466-ed2fc3c13978.pdf&downloadedFileName=Letter%20to%20extend%20validity%20period%20of%20Tender%20Final%20Rev.pdf",
      "format": "pdf",
      "published": "2026-12-18T15:04:00Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182915",
+   "reference": "E2848DXMPOURTV",
+   "title": "Tender Validity Request Letter - E2848DXMPOUR - The Provision of Cleaning, High-level Cleaning, Installation of Hygiene Equipment, Supply and Delivery of Hygiene Consumables Services at Mpumalanga Operating Unit",
+   "department": "ESKOM",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "cleaning",
+    "consumables",
+    "hygiene consumables"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-21T00:00:00+00:00",
+   "closingDate": "2026-12-30T16:00:00+00:00",
+   "procurementMethod": "Participation",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Letter to Extend Validity Period of Tender - Cleaning MOU.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9ca0cd99-66ca-4c70-a1d6-8117528ad5d4.pdf&downloadedFileName=Letter%20to%20Extend%20Validity%20Period%20of%20Tender%20-%20Cleaning%20MOU.pdf",
+     "format": "pdf",
+     "published": "2026-12-21T10:40:25Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3677,49 +3719,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=7585f957-3936-4df0-88c1-ddacf897239f.xlsx&downloadedFileName=C0001_T0006_Combined%20PRVs%20Refurbishments%20BoQ_Rev%201_Tender%20BoQ.xlsx",
      "format": "xlsx",
      "published": "2026-11-26T16:27:39Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182881",
-   "reference": "6/1/1/2027/34",
-   "title": "Appointment of a panel of contractors for general building maintenance services to Emfuleni Local Municipality for the period of thirty six(36) months on an as and when required basis.",
-   "department": "Emfuleni Local Municipality",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "building",
-    "building maintenance",
-    "maintenance",
-    "tractors"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-19T00:00:00+00:00",
-   "closingDate": "2027-01-20T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "IMG-20261219-WA0050.jpg",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=abd3c233-a083-4b4b-bfad-cff2648195bc.jpg&downloadedFileName=IMG-20261219-WA0050.jpg",
-     "format": "jpg",
-     "published": "2026-12-19T22:15:28Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -7374,6 +7373,53 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=671750ea-c3f0-4fb3-8b02-d305ac0dc3a6.zip&downloadedFileName=RFP068.2025%20Mechanical%20Drawings.zip",
      "format": "zip",
      "published": "2026-12-03T08:44:08Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182929",
+   "reference": "BID/NC062/12/2026-2027",
+   "title": "APPOINTMENT OF SERVICE PROVIDERS TO SERVE ON A PANEL FOR THE SUPPLY, DELIVERY, REPAIR, AND MAINTENANCE OF HYDRAULIC EQUIPMENT, MATERIALS, AND RELATED GOODS FOR A PERIOD OF THREE YEARS.",
+   "department": "Nama Khoi Local Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "repair"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-21T00:00:00+00:00",
+   "closingDate": "2027-01-27T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Hydraulic Advert.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=229fd74f-770c-435e-8255-e26fa6a77551.pdf&downloadedFileName=Hydraulic%20Advert.pdf",
+     "format": "pdf",
+     "published": "2026-12-21T12:07:26Z"
+    },
+    {
+     "title": "Tender Document - Hydraulic repairs.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f593c575-283c-4e27-ba2d-eb59171cf429.pdf&downloadedFileName=Tender%20Document%20-%20Hydraulic%20repairs.pdf",
+     "format": "pdf",
+     "published": "2026-12-21T12:07:26Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
