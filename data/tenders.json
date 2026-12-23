@@ -1,145 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-21T23:36:24.384853+00:00",
+ "generatedAt": "2026-12-23T12:04:43.406479+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-12-16",
- "releasesScanned": 73,
- "uniqueTenders": 213,
- "count": 141,
+ "coveredFrom": "2026-12-12",
+ "releasesScanned": 345,
+ "uniqueTenders": 395,
+ "count": 140,
  "categories": {
-  "Network & Infrastructure": 14,
-  "IT Services & Support": 23,
+  "IT Services & Support": 22,
   "Telecoms & Unified Comms": 11,
-  "Software & Systems": 61,
+  "Software & Systems": 62,
   "Cybersecurity": 9,
   "End-User Computing": 17,
-  "Cloud Services": 6
+  "Cloud Services": 6,
+  "Network & Infrastructure": 13
  },
  "onlineBriefings": 1,
- "carriedOver": 129,
+ "carriedOver": 107,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-182433",
-   "reference": "IDT-HO-IT-11-15-2026",
-   "title": "Appointment of a Disaster Recovery Expert (Lot 1) and a Project Management \r\nConsulting Expert (Lot 2) for the Independent Development Trust",
-   "department": "Independent Development Trust",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "disaster recovery"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2026-12-22T12:00:00+00:00",
-   "procurementMethod": "SITA contract",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ For Appointment of a Disaster Recovery .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f8b300a9-1b82-4e6f-95df-8aa2e662d04b.pdf&downloadedFileName=RFQ%20For%20Appointment%20of%20a%20Disaster%20Recovery%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:19:53Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182474",
-   "reference": "IDT-HO-ICT- PRF DraaS -15-12 2026",
-   "title": "PROCUREMENT FOR THE DISASTER RECOVERY AS A SERVICE (DRaaS)",
-   "department": "Independent Development Trust",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "disaster recovery",
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2026-12-22T12:00:00+00:00",
-   "procurementMethod": "SITA contract",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "IDT-HO-ICT-PRF DraaS-15-12-2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0ad06b85-ee36-466d-a297-c5d2c9404b8b.pdf&downloadedFileName=IDT-HO-ICT-PRF%20DraaS-15-12-2026.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:31:39Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182480",
-   "reference": "IDT-HO-ICT-SHAREPOINT ONLINE SERVICES-15-12-2026",
-   "title": "PROCUMENT FOR THE SHAREPOINT ONLINE SERVICES",
-   "department": "Independent Development Trust",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2026-12-22T12:00:00+00:00",
-   "procurementMethod": "SITA contract",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "IDT-HO-ICT-SHAREPOINT ONLINE SERVICES-15-12-2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0e005c6c-ee62-4c5b-a08c-4734b75c89f9.pdf&downloadedFileName=IDT-HO-ICT-SHAREPOINT%20ONLINE%20SERVICES-15-12-2026.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:41:14Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-182520",
    "reference": "HO/ICT/10377165/12/2026",
@@ -2307,6 +2186,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-182618",
+   "reference": "CO446/12/2026",
+   "title": "B-BBEE Software Management Tool for SANSA",
+   "department": "South African National Space Agency",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "software"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-17T00:00:00+00:00",
+   "closingDate": "2027-01-18T16:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ - BEE System..pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d913a5f1-992b-4cc6-910c-8aab735f4ade.pdf&downloadedFileName=RFQ%20-%20BEE%20System..pdf",
+     "format": "pdf",
+     "published": "2026-12-17T12:12:26Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-182009",
    "reference": "EEC/T11/2026",
    "title": "Appointment of a service provider for Leasing of Printers for a period of sixty (60) months.",
@@ -3276,6 +3195,52 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=d62eaf7e-bf12-4a90-ac91-e7ad7cf25fc5.pdf&downloadedFileName=RFT119%2011%20202526%20APPOINTMENT%20OF%20SERVICE%20PROVIDER%20FOR%20SUPPLY%2C%20INSTALLATION%20AND%20MONITORING%20OF%20A%20VEHICLE%20TRACKING%20MANAGENT%20SYSTEM%20.pdf",
      "format": "pdf",
      "published": "2026-12-01T15:48:49Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182591",
+   "reference": "CD47/2026",
+   "title": "CENTLEC (SOC) Ltd (hereafter referred to as CENTLEC) a Municipal Entity distributing electricity within Mangaung Metro invites a qualified and experienced service provider for the supply and delivery of ICT hardware equipment for a period of thirty-six (36) months.",
+   "department": "CENTLEC SOC LTD",
+   "category": "IT Services & Support",
+   "company": "rtc",
+   "matchedTerms": [
+    "ict"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-17T00:00:00+00:00",
+   "closingDate": "2027-01-22T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "goods",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "CD47-2026 - CALL FOR BIDS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4085ba35-09f5-455f-9e01-040ce76d4cc5.pdf&downloadedFileName=CD47-2026%20-%20CALL%20FOR%20BIDS.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T09:20:50Z"
+    },
+    {
+     "title": "CD47-2026 - BID DOCUMENT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2e61df21-a283-4e55-ad42-9498ee3065ec.pdf&downloadedFileName=CD47-2026%20-%20BID%20DOCUMENT.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T09:20:50Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4353,89 +4318,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182231",
-   "reference": "DEE/010/2026/27",
-   "title": "THE APPOINTMENT OF A SERVICE PROVIDER TO DESIGN AND DEVELOP THE INEP GRANT MANAGEMENT SYSTEM OF THE DEPARTMENT OF ELECTRICTY AND ENERGY.",
-   "department": "National - Department of Electricity and Energy",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-01-26T11:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "SBD4.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6cfc609b-5854-471e-a5b8-38a67215c87c.pdf&downloadedFileName=SBD4.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:43:42Z"
-    },
-    {
-     "title": "Directive to bidders.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c82c3063-2c0e-451a-8deb-4523f66ba023.pdf&downloadedFileName=Directive%20to%20bidders.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:43:41Z"
-    },
-    {
-     "title": "GCC.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ab397a25-55a5-4fcb-bd4c-4eb77e4f3d35.pdf&downloadedFileName=GCC.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:43:41Z"
-    },
-    {
-     "title": "TERMS OF REFERENCE.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9468d8f6-ca5f-44f2-92c2-5e5b79fb3463.pdf&downloadedFileName=TERMS%20OF%20REFERENCE.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:43:42Z"
-    },
-    {
-     "title": "SBD 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=695325f9-5366-4a82-9154-79b07690852d.pdf&downloadedFileName=SBD%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:43:41Z"
-    },
-    {
-     "title": "SBD 3.3.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=38b8d002-7388-46d0-9716-a4c56bc22464.pdf&downloadedFileName=SBD%203.3.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:43:41Z"
-    },
-    {
-     "title": "SBD 6.1 IN TERMS OF PPR2022.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e4874694-8ae4-4fcb-b172-e5cf86169cc5.pdf&downloadedFileName=SBD%206.1%20IN%20TERMS%20OF%20PPR2022.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:43:41Z"
-    },
-    {
-     "title": "REVISED SBD1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6137c001-e366-43b5-852d-eef030884303.pdf&downloadedFileName=REVISED%20SBD1.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:43:41Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-180927",
    "reference": "LDPWRI-ICT/20692",
    "title": "Appointment of service provider to supply, implement , operate, support and maintain a Next Generation Firewall-LED secure SD-WAN solution as a service for Head Office and 5 District Offices for a period of thirty-six months for a panel of service provider under RFB 1183/20222 SITA CONTRACT",
@@ -4673,6 +4555,48 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=75dbe73e-acc7-4dd7-9c5e-fbff259205f9.pdf&downloadedFileName=Annexure%20K%20Service%20Level%20Requirements%20-%20Vunveralbility%20Management.pdf",
      "format": "pdf",
      "published": "2026-12-04T13:26:24Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182602",
+   "reference": "5-2-2-1 DLRRD 0024 (2026-2027)",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER TO PROVIDE SYSTEM SUPPORT ON THE LAND ADMINISTRATION WEB APPLICATION AND DATABASE INTEGRITY FOR THE DEPARTMENT OF LAND REFORM AND RURAL DEVELOPMENT FOR THE PERIOD OF THREE YEARS.",
+   "department": "Department of  Land Reform and Rural Development",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "database",
+    "system",
+    "web application"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-17T00:00:00+00:00",
+   "closingDate": "2027-01-27T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "5-2-2-1 DLRRD 0024 (2026-2027).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4840d874-b156-4ffd-8847-f180c930c52f.pdf&downloadedFileName=5-2-2-1%20DLRRD%200024%20%282026-2027%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T10:32:07Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -5859,10 +5783,10 @@
    },
    "documents": [
     {
-     "title": "BID DOCUMENT FOR BESPOKE SOFTWARE DEVELOPMENT FOR PERIOD OF 3 YEARS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=da545047-f337-4f1e-bd47-c2c4e4067865.pdf&downloadedFileName=BID%20DOCUMENT%20FOR%20BESPOKE%20SOFTWARE%20DEVELOPMENT%20FOR%20PERIOD%20OF%203%20YEARS.pdf",
+     "title": "BID DOCUMENT FOR BESPOKE SOFTWARE DEVELOPMENT FOR PERIOD OF 3 YEARS 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5e764d7d-8a91-4513-aff9-1df56d46f940.pdf&downloadedFileName=BID%20DOCUMENT%20FOR%20BESPOKE%20SOFTWARE%20DEVELOPMENT%20FOR%20PERIOD%20OF%203%20YEARS%201.pdf",
      "format": "pdf",
-     "published": "2026-12-14T14:47:40Z"
+     "published": "2026-12-21T14:35:33Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
