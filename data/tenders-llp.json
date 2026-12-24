@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-24T12:04:34.172666+00:00",
+ "generatedAt": "2026-12-24T21:53:11.592371+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-12-03",
- "releasesScanned": 1199,
- "uniqueTenders": 1209,
- "count": 215,
+ "coveredFrom": "2026-11-24",
+ "releasesScanned": 2004,
+ "uniqueTenders": 2079,
+ "count": 214,
  "categories": {
-  "Grounds & Landscaping": 14,
-  "Supply & Consumables": 42,
-  "Facilities Maintenance": 132,
-  "Agriculture": 27
+  "Grounds & Landscaping": 10,
+  "Supply & Consumables": 40,
+  "Facilities Maintenance": 142,
+  "Agriculture": 22
  },
  "onlineBriefings": 0,
- "carriedOver": 83,
+ "carriedOver": 31,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -269,7 +269,7 @@
    "reference": "E3018DXGOU- Letter to Extend Validity Period of Te",
    "title": "Letter to Extend Validity Period of Tender E3018DXGOU - Provision of Cleaning, Gardening and Hygiene Contract for Gauteng Cluster, as and when required basis for a period of 3 years",
    "department": "ESKOM",
-   "category": "Grounds & Landscaping",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -2893,7 +2893,7 @@
    "reference": "LDE/B15/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 3GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -2934,7 +2934,7 @@
    "reference": "ZNB 3002/2026-H",
    "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
    "department": "Kwazulu Natal - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "buildings",
@@ -3028,7 +3028,7 @@
    "reference": "10376451",
    "title": "REQUEST FOR QUOTATION (RFQ) FOR THE PROVISION OF A MAINT. AND REPAIRS OF SHUTTER GATES, SLIDING GATES AND BOOM GATES CONTRACTOR ON AN AS AND WHEN BASIS FOR A PERIOD OF 24 MONTHS IN THE WC REGION",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -3437,7 +3437,7 @@
    "reference": "LDE/B16/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 4GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -3469,52 +3469,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=9a0d2e33-7c09-477b-805e-d6aa99269d7c.pdf&downloadedFileName=Bid%20Document%20LDE-B16-2026-27.pdf",
      "format": "pdf",
      "published": "2026-12-01T09:12:47Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181723",
-   "reference": "NKO 62/2026",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF HYGIENE SERVICES AT NKOMAZI LOCAL MUNICIPALITY FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
-   "department": "Nkomazi Local Municipality",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "hygiene services"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-19T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Signed-Advert-for-Hygien-Services.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ece5ae95-e568-4310-9c29-60c90306c0dc.pdf&downloadedFileName=Signed-Advert-for-Hygien-Services.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T20:33:44Z"
-    },
-    {
-     "title": "HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6f610cf8-8db5-4e89-8862-7fd6e60b25e1.pdf&downloadedFileName=HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T20:33:44Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3912,7 +3866,7 @@
    "reference": "LDE/B17/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 5GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -4136,6 +4090,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=24e66527-7426-4955-ae16-f211f4450a29.pdf&downloadedFileName=PRO-FAT-0100%20Rev03%20Tender%20Clarification%20Minutes%20Final%20Workshop%2024.pdf",
      "format": "pdf",
      "published": "2026-12-04T14:46:37Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-183000",
+   "reference": "MPMAJ11056GX-REGRET",
+   "title": "REGRET LETTER FOR FISCHER VALVE REFURBISHMENT AT MAJUBA POWER STATION",
+   "department": "ESKOM",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "refurbish"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-22T00:00:00+00:00",
+   "closingDate": "2027-01-21T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Regret Letter Template for Unsuccessful Suppliers - MPMAJ11056GX.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d41981af-d553-4f4b-ab55-32e56cf64dcd.pdf&downloadedFileName=Regret%20Letter%20Template%20for%20Unsuccessful%20Suppliers%20-%20MPMAJ11056GX.pdf",
+     "format": "pdf",
+     "published": "2026-12-22T10:27:06Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4689,94 +4683,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-181602",
-   "reference": "JHB 26/13",
-   "title": "Department of Justice: Rendering of horticultural services, supply of horticultural materials, garden upgrade, repair of irrigation and invader plants control at Palmridge, Nigel, Edenvale, Heidelberg, Brakpan and Germiston Magistrate Courts for a period of thirty six (36) months. The required CIDB grading is 5 SH or Higher.",
-   "department": "Public Works",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "garden",
-    "horticultur",
-    "irrigation",
-    "repair",
-    "upgrad"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-22T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Bid document JHB 26 13.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0015ce30-25b3-4cf0-a90c-b141343e37de.pdf&downloadedFileName=Bid%20document%20JHB%2026%2013.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T11:04:43Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181609",
-   "reference": "JHB 26/14",
-   "title": "Department of Justice: Rendering of horticultural services, supply of horticultural materials, garden upgrade, repair of irrigation and invader plants control at Roodepoort, Randfontein, Westonaria, Fochville and Carltonville Magistrate Courts for a period of thirty six (36) months. The required CIDB grading is 5 SH or Higher.",
-   "department": "Public Works",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "garden",
-    "horticultur",
-    "irrigation",
-    "repair",
-    "upgrad"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-22T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Bid document JHB 26 14.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9c89bf4f-ad01-41a2-97a6-94c038f4a8b6.pdf&downloadedFileName=Bid%20document%20JHB%2026%2014.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T11:20:16Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-181632",
    "reference": "SD03/2026",
    "title": "Terms of reference for the appointment of a service provider to render General Cleaning, Scheduled pest control, and sanitary waste disposal services at the Department of Social Development national head office, HSRC building, 134 Pretorius street, Pretoria, and the Gender based violence command Centre, Skietpoort street, Salvokop, for a period of 36months.",
@@ -4822,7 +4728,7 @@
    "reference": "HDA/HO/2026/012",
    "title": "REQUEST FOR PROPOSAL FOR THE APPOINTMENT OF PRE-APPROVED PANEL OF GENERAL BUILDING (GB) CONTRACTORS FOR CONSTRUCTION OF TOP STRUCTURE SERVICE TO ASSIST THE HOUSING DEVELOPMENT AGENCY WITH CONSTRUCTION WORK OF VARIOUS HUMAN SETTLEMENTS PROJECTS LOCATED WITHIN VARIOUS PROVINCES OF SOUTH AFRICA FOR A PERIOD OF THREE YEARS (CIDB GRADING 7-9GB)",
    "department": "Housing Development Agency",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -7224,7 +7130,7 @@
    "reference": "17/FY/27",
    "title": "PANEL OF CONTRACTORS TO IMPLEMENT NEW INFRASTRUCTURE AND UPGRADE EXISTING INFRASTRUCTURE PROJECTS FOR A PERIOD OF THREE (3) YEARS, WITH AN OPTION TO EXTEND FOR A FURTHER PERIOD OF TWO (2) YEARS",
    "department": "Eastern Cape - Eastern Cape Parks and Tourism Agency",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "tractors",
@@ -7265,7 +7171,7 @@
    "reference": "RCCH30/2025",
    "title": "FOR THE REMOVAL OF WET WASTE, RECYCLING OF WASTE, REMOVAL OF SCRAP METAL, AND THE DEEP CLEANING, SANITISING, AND MAINTENANCE OF ALL GREASE MANAGEMENT SYSTEMS (FAT TRAPS) AT RED CROSS WAR MEMORIAL CHILDREN’S HOSPITAL FOR A PERIOD OF THREE (3) YEARS",
    "department": "Western Cape - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -10103,7 +10009,7 @@
    "reference": "SSC WC 20 (2026/2027) DLRRD",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE PROVISION OF 14 HOUSES IN DYSSELSDORP IN OUDTSHOORN LOCAL MUNICIPALITY, GARDEN ROUTE DISTRICT",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Grounds & Landscaping",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -12586,6 +12492,143 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=8660871f-3f88-4bd8-a1e1-ca485b3644e8.pdf&downloadedFileName=National%20Treasury%20-%20Bid%20Document%20for%20The%20Appointment%20of%20a%20Panel%20for%20Maintenance%20of%20Glasshouses.pdf",
      "format": "pdf",
      "published": "2026-12-03T11:10:01Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180781",
+   "reference": "TNPA/2026/06/1262/7114/RFP",
+   "title": "Provision of a Principal Contractor for the Detailed Design, Demolition, Construction, Refurbishment, Systems Integration, Testing and Commissioning of Security Guardhouses, Security Control Room and Entrance Plaza Canopy at the Port of East London for a period of Sixteen (16) Months.",
+   "department": "Transnet National Ports Authority",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "refurbish",
+    "tractor"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-01T00:00:00+00:00",
+   "closingDate": "2027-02-12T16:00:00+00:00",
+   "procurementMethod": "Request for Proposal",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Annexure H_ Baseline Risk Assessment.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=edf8d4c2-5289-4aed-aab5-3a4e3c184c66.pdf&downloadedFileName=Annexure%20H_%20Baseline%20Risk%20Assessment.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:27:15Z"
+    },
+    {
+     "title": "4. C & I Drawings.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d79ebbf9-e20d-417a-8deb-3bc896d1f122.zip&downloadedFileName=4.%20C%20%26%20I%20Drawings.zip",
+     "format": "zip",
+     "published": "2026-12-01T16:37:18Z"
+    },
+    {
+     "title": "Annexure E_ General  Quality Specification.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=98112641-a803-4b94-921d-43a4f2be5551.pdf&downloadedFileName=Annexure%20E_%20General%20%20Quality%20Specification.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:27:15Z"
+    },
+    {
+     "title": "Annexure K_ Health & Safety Specification.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0c36b4f1-da30-482e-a514-617d7db5a7c0.pdf&downloadedFileName=Annexure%20K_%20Health%20%26%20Safety%20Specification.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:27:16Z"
+    },
+    {
+     "title": "Annexure F_ SOP for Construction Environmental Management.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=18e0c71c-40f1-48fc-9968-64635d279620.pdf&downloadedFileName=Annexure%20F_%20SOP%20for%20Construction%20Environmental%20Management.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:27:15Z"
+    },
+    {
+     "title": "RFP_SECURITY GUARD HOUSE_01122026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3152e347-858a-4320-b1cf-6e84b1ffd0ed.pdf&downloadedFileName=RFP_SECURITY%20GUARD%20HOUSE_01122026.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:25:23Z"
+    },
+    {
+     "title": "Annexure A_  CIDB Standard for CSDG & Form A2- A5.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2f7f450f-b1a8-4c34-97b6-a0eee81bb4a7.pdf&downloadedFileName=Annexure%20A_%20%20CIDB%20Standard%20for%20CSDG%20%26%20Form%20A2-%20A5.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:28:40Z"
+    },
+    {
+     "title": "2. Mechanical Drawings.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5e2351a1-12e5-4290-98fa-a401c43674af.zip&downloadedFileName=2.%20Mechanical%20Drawings.zip",
+     "format": "zip",
+     "published": "2026-12-01T16:37:17Z"
+    },
+    {
+     "title": "3. Electrical Drawings.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=401a4b2e-e0df-48e5-8844-baec60047fa0.zip&downloadedFileName=3.%20Electrical%20Drawings.zip",
+     "format": "zip",
+     "published": "2026-12-01T16:37:18Z"
+    },
+    {
+     "title": "Annexure J_  Quality Specification for Corrosion Protection.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f7922b6d-3a59-497e-9717-c62630b76018.pdf&downloadedFileName=Annexure%20J_%20%20Quality%20Specification%20for%20Corrosion%20Protection.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:27:15Z"
+    },
+    {
+     "title": "Annexure D_C&I Techincal Specification.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c8563192-22b9-4d4e-a1c5-cccb33f3e363.pdf&downloadedFileName=Annexure%20D_C%26I%20Techincal%20Specification.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:27:15Z"
+    },
+    {
+     "title": "Annexure B - How to submit Electronically for Tenders.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0871b689-1770-4da9-9c60-de57bd2f2c76.pdf&downloadedFileName=Annexure%20B%20-%20How%20to%20submit%20Electronically%20for%20Tenders.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:25:22Z"
+    },
+    {
+     "title": "Annexure C - CIDB Standard Conditions of Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e4f6d460-dfc8-40f0-8a61-ded6e67d144d.pdf&downloadedFileName=Annexure%20C%20-%20CIDB%20Standard%20Conditions%20of%20Tender.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:25:23Z"
+    },
+    {
+     "title": "Annexure G_  New TIMS Policy Commitment Statement.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=52ff9d06-03e6-4ec1-b8b8-e0231536eda7.pdf&downloadedFileName=Annexure%20G_%20%20New%20TIMS%20Policy%20Commitment%20Statement.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:27:15Z"
+    },
+    {
+     "title": "Annexure I _ Contractor Environmental and Sustainable Specifications.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e9fa49ef-356e-43ea-821b-ec67fb7ddda8.pdf&downloadedFileName=Annexure%20I%20_%20Contractor%20Environmental%20and%20Sustainable%20Specifications.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:27:15Z"
+    },
+    {
+     "title": "1. Drawing Register.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0564f8e1-3064-4aaa-b859-f29121b10f4c.pdf&downloadedFileName=1.%20Drawing%20Register.pdf",
+     "format": "pdf",
+     "published": "2026-12-01T16:29:58Z"
+    },
+    {
+     "title": "1. Architectural Drawings.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d4259c5c-924e-4126-8e0d-f41831ed4708.zip&downloadedFileName=1.%20Architectural%20Drawings.zip",
+     "format": "zip",
+     "published": "2026-12-01T16:37:14Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
