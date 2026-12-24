@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-24T03:14:05.877952+00:00",
+ "generatedAt": "2026-12-24T12:04:34.172666+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-28",
- "releasesScanned": 1515,
- "uniqueTenders": 1515,
+ "coveredFrom": "2026-12-03",
+ "releasesScanned": 1199,
+ "uniqueTenders": 1209,
  "count": 141,
  "categories": {
   "IT Services & Support": 22,
   "Telecoms & Unified Comms": 11,
-  "Software & Systems": 63,
-  "Cybersecurity": 11,
+  "Software & Systems": 61,
+  "Cybersecurity": 10,
   "End-User Computing": 17,
   "Cloud Services": 6,
-  "Network & Infrastructure": 11
+  "Network & Infrastructure": 14
  },
  "onlineBriefings": 1,
- "carriedOver": 45,
+ "carriedOver": 58,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -6361,7 +6361,7 @@
    "reference": "RFB 3316-2026 (ERP NO 556021)",
    "title": "Request for Bid For the Proposal to Refresh and Upgrade the ADVA FSP3000 WDM Support and Maintenance at Numerus and BETA Data Centre for a Period of 3 Years. Non Compulsory Virtual Briefing Session Will Be Held on 14 December 2026 at 11h00am.",
    "department": "State Information Technology Agency",
-   "category": "Software & Systems",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "data centre",
@@ -6667,101 +6667,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=47ce87f6-c4fc-4393-9729-f05d7c4f2fe1.pdf&downloadedFileName=PRICING%20SCHEDULE.pdf",
      "format": "pdf",
      "published": "2026-11-24T08:39:48Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181693",
-   "reference": "CSIR RFP 9501-2/29/01/2027",
-   "title": "Request for Proposals (RFP)\r\nRe-issue of an RFP for the appointment of a service\r\nprovider to upgrade the HVAC system, replace the\r\nBuilding Management System (BMS), and provide\r\nthree-year maintenance and support services at the\r\nCSIR International Convention Centre (ICC).",
-   "department": "Council for Scientific and Industrial Research (CSIR)",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-29T16:30:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Annexure J - Mutual Non-Disclosure Agreement.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1ea4c59d-028d-46c7-bc24-0c3212c8829a.pdf&downloadedFileName=Annexure%20J%20-%20Mutual%20Non-Disclosure%20Agreement.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "RFP 9501.2-29-01-2027 -Request for Proposal (RFP) ICC HVAC and BMS Project.-1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1fc29cf8-c30f-469f-b314-158229f01331.pdf&downloadedFileName=RFP%209501.2-29-01-2027%20-Request%20for%20Proposal%20%28RFP%29%20ICC%20HVAC%20and%20BMS%20Project.-1.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure M - Form A5 Final Training Report.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0b69169a-94ac-4769-b132-5441e87f2ec8.xlsx&downloadedFileName=Annexure%20M%20-%20Form%20A5%20Final%20Training%20Report.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure L - Contract Data.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=628520b5-e749-49cd-9d81-718dc84e9e0b.pdf&downloadedFileName=Annexure%20L%20-%20Contract%20Data.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure N - Compulsory Physical Site Visit Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bc076d26-53ba-499a-8d7b-7679f4e60629.pdf&downloadedFileName=Annexure%20N%20-%20Compulsory%20Physical%20Site%20Visit%20Form.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure K - Draft Service Level Agreement. .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=61559809-0e10-465c-8a93-80b20a02f040.pdf&downloadedFileName=Annexure%20K%20-%20Draft%20Service%20Level%20Agreement.%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure M - Form A3 Interim Compliance Training Report.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ed578356-bc12-4cbc-89b0-a8ab7ac92725.xlsx&downloadedFileName=Annexure%20M%20-%20Form%20A3%20Interim%20Compliance%20Training%20Report.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure D -Bill OF QUANTITIES-BOQ-02 HVAC Final.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=31d5a4b1-be57-4e3d-9b05-c24dbafdc188.xlsx&downloadedFileName=Annexure%20D%20-Bill%20OF%20QUANTITIES-BOQ-02%20HVAC%20Final.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure M - Form A4 Supervisor Agreement.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a4546bd8-627e-497c-8287-c6af74a5abe0.pdf&downloadedFileName=Annexure%20M%20-%20Form%20A4%20Supervisor%20Agreement.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure M - Form A2 Baseline Training Plan.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a224c6af-2fac-4781-8383-f12bd5061d13.pdf&downloadedFileName=Annexure%20M%20-%20Form%20A2%20Baseline%20Training%20Plan.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8305,6 +8210,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-183132",
+   "reference": "PRDP 32 of 2025-26",
+   "title": "REQUEST FOR PROPOSAL FOR THE PROVISION OF THE PROVINCIAL DATA CENTRE INFRASTRUCTURE REFRESH FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
+   "department": "Limpopo - Office of the Premier",
+   "category": "Network & Infrastructure",
+   "company": "rtc",
+   "matchedTerms": [
+    "data centre"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-24T00:00:00+00:00",
+   "closingDate": "2027-02-09T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "BID DOCUMENT PROVINCIAL DATA .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=814e2f52-8886-42d7-9f12-2acc75d89342.pdf&downloadedFileName=BID%20DOCUMENT%20PROVINCIAL%20DATA%20.pdf",
+     "format": "pdf",
+     "published": "2026-12-24T09:58:03Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-181241",
    "reference": "CORP CC 03/2027",
    "title": "TENDERS ARE HEREBY INVITED FOR THE APPOINTMENT OF A SUITABLY \r\nEXPERIENCED SERVICE PROVIDER TO REDESIGN AND REDEVELOP THE OFFICIAL \r\nMOGALE CITY LOCAL MUNICIPALITY WEBSITE (EXCLUDING WEBSITE HOSTING) ON A \r\nONCE-OFF BASIS.",
@@ -8678,7 +8623,7 @@
    "reference": "T 2027/016",
    "title": "SUPPLY, DELIVER, INSTALL, CONFIGURE, MIGRATE, COMMISSION, AND SUPPORT A COMPREHENSIVE CYBERSECURITY AND SD-WAN SOLUTION FOR THE CAPE WINELANDS DISTRICT MUNICIPALITY",
    "department": "Cape Winelands District Municipality",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
