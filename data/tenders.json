@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-25T12:07:26.788694+00:00",
+ "generatedAt": "2026-12-25T21:55:29.751528+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-12-02",
- "releasesScanned": 1287,
- "uniqueTenders": 1302,
- "count": 141,
+ "coveredFrom": "2026-11-28",
+ "releasesScanned": 1485,
+ "uniqueTenders": 1600,
+ "count": 136,
  "categories": {
-  "IT Services & Support": 21,
-  "Telecoms & Unified Comms": 10,
-  "Software & Systems": 64,
-  "Cybersecurity": 13,
+  "IT Services & Support": 19,
+  "Telecoms & Unified Comms": 9,
+  "Software & Systems": 61,
+  "Cybersecurity": 9,
   "End-User Computing": 16,
   "Cloud Services": 5,
-  "Network & Infrastructure": 12
+  "Network & Infrastructure": 17
  },
  "onlineBriefings": 1,
- "carriedOver": 52,
+ "carriedOver": 44,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -202,50 +202,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=495b3f4b-31a7-4cfc-b298-dae31d3b6739.pdf&downloadedFileName=Final%20Advert.pdf",
      "format": "pdf",
      "published": "2026-11-27T16:08:47Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181588",
-   "reference": "GRDM/17/26-27",
-   "title": "RENEWALL OF MICROSOFT 365 SUBSCRIPTION LICENSES FOR A PERIOD OF ONE YEAR AND THE PROCUREMENT OF WINDOWS SERVER CLIENT ACCESS LICENSES (CAL's).",
-   "department": "Garden Route District Local Municipality",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "license",
-    "microsoft",
-    "microsoft 365",
-    "microsoft 365 subscription licens",
-    "server"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-11T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "GRDM1726-27 Renewal of Microsoft 365 subscription Licences for a period of 1yr.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=233d20c8-5be4-4f40-8d0b-96da5471e10a.pdf&downloadedFileName=GRDM1726-27%20Renewal%20of%20Microsoft%20365%20subscription%20Licences%20for%20a%20period%20of%201yr.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T11:41:46Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1129,46 +1085,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=927e4ddf-f476-4b8d-8ca8-6ce3ee1832f6.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20Annexture%20A.pdf",
      "format": "pdf",
      "published": "2026-12-14T15:37:42Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181683",
-   "reference": "RFP 202180",
-   "title": "Appointment of a Service Provider for Managed Security Operations Centre as a Service (SOCaaS / Managed Detection and Response) for a period of 36 months.",
-   "department": "The South African Bureau of Standards (SABS)",
-   "category": "Cybersecurity",
-   "company": "rtc",
-   "matchedTerms": [
-    "security operations centre"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-14T11:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFP 202180 Managed SOC as a service for a period of 36 months.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=76f42d38-65f5-4dcd-9252-5f08c741e580.pdf&downloadedFileName=RFP%20202180%20Managed%20SOC%20as%20a%20service%20for%20a%20period%20of%2036%20months.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T15:49:58Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -2860,7 +2776,7 @@
    "reference": "CSOS004-2026R",
    "title": "THE APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF HOSTED TELEPHONY (WITH CONTACT CENTRE) AND WAN SOLUTION FOR A PERIOD OF THREE YEARS.",
    "department": "Community Schemes Ombud Service",
-   "category": "Telecoms & Unified Comms",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "telephony",
@@ -4246,7 +4162,7 @@
    "reference": "LDPWRI-ICT/20692 ADDENDEM",
    "title": "Appointment of Service Provider  to Supply, Implement, Support and Maintain a Next- Generation Firewall -LED Secure SD-WAN Solution as a service for Head Office and Five District Office for a period of 36 months",
    "department": "Limpopo - Public Works",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -4371,7 +4287,7 @@
    "reference": "LDPWRI-ICT/20692",
    "title": "Appointment of service provider to supply, implement , operate, support and maintain a Next Generation Firewall-LED secure SD-WAN solution as a service for Head Office and 5 District Offices for a period of thirty-six months for a panel of service provider under RFB 1183/20222 SITA CONTRACT",
    "department": "Limpopo - Public Works",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -4951,94 +4867,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=1cbf8ed7-8fcf-4080-b055-ed114b76a2ce.pdf&downloadedFileName=Directive%20to%20bidders.pdf",
      "format": "pdf",
      "published": "2026-12-14T14:33:13Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181979",
-   "reference": "SCM/1387/S/2026-2027",
-   "title": "Library Management System (LMS)",
-   "department": "Nelson Mandela Bay Municipality",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "lms",
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-10T00:00:00+00:00",
-   "closingDate": "2027-01-28T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Advert 09-12-2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a89ace4a-fe13-41a1-89a1-1ffd52364829.pdf&downloadedFileName=Advert%2009-12-2026.pdf",
-     "format": "pdf",
-     "published": "2026-12-10T12:13:44Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181982",
-   "reference": "GPAA 11/2026",
-   "title": "BUSINESS INTELLIGENCE (BI) DEVELOPMENT SERVICES (OBIEE)",
-   "department": "Government Pensions Administration Agency (GPAA)",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "business intelligence"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-10T00:00:00+00:00",
-   "closingDate": "2027-01-28T11:00:00+00:00",
-   "procurementMethod": "SITA contract",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFP 11 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6fd1024a-ea0d-4e2f-87ae-00e642cfda31.pdf&downloadedFileName=RFP%2011%202026.pdf",
-     "format": "pdf",
-     "published": "2026-12-10T12:19:21Z"
-    },
-    {
-     "title": "Pricing Schedule SBD 3.3 - New SBD - GPAA 11 2026.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=acd45174-3971-43cf-92bf-7c8320b498ca.xlsx&downloadedFileName=Pricing%20Schedule%20SBD%203.3%20-%20New%20SBD%20-%20GPAA%2011%202026.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-10T12:48:06Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -6202,7 +6030,7 @@
    "reference": "DOT/18/2026/PT",
    "title": "APPOINTMENT OF A SERVICE PROVIDER /CONSULTANT FOR THE PROVISION OF TECHNICAL SUPPORT TO THE DEPARTMENT AND MONITORING OF INTEGRATED PUBLIC TRANSPORT NETWORKS(IPTN) IN CLUSTER B MUNICIPALITIES (ETHEKWINI, MANGAUNG, MSUNDUZI AND POLOKWANE) FOR A PERIOD OF 36 MONTHS.",
    "department": "Transport",
-   "category": "IT Services & Support",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "network",
@@ -6728,48 +6556,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=a224c6af-2fac-4781-8383-f12bd5061d13.pdf&downloadedFileName=Annexure%20M%20-%20Form%20A2%20Baseline%20Training%20Plan.pdf",
      "format": "pdf",
      "published": "2026-12-08T16:18:03Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182457",
-   "reference": "SASSA-06-26-ICT-LP",
-   "title": "Appointment of a service provider to supply and install a queue management system (QMS) and kiosks at nine (9) SASSA offices in the Limpopo Region.",
-   "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict",
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2027-02-01T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "SASSA-06-26-ICT-LP QMS Tender Document.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4d318e78-2c74-48bd-8d90-5b3cfbf12030.pdf&downloadedFileName=SASSA-06-26-ICT-LP%20QMS%20Tender%20Document.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:09:52Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8684,7 +8470,7 @@
    "reference": "T 2027/016",
    "title": "SUPPLY, DELIVER, INSTALL, CONFIGURE, MIGRATE, COMMISSION, AND SUPPORT A COMPREHENSIVE CYBERSECURITY AND SD-WAN SOLUTION FOR THE CAPE WINELANDS DISTRICT MUNICIPALITY",
    "department": "Cape Winelands District Municipality",
-   "category": "Cybersecurity",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
