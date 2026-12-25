@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-25T03:10:06.273180+00:00",
+ "generatedAt": "2026-12-25T12:07:26.788694+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-19",
- "releasesScanned": 2401,
- "uniqueTenders": 2491,
+ "coveredFrom": "2026-12-02",
+ "releasesScanned": 1287,
+ "uniqueTenders": 1302,
  "count": 217,
  "categories": {
-  "Grounds & Landscaping": 16,
-  "Supply & Consumables": 45,
+  "Grounds & Landscaping": 15,
+  "Supply & Consumables": 46,
   "Facilities Maintenance": 136,
   "Agriculture": 20
  },
  "onlineBriefings": 0,
- "carriedOver": 19,
+ "carriedOver": 79,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -269,7 +269,7 @@
    "reference": "E3018DXGOU- Letter to Extend Validity Period of Te",
    "title": "Letter to Extend Validity Period of Tender E3018DXGOU - Provision of Cleaning, Gardening and Hygiene Contract for Gauteng Cluster, as and when required basis for a period of 3 years",
    "department": "ESKOM",
-   "category": "Grounds & Landscaping",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
