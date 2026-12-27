@@ -1,63 +1,21 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-27T11:45:40.796539+00:00",
+ "generatedAt": "2026-12-27T21:15:30.456597+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-25",
- "releasesScanned": 1930,
- "uniqueTenders": 1960,
- "count": 214,
+ "coveredFrom": "2026-12-18",
+ "releasesScanned": 23,
+ "uniqueTenders": 48,
+ "count": 211,
  "categories": {
-  "Grounds & Landscaping": 14,
   "Supply & Consumables": 38,
-  "Facilities Maintenance": 148,
-  "Agriculture": 14
+  "Facilities Maintenance": 146,
+  "Agriculture": 14,
+  "Grounds & Landscaping": 13
  },
  "onlineBriefings": 0,
- "carriedOver": 34,
+ "carriedOver": 206,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-182761",
-   "reference": "E2744DXECOUTV",
-   "title": "Validity Extension The provision of vegetation management and bush clearing an ‘as and when required’ basis in the Cape Coastal Cluster -Eastern Cape over a period of five (5) years",
-   "department": "ESKOM",
-   "category": "Grounds & Landscaping",
-   "company": "llp",
-   "matchedTerms": [
-    "bush clearing",
-    "clearing",
-    "vegetation management"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-18T00:00:00+00:00",
-   "closingDate": "2026-12-28T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Letter to extend validity period of Tender Final Rev.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0c3bad95-e02f-4370-b466-ed2fc3c13978.pdf&downloadedFileName=Letter%20to%20extend%20validity%20period%20of%20Tender%20Final%20Rev.pdf",
-     "format": "pdf",
-     "published": "2026-12-18T15:04:00Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-182915",
    "reference": "E2848DXMPOURTV",
@@ -3503,49 +3461,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182881",
-   "reference": "6/1/1/2027/34",
-   "title": "Appointment of a panel of contractors for general building maintenance services to Emfuleni Local Municipality for the period of thirty six(36) months on an as and when required basis.",
-   "department": "Emfuleni Local Municipality",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "building",
-    "building maintenance",
-    "maintenance",
-    "tractors"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-19T00:00:00+00:00",
-   "closingDate": "2027-01-20T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "IMG-20261219-WA0050.jpg",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=abd3c233-a083-4b4b-bfad-cff2648195bc.jpg&downloadedFileName=IMG-20261219-WA0050.jpg",
-     "format": "jpg",
-     "published": "2026-12-19T22:15:28Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-178078",
    "reference": "E3808GXLPMAT",
    "title": "Maintenance and repair of Demineralised Train vessels as and when required for\r\na period of five (05) years.",
@@ -3942,46 +3857,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=24e66527-7426-4955-ae16-f211f4450a29.pdf&downloadedFileName=PRO-FAT-0100%20Rev03%20Tender%20Clarification%20Minutes%20Final%20Workshop%2024.pdf",
      "format": "pdf",
      "published": "2026-12-04T14:46:37Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-183000",
-   "reference": "MPMAJ11056GX-REGRET",
-   "title": "REGRET LETTER FOR FISCHER VALVE REFURBISHMENT AT MAJUBA POWER STATION",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "refurbish"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-22T00:00:00+00:00",
-   "closingDate": "2027-01-21T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Regret Letter Template for Unsuccessful Suppliers - MPMAJ11056GX.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d41981af-d553-4f4b-ab55-32e56cf64dcd.pdf&downloadedFileName=Regret%20Letter%20Template%20for%20Unsuccessful%20Suppliers%20-%20MPMAJ11056GX.pdf",
-     "format": "pdf",
-     "published": "2026-12-22T10:27:06Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -10261,46 +10136,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182640",
-   "reference": "ZNT6097W",
-   "title": "Hire of Suitable office accommodation for the Department Of Agriculture and Rural Development Amajuba District office, Newcastle for the extent of 417.5M² (334 M² Plus 83.5M² (25%) non-assignable space); plus 06 Lock-up bays, 05 Open Bays, 19 Undercover bays, and 01 Disabled parking bay, for a period of 05 Years, with an option to extend for a further 4 years and 11 months, with no escalations during the extended period",
-   "department": "Kwazulu Natal - Public Works (Head Office)",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "agricultur"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-02-03T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Bid document ZNT6097W.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=aa509af6-8bd2-40b9-b30c-dea38aa1fefe.docx&downloadedFileName=Bid%20document%20ZNT6097W.docx",
-     "format": "docx",
-     "published": "2026-12-17T13:28:34Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182643",
    "reference": "ZNT6098W",
    "title": "Hire of Suitable office accommodation for the Department Of Agriculture and Rural Development OKhahlamba Local office, Bergville for the extent of 380m² (304m² Plus 76m² (25%) non-assignable space); plus 10 Lock-up bays, 19 Undercover bays, 03 Open Bays, and 01 Disabled parking bay, for a period of 05 Years, with an option to extend for a further 4 years and 11 months, with no escalations during the extended period.",
@@ -10336,6 +10171,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=ba5d64e2-e738-4349-b612-812b43e599c0.docx&downloadedFileName=BID%20Document%20ZNT6098W.docx",
      "format": "docx",
      "published": "2026-12-17T13:40:49Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182640",
+   "reference": "ZNT6097W",
+   "title": "Hire of Suitable office accommodation for the Department Of Agriculture and Rural Development Amajuba District office, Newcastle for the extent of 417.5M² (334 M² Plus 83.5M² (25%) non-assignable space); plus 06 Lock-up bays, 05 Open Bays, 19 Undercover bays, and 01 Disabled parking bay, for a period of 05 Years, with an option to extend for a further 4 years and 11 months, with no escalations during the extended period",
+   "department": "Kwazulu Natal - Public Works (Head Office)",
+   "category": "Agriculture",
+   "company": "llp",
+   "matchedTerms": [
+    "agricultur"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-17T00:00:00+00:00",
+   "closingDate": "2027-02-03T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Bid document ZNT6097W.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=aa509af6-8bd2-40b9-b30c-dea38aa1fefe.docx&downloadedFileName=Bid%20document%20ZNT6097W.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:28:34Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"

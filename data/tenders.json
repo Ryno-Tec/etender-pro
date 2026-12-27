@@ -1,11 +1,11 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-27T11:45:40.796539+00:00",
+ "generatedAt": "2026-12-27T21:15:30.456597+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-25",
- "releasesScanned": 1930,
- "uniqueTenders": 1960,
- "count": 140,
+ "coveredFrom": "2026-12-18",
+ "releasesScanned": 23,
+ "uniqueTenders": 48,
+ "count": 139,
  "categories": {
   "IT Services & Support": 18,
   "Telecoms & Unified Comms": 11,
@@ -13,10 +13,10 @@
   "Cybersecurity": 13,
   "End-User Computing": 16,
   "Cloud Services": 5,
-  "Network & Infrastructure": 15
+  "Network & Infrastructure": 14
  },
  "onlineBriefings": 1,
- "carriedOver": 24,
+ "carriedOver": 138,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -8034,46 +8034,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=4d36fc5b-d765-4413-b52f-da93b7b02fc6.pdf&downloadedFileName=70-2026-2027%20Tender%20Document.pdf",
      "format": "pdf",
      "published": "2026-12-11T12:25:31Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-183132",
-   "reference": "PRDP 32 of 2025-26",
-   "title": "REQUEST FOR PROPOSAL FOR THE PROVISION OF THE PROVINCIAL DATA CENTRE INFRASTRUCTURE REFRESH FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
-   "department": "Limpopo - Office of the Premier",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "data centre"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-24T00:00:00+00:00",
-   "closingDate": "2027-02-09T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "BID DOCUMENT PROVINCIAL DATA .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=814e2f52-8886-42d7-9f12-2acc75d89342.pdf&downloadedFileName=BID%20DOCUMENT%20PROVINCIAL%20DATA%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-24T09:58:03Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
