@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-26T20:43:14.534584+00:00",
+ "generatedAt": "2026-12-27T02:05:23.532282+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-10-29",
- "releasesScanned": 3604,
- "uniqueTenders": 3614,
- "count": 217,
+ "coveredFrom": "2026-12-08",
+ "releasesScanned": 782,
+ "uniqueTenders": 827,
+ "count": 212,
  "categories": {
   "Grounds & Landscaping": 14,
-  "Supply & Consumables": 47,
-  "Facilities Maintenance": 143,
-  "Agriculture": 13
+  "Supply & Consumables": 40,
+  "Facilities Maintenance": 146,
+  "Agriculture": 12
  },
  "onlineBriefings": 0,
- "carriedOver": 0,
+ "carriedOver": 116,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -260,47 +260,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=e518e98c-8552-4480-8a52-8cdefa971b34.pdf&downloadedFileName=request%20for%20quotation-trainer%20for%20basic%20financial%20management%20training%20at%20Ngcobo.pdf",
      "format": "pdf",
      "published": "2026-12-15T16:09:14Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181678",
-   "reference": "E3018DXGOU- Letter to Extend Validity Period of Te",
-   "title": "Letter to Extend Validity Period of Tender E3018DXGOU - Provision of Cleaning, Gardening and Hygiene Contract for Gauteng Cluster, as and when required basis for a period of 3 years",
-   "department": "ESKOM",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "garden"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-08T16:30:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Letter to Extend validity period of Tender- E3018DXGOU.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4effe863-8565-4ebb-8568-73fdde1f057a.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20of%20Tender-%20E3018DXGOU.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:45:56Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -574,46 +533,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=df6d3604-6c2b-4af6-81cd-e4ab89cd3e65.pdf&downloadedFileName=SDL%26I%20Strategy.pdf",
      "format": "pdf",
      "published": "2026-11-20T14:06:27Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181650",
-   "reference": "NC/DALO/1805",
-   "title": "Procure the services of a service provider to develop the organizational structure for the Department of Agriculture, Environmental Affairs, Rural development and Land Reform (DAERL) Northern Cape",
-   "department": "Northern Cape - Agriculture and Land Reform",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "agricultur"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-11T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "NC-DALO-1805 .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ddee9346-e48b-4ac7-8bb2-7fa62bc01646.pdf&downloadedFileName=NC-DALO-1805%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T14:18:10Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1734,6 +1653,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-181466",
+   "reference": "RFQ 16 - 2026 2027",
+   "title": "SUPPLY, DELIVERY AND INSTALLATION OF FENCING AT ECRDA NORTHERN REGIONAL OFFICES, NXUBA",
+   "department": "Eastern Cape Rural Development Agency",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "fencing"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-07T00:00:00+00:00",
+   "closingDate": "2027-01-15T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "goods",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "RFQ 16 - 2026 2026 SUPPLY, DELIVERY AND INSTALLATION OF FENCING.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c2196bbb-905d-450f-82dd-158a2602749a.pdf&downloadedFileName=RFQ%2016%20-%202026%202026%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20FENCING.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T12:15:14Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-181447",
    "reference": "NST26/027",
    "title": "SUPPLY AND DELIVERY OF PERSONAL PROTECTIVE CLOTHING TO NDPWI NELSPRUIT REGIONAL OFFICE FOR A PERIOD OF TWENTY FOUR (24) MONTHS",
@@ -1770,46 +1729,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=411bab97-fce2-46e3-becc-09b60309d17b.pdf&downloadedFileName=NST26-027%20Tender%20document%20with%20scope%20of%20work.pdf",
      "format": "pdf",
      "published": "2026-12-07T11:26:43Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181466",
-   "reference": "RFQ 16 - 2026 2027",
-   "title": "SUPPLY, DELIVERY AND INSTALLATION OF FENCING AT ECRDA NORTHERN REGIONAL OFFICES, NXUBA",
-   "department": "Eastern Cape Rural Development Agency",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "fencing"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-07T00:00:00+00:00",
-   "closingDate": "2027-01-15T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ 16 - 2026 2026 SUPPLY, DELIVERY AND INSTALLATION OF FENCING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c2196bbb-905d-450f-82dd-158a2602749a.pdf&downloadedFileName=RFQ%2016%20-%202026%202026%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20FENCING.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:15:14Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3392,52 +3311,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-181723",
-   "reference": "NKO 62/2026",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF HYGIENE SERVICES AT NKOMAZI LOCAL MUNICIPALITY FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
-   "department": "Nkomazi Local Municipality",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "hygiene services"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-19T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Signed-Advert-for-Hygien-Services.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ece5ae95-e568-4310-9c29-60c90306c0dc.pdf&downloadedFileName=Signed-Advert-for-Hygien-Services.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T20:33:44Z"
-    },
-    {
-     "title": "HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6f610cf8-8db5-4e89-8862-7fd6e60b25e1.pdf&downloadedFileName=HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T20:33:44Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-177464",
    "reference": "FOSRBY-RFP-15-26/27",
    "title": "FOSRBY-RFP-15-26/27 REQUEST FOR PROPOSAL [RFP] FOR THE PROVISION OF OFFICE CLEANING SERVICES FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
@@ -4516,54 +4389,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182205",
-   "reference": "ZNT 09-26-27",
-   "title": "Suitable and capable service providers are invited to quote for the three-year (03) cleaning contract to render standard domestic cleaning services, day-to-day maintenance, furniture removal and washing of state vehicles at Department of Public Works & Infrastructure Head Office ,191 Prince Alfred Street. Oliver Tambo house, Pietermaritzburg ,3201.",
-   "department": "Kwazulu Natal - Public Works (Head Office)",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "cleaning services",
-    "maintenance"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-01-22T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "ZNT09.26.27 Domestic services  day to day maintenance..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=53762f76-7cb9-4996-b866-241c33e8e57a.pdf&downloadedFileName=ZNT09.26.27%20Domestic%20services%20%20day%20to%20day%20maintenance..pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:05:09Z"
-    },
-    {
-     "title": "ZNQ  09-26-27 advert.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=655841c9-d3c0-4242-aa77-78fac6f7360b.pdf&downloadedFileName=ZNQ%20%2009-26-27%20advert.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:05:09Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182047",
    "reference": "DOH(FS)24/2026/2027",
    "title": "APPOINTMENT OF SUITABLE AND QUALIFIED SERVICE PROVIDER/CONTRACTOR/S FOR SUPPLY, INSTALLATION, AND MAINTENANCE OF CLOSED-CIRCUIT TELEVISION (CCTV), BIOMETRIC ACCESS CONTROL (BOOM GATE), BIOMETRIC CLOCKING SYSTEM, ELECTRIC DETECTION AND SECURITY CLINICS IN THE DEPARTMENT OF HEALTH FACILITIES.",
@@ -4730,47 +4555,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=9c89bf4f-ad01-41a2-97a6-94c038f4a8b6.pdf&downloadedFileName=Bid%20document%20JHB%2026%2014.pdf",
      "format": "pdf",
      "published": "2026-12-08T11:20:16Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181632",
-   "reference": "SD03/2026",
-   "title": "Terms of reference for the appointment of a service provider to render General Cleaning, Scheduled pest control, and sanitary waste disposal services at the Department of Social Development national head office, HSRC building, 134 Pretorius street, Pretoria, and the Gender based violence command Centre, Skietpoort street, Salvokop, for a period of 36months.",
-   "department": "Social Development",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "building",
-    "cleaning"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-22T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "SD03 2026 Cleaning services.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e4a35122-933c-462f-bd75-f3cf136f10c7.pdf&downloadedFileName=SD03%202026%20Cleaning%20services.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T12:50:09Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -9017,7 +8801,7 @@
    "reference": "RFB008/26/27",
    "title": "PLACEMENT OF AN AUTOMATED CHROMOSOMAL MICROARRAY PLATFORM INCLUDING REAGENTS, CONSUMABLES, SERVICE AND MAINTENANCE FOR A PERIOD OF FIVE (5) YEARS FOR BRAAMFONTEIN HUMAN GENETICS LABORATORY.",
    "department": "National Health Laboratory Service",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -9715,7 +9499,7 @@
    "reference": "E3899GXGPLET",
    "title": "LETHABO POWER STATION UNDERGROUND SERVICES INFRASTRUCTURE (SEPTIC TANK, SEWERAGE SUMP’S STRUCTURE, SEWER MANHOLES, SEWER PIPELINE) CLEANING AND MAINTENANCE",
    "department": "ESKOM",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -12812,7 +12596,7 @@
    "reference": "BSM 40/27",
    "title": "SUPPLY AND DELIVERY OF WATER AND WASTEWATER LAB REAGENTS CONSUMABLES, SERVICING AND MAINTENANCE OF WASTEWATER LABORATORY EQUIPMENT AND SUPPLY OF NEW EQUIPMENT FROM DATE OF AWARD UNTIL 30 JUNE 2029.",
    "department": "Stellenbosch Municipality",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",

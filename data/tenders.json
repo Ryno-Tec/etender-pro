@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-26T20:43:14.534584+00:00",
+ "generatedAt": "2026-12-27T02:05:23.532282+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-10-29",
- "releasesScanned": 3604,
- "uniqueTenders": 3614,
- "count": 140,
+ "coveredFrom": "2026-12-08",
+ "releasesScanned": 782,
+ "uniqueTenders": 827,
+ "count": 133,
  "categories": {
-  "IT Services & Support": 18,
+  "IT Services & Support": 16,
   "Telecoms & Unified Comms": 11,
-  "Software & Systems": 67,
+  "Software & Systems": 63,
   "Cybersecurity": 13,
   "End-User Computing": 16,
   "Cloud Services": 5,
-  "Network & Infrastructure": 10
+  "Network & Infrastructure": 9
  },
  "onlineBriefings": 1,
- "carriedOver": 2,
+ "carriedOver": 82,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -202,50 +202,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=495b3f4b-31a7-4cfc-b298-dae31d3b6739.pdf&downloadedFileName=Final%20Advert.pdf",
      "format": "pdf",
      "published": "2026-11-27T16:08:47Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181588",
-   "reference": "GRDM/17/26-27",
-   "title": "RENEWALL OF MICROSOFT 365 SUBSCRIPTION LICENSES FOR A PERIOD OF ONE YEAR AND THE PROCUREMENT OF WINDOWS SERVER CLIENT ACCESS LICENSES (CAL's).",
-   "department": "Garden Route District Local Municipality",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "license",
-    "microsoft",
-    "microsoft 365",
-    "microsoft 365 subscription licens",
-    "server"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-11T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "GRDM1726-27 Renewal of Microsoft 365 subscription Licences for a period of 1yr.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=233d20c8-5be4-4f40-8d0b-96da5471e10a.pdf&downloadedFileName=GRDM1726-27%20Renewal%20of%20Microsoft%20365%20subscription%20Licences%20for%20a%20period%20of%201yr.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T11:41:46Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3260,47 +3216,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182233",
-   "reference": "NLC2026-014",
-   "title": "REQUEST FOR PROPOSALS FOR THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY, INSTALL, CONFIGURE AND PROVIDE AFTER SALES & TECHNICAL SUPPORT OF AN ELECTRONIC DECLARATION OF INTEREST SYSTEM FOR THE NATIONAL LOTTERIES COMMISSION FOR A PERIOD OF FIVE (5) YEARS",
-   "department": "National Lotteries Commission",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "system",
-    "technical support"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-01-22T11:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "NLC2026-014 FINAL TOR.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=447d21d2-c32b-4aaa-929f-9e2d34259b7a.pdf&downloadedFileName=NLC2026-014%20FINAL%20TOR.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:47:03Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182032",
    "reference": "QCTO 04/2026",
    "title": "THE APPOINTMENT OF A SUITABLE AND EXPERIENCED SERVICE PROVIDER FOR SUPPLY, INSTALLATION AND MAINTENANCE OF VIDEO CONFERENCING EQUIPMENT",
@@ -4872,90 +4787,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182221",
-   "reference": "DEE/011/2026/27",
-   "title": "THE APPOINTMENT OF A SERVICE PROVIDER FOR THE PROCUREMENT OF SERVERS, STORAGE, LICENSES, CONFIGURATION AND MIGRATION SERVICES, AND SUPPORT AND MAINTENANCE WITH TWENTY-FOUR (24) MONTHS SLA",
-   "department": "National - Department of Electricity and Energy",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "license",
-    "server",
-    "sla"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-01-28T11:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "SBD4.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ad89043f-9d55-4e63-bc3f-10f6247519fc.pdf&downloadedFileName=SBD4.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:33:14Z"
-    },
-    {
-     "title": "REVISED SBD1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=314a0beb-92cc-48c4-aff3-401389405c54.pdf&downloadedFileName=REVISED%20SBD1.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:33:13Z"
-    },
-    {
-     "title": "SBD 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0b980328-b963-4af8-abc6-5b4f5fc8432e.pdf&downloadedFileName=SBD%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:33:13Z"
-    },
-    {
-     "title": "TERMS OF REFERENCE.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7bf95779-232c-4ec4-b704-663be3e36410.pdf&downloadedFileName=TERMS%20OF%20REFERENCE.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:33:14Z"
-    },
-    {
-     "title": "SBD 3.3.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f802abe8-e38a-4dbd-a344-a83ed169454a.pdf&downloadedFileName=SBD%203.3.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:33:13Z"
-    },
-    {
-     "title": "SBD 6.1 IN TERMS OF PPR2022.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c015c4d4-0db0-491a-bfcb-b19026be68dc.pdf&downloadedFileName=SBD%206.1%20IN%20TERMS%20OF%20PPR2022.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:33:14Z"
-    },
-    {
-     "title": "GCC.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b6d5c389-ea96-48a4-9893-e70cfc8d63b3.pdf&downloadedFileName=GCC.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:33:13Z"
-    },
-    {
-     "title": "Directive to bidders.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1cbf8ed7-8fcf-4080-b055-ed114b76a2ce.pdf&downloadedFileName=Directive%20to%20bidders.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:33:13Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-181979",
    "reference": "SCM/1387/S/2026-2027",
    "title": "Library Management System (LMS)",
@@ -5484,178 +5315,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182204",
-   "reference": "MQA/09/26-27",
-   "title": "SERVICE PROVIDER TO PROVIDE AN ELECTRONIC\r\nDOCUMENT AND RECORDS MANAGEMENT SYSTEM (EDRMS) TO THE MINING QUALIFICATIONS\r\nAUTHORITY (MQA)\r\nMQA/",
-   "department": "Mining Qualifications Authority",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-01-29T11:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "SBD 6.1 IN TERMS OF PPR2022 (003).docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a9c12285-2bcc-486f-bf67-336904a4bf2c.docx&downloadedFileName=SBD%206.1%20IN%20TERMS%20OF%20PPR2022%20%28003%29.docx",
-     "format": "docx",
-     "published": "2026-12-14T14:04:43Z"
-    },
-    {
-     "title": "CV TEMPLATE For ToR's.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bdf5604f-4ce6-4490-b000-3aeffe67d1ea.docx&downloadedFileName=CV%20TEMPLATE%20For%20ToR%27s.docx",
-     "format": "docx",
-     "published": "2026-12-14T14:06:26Z"
-    },
-    {
-     "title": "Standard Bidding Document (SDB) 4_Annexure A (008).doc",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=966ec658-ea22-4068-a418-528123539a29.doc&downloadedFileName=Standard%20Bidding%20Document%20%28SDB%29%204_Annexure%20A%20%28008%29.doc",
-     "format": "doc",
-     "published": "2026-12-14T14:01:45Z"
-    },
-    {
-     "title": "general conditions of contract (GCC).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e2e284f9-25c1-41de-be81-580af9ab5bab.pdf&downloadedFileName=general%20conditions%20of%20contract%20%28GCC%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T15:20:09Z"
-    },
-    {
-     "title": "Standard Bidding Document (SDB) 4_Annexure A (008).doc",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4a41ea22-e1e6-403e-b30d-751fdf99937b.doc&downloadedFileName=Standard%20Bidding%20Document%20%28SDB%29%204_Annexure%20A%20%28008%29.doc",
-     "format": "doc",
-     "published": "2026-12-14T15:19:08Z"
-    },
-    {
-     "title": "TOR _2025 2030 EDRMS_Dec.26 Version_v5.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f9aa2e26-afc0-43fa-9c75-a3e2de288bd5.pdf&downloadedFileName=TOR%20_2025%202030%20EDRMS_Dec.26%20Version_v5.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T15:22:23Z"
-    },
-    {
-     "title": "REFERENCE LETTER TEMPLATE - ToR's.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b899e6dc-da78-4b67-a651-b73a10e98dfe.docx&downloadedFileName=REFERENCE%20LETTER%20TEMPLATE%20-%20ToR%27s.docx",
-     "format": "docx",
-     "published": "2026-12-14T15:21:19Z"
-    },
-    {
-     "title": "SBD1 MQA0926_27 EDRMS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e85221f6-808e-49ac-a335-c99134ae1c38.pdf&downloadedFileName=SBD1%20MQA0926_27%20EDRMS.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T15:18:21Z"
-    },
-    {
-     "title": "SBD 3.3 EDRMS 26_27.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3fb9b48b-eb4c-4610-b8f4-fbf7bd03e790.pdf&downloadedFileName=SBD%203.3%20EDRMS%2026_27.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T15:17:45Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182235",
-   "reference": "OHSC02/DECEMBER/2026",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE BESPOKE SOFTWARE DEVELOPMENT, CUSTOMISATION, ENHANCEMENT, MAINTENANCE AND SUPPORT SEFVICES OF THE OHSC INFORMATION SYSTEM FOR A PERIOD OF THREE (3) YEARS",
-   "department": "Office of Health Standards Compliance (OHSC)",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "information system",
-    "software",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-01-29T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "BID DOCUMENT FOR BESPOKE SOFTWARE DEVELOPMENT FOR PERIOD OF 3 YEARS 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5e764d7d-8a91-4513-aff9-1df56d46f940.pdf&downloadedFileName=BID%20DOCUMENT%20FOR%20BESPOKE%20SOFTWARE%20DEVELOPMENT%20FOR%20PERIOD%20OF%203%20YEARS%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-21T14:35:33Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182240",
-   "reference": "NRF-SAASTA IT/56/2026-2027",
-   "title": "PROVISION FOR THE DESIGN AND INSTALLATION OF NETWORK CABLING (INCLUDING THE REMOVAL AND DISPOSAL OF EXISTING CABLING) AND REMEDIAL WORK\r\nFOR A PERIOD OF 12 MONTHS AT THE NATIONAL RESEARCH FOUNDATION PREMISES AT THE DIDACTA BUILDING IN PRETORIA",
-   "department": "National Research Foundation",
-   "category": "Network & Infrastructure",
-   "company": "rtc",
-   "matchedTerms": [
-    "network",
-    "network cabling"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-01-29T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "NRF General Tendering - NRF-SAASTA IT 56 2026-2027 - DESIGN AND INSTALLATION OF NETWORK CABLING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=16baef08-2835-4ad9-ad5d-574c6b051736.pdf&downloadedFileName=NRF%20General%20Tendering%20-%20NRF-SAASTA%20IT%2056%202026-2027%20-%20DESIGN%20AND%20INSTALLATION%20OF%20NETWORK%20CABLING.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T15:08:04Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182253",
    "reference": "MQA/10/26-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY AND IMPLEMENT AN OFF-THE-SHELF ONLINE GOVERNANCE, RISK AND COMPLIANCE (GRC) SYSTEM WITH AN ONLINE DATABASE AT MINING QUALIFICATIONS AUTHORITY FOR A PERIOD OF THREE YEARS UNTIL 31 MARCH 2030",
@@ -5970,7 +5629,7 @@
    "reference": "DOT/18/2026/PT",
    "title": "APPOINTMENT OF A SERVICE PROVIDER /CONSULTANT FOR THE PROVISION OF TECHNICAL SUPPORT TO THE DEPARTMENT AND MONITORING OF INTEGRATED PUBLIC TRANSPORT NETWORKS(IPTN) IN CLUSTER B MUNICIPALITIES (ETHEKWINI, MANGAUNG, MSUNDUZI AND POLOKWANE) FOR A PERIOD OF 36 MONTHS.",
    "department": "Transport",
-   "category": "IT Services & Support",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "network",
@@ -6406,106 +6065,11 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-181693",
-   "reference": "CSIR RFP 9501-2/29/01/2027",
-   "title": "Request for Proposals (RFP)\r\nRe-issue of an RFP for the appointment of a service\r\nprovider to upgrade the HVAC system, replace the\r\nBuilding Management System (BMS), and provide\r\nthree-year maintenance and support services at the\r\nCSIR International Convention Centre (ICC).",
-   "department": "Council for Scientific and Industrial Research (CSIR)",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-29T16:30:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Annexure J - Mutual Non-Disclosure Agreement.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1ea4c59d-028d-46c7-bc24-0c3212c8829a.pdf&downloadedFileName=Annexure%20J%20-%20Mutual%20Non-Disclosure%20Agreement.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "RFP 9501.2-29-01-2027 -Request for Proposal (RFP) ICC HVAC and BMS Project.-1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1fc29cf8-c30f-469f-b314-158229f01331.pdf&downloadedFileName=RFP%209501.2-29-01-2027%20-Request%20for%20Proposal%20%28RFP%29%20ICC%20HVAC%20and%20BMS%20Project.-1.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure M - Form A5 Final Training Report.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0b69169a-94ac-4769-b132-5441e87f2ec8.xlsx&downloadedFileName=Annexure%20M%20-%20Form%20A5%20Final%20Training%20Report.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure L - Contract Data.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=628520b5-e749-49cd-9d81-718dc84e9e0b.pdf&downloadedFileName=Annexure%20L%20-%20Contract%20Data.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure N - Compulsory Physical Site Visit Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bc076d26-53ba-499a-8d7b-7679f4e60629.pdf&downloadedFileName=Annexure%20N%20-%20Compulsory%20Physical%20Site%20Visit%20Form.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure K - Draft Service Level Agreement. .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=61559809-0e10-465c-8a93-80b20a02f040.pdf&downloadedFileName=Annexure%20K%20-%20Draft%20Service%20Level%20Agreement.%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure M - Form A3 Interim Compliance Training Report.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ed578356-bc12-4cbc-89b0-a8ab7ac92725.xlsx&downloadedFileName=Annexure%20M%20-%20Form%20A3%20Interim%20Compliance%20Training%20Report.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure D -Bill OF QUANTITIES-BOQ-02 HVAC Final.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=31d5a4b1-be57-4e3d-9b05-c24dbafdc188.xlsx&downloadedFileName=Annexure%20D%20-Bill%20OF%20QUANTITIES-BOQ-02%20HVAC%20Final.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure M - Form A4 Supervisor Agreement.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a4546bd8-627e-497c-8287-c6af74a5abe0.pdf&downloadedFileName=Annexure%20M%20-%20Form%20A4%20Supervisor%20Agreement.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure M - Form A2 Baseline Training Plan.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a224c6af-2fac-4781-8383-f12bd5061d13.pdf&downloadedFileName=Annexure%20M%20-%20Form%20A2%20Baseline%20Training%20Plan.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182457",
    "reference": "SASSA-06-26-ICT-LP",
    "title": "Appointment of a service provider to supply and install a queue management system (QMS) and kiosks at nine (9) SASSA offices in the Limpopo Region.",
    "department": "South African Social Security Agency",
-   "category": "IT Services & Support",
+   "category": "Software & Systems",
    "company": "rtc",
    "matchedTerms": [
     "ict",
