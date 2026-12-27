@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-27T02:05:23.532282+00:00",
+ "generatedAt": "2026-12-27T11:45:40.796539+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-12-08",
- "releasesScanned": 782,
- "uniqueTenders": 827,
- "count": 212,
+ "coveredFrom": "2026-11-25",
+ "releasesScanned": 1930,
+ "uniqueTenders": 1960,
+ "count": 214,
  "categories": {
   "Grounds & Landscaping": 14,
-  "Supply & Consumables": 40,
-  "Facilities Maintenance": 146,
-  "Agriculture": 12
+  "Supply & Consumables": 38,
+  "Facilities Maintenance": 148,
+  "Agriculture": 14
  },
  "onlineBriefings": 0,
- "carriedOver": 116,
+ "carriedOver": 34,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -260,6 +260,47 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=e518e98c-8552-4480-8a52-8cdefa971b34.pdf&downloadedFileName=request%20for%20quotation-trainer%20for%20basic%20financial%20management%20training%20at%20Ngcobo.pdf",
      "format": "pdf",
      "published": "2026-12-15T16:09:14Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-181678",
+   "reference": "E3018DXGOU- Letter to Extend Validity Period of Te",
+   "title": "Letter to Extend Validity Period of Tender E3018DXGOU - Provision of Cleaning, Gardening and Hygiene Contract for Gauteng Cluster, as and when required basis for a period of 3 years",
+   "department": "ESKOM",
+   "category": "Grounds & Landscaping",
+   "company": "llp",
+   "matchedTerms": [
+    "cleaning",
+    "garden"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-08T00:00:00+00:00",
+   "closingDate": "2027-01-08T16:30:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Letter to Extend validity period of Tender- E3018DXGOU.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4effe863-8565-4ebb-8568-73fdde1f057a.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20of%20Tender-%20E3018DXGOU.pdf",
+     "format": "pdf",
+     "published": "2026-12-08T16:45:56Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -538,6 +579,46 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-181650",
+   "reference": "NC/DALO/1805",
+   "title": "Procure the services of a service provider to develop the organizational structure for the Department of Agriculture, Environmental Affairs, Rural development and Land Reform (DAERL) Northern Cape",
+   "department": "Northern Cape - Agriculture and Land Reform",
+   "category": "Agriculture",
+   "company": "llp",
+   "matchedTerms": [
+    "agricultur"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-08T00:00:00+00:00",
+   "closingDate": "2027-01-11T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "NC-DALO-1805 .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ddee9346-e48b-4ac7-8bb2-7fa62bc01646.pdf&downloadedFileName=NC-DALO-1805%20.pdf",
+     "format": "pdf",
+     "published": "2026-12-08T14:18:10Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180950",
    "reference": "AGR0186/26",
    "title": "RFQ for Service Maintenance and Repairs of Cold Rooms at Rooiwal, Soshanguve, Tarlton, Rand-West and Eikenhof Agri-parks with CIDB Designation Grading of 2ME, EB or CE or Higher",
@@ -593,72 +674,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=cfbdd220-8bd8-42f4-80b0-e760dfef1b7e.pdf&downloadedFileName=GCC%20Preliminaries_merged%20%281%29.pdf",
      "format": "pdf",
      "published": "2026-12-08T13:09:07Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-180828",
-   "reference": "AGRI187/26",
-   "title": "RFQ for Maintenance and repairs of the generators at Tarlton, Rand West and Eikenhof Agri-parks for safety compliance, CIDB Grading Designation of 1ME, 1EP or EB or Higher",
-   "department": "Gauteng - Agriculture and Rural Development",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "maintenance and repairs",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
-   "closingDate": "2027-01-11T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "10 Dec Latest Revise BoQ.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5d80b3da-d851-4550-8849-0a5cce14a73c.pdf&downloadedFileName=10%20Dec%20Latest%20Revise%20BoQ.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T19:48:31Z"
-    },
-    {
-     "title": "10 Dec Revised Tar, RW, Eik Agripark Annexure A.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=de0ea936-bdbf-4e37-bcd2-737f7b92db90.pdf&downloadedFileName=10%20Dec%20Revised%20Tar%2C%20RW%2C%20Eik%20Agripark%20Annexure%20A.pdf",
-     "format": "pdf",
-     "published": "2026-12-17T19:48:31Z"
-    },
-    {
-     "title": "TOR -Maintenance and repairs of the generators at Tarlton, Rand West and Eikenhof Agriparks for safety compliance.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fcc1d4cf-3146-42bd-8776-86a956b6eb97.pdf&downloadedFileName=TOR%20-Maintenance%20and%20repairs%20of%20the%20generators%20at%20Tarlton%2C%20Rand%20West%20and%20Eikenhof%20Agriparks%20for%20safety%20compliance.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T09:19:51Z"
-    },
-    {
-     "title": "Revised Tar, RW, Ek Agripark Aneexure A.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5a578906-fc9b-4d14-9a54-f3b41601a0a8.pdf&downloadedFileName=Revised%20Tar%2C%20RW%2C%20Ek%20Agripark%20Aneexure%20A.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T09:29:50Z"
-    },
-    {
-     "title": "REVISED RFQ FOR AGRI PARKS GENERATORS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=687576e6-a5af-45d1-a530-f84d6a94b288.pdf&downloadedFileName=REVISED%20RFQ%20FOR%20AGRI%20PARKS%20GENERATORS.pdf",
-     "format": "pdf",
-     "published": "2026-12-09T17:04:25Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1492,7 +1507,7 @@
    "reference": "E3902DXNWOU",
    "title": "PROVISION OF FACILITIES MANAGEMENT SERVICES (FMS) NON-CORE\r\nTECHNICAL SERVICES (CLEANING, GARDENING, HYGIENE, PEST CONTROL AND\r\nWASTE MANAGEMENT SERVICES) TO ESKOM REAL ESTATE (ERE) IN THE GEMMA\r\nCLUSTER – NORTHWEST FOR PERIOD OF 3 YEARS",
    "department": "ESKOM",
-   "category": "Supply & Consumables",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -1653,46 +1668,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-181466",
-   "reference": "RFQ 16 - 2026 2027",
-   "title": "SUPPLY, DELIVERY AND INSTALLATION OF FENCING AT ECRDA NORTHERN REGIONAL OFFICES, NXUBA",
-   "department": "Eastern Cape Rural Development Agency",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "fencing"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-07T00:00:00+00:00",
-   "closingDate": "2027-01-15T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ 16 - 2026 2026 SUPPLY, DELIVERY AND INSTALLATION OF FENCING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c2196bbb-905d-450f-82dd-158a2602749a.pdf&downloadedFileName=RFQ%2016%20-%202026%202026%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20FENCING.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:15:14Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-181447",
    "reference": "NST26/027",
    "title": "SUPPLY AND DELIVERY OF PERSONAL PROTECTIVE CLOTHING TO NDPWI NELSPRUIT REGIONAL OFFICE FOR A PERIOD OF TWENTY FOUR (24) MONTHS",
@@ -1734,20 +1709,20 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-180919",
-   "reference": "Re-Advert CD24/2026",
-   "title": "CENTLEC (SOC) Ltd (hereafter referred to as CENTLEC) a Municipal Entity distributing electricity in Mangaung invites bids for supply and delivery of office stationery for a period of thirty-six (36) months.",
-   "department": "CENTLEC SOC LTD",
-   "category": "Supply & Consumables",
+   "id": "ocds-9t57fa-181466",
+   "reference": "RFQ 16 - 2026 2027",
+   "title": "SUPPLY, DELIVERY AND INSTALLATION OF FENCING AT ECRDA NORTHERN REGIONAL OFFICES, NXUBA",
+   "department": "Eastern Cape Rural Development Agency",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
-    "stationery"
+    "fencing"
    ],
    "value": null,
    "currency": "ZAR",
-   "publishedDate": "2026-12-02T00:00:00+00:00",
+   "publishedDate": "2026-12-07T00:00:00+00:00",
    "closingDate": "2027-01-15T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementMethod": "Request for Quotation",
    "procurementCategory": "goods",
    "eligibility": "",
    "submission": "",
@@ -1765,16 +1740,10 @@
    },
    "documents": [
     {
-     "title": "Re-Advert CD24-2026 - CALL FOR BIDS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2ecae3e8-58f7-4bb7-84e9-48db19c1a276.pdf&downloadedFileName=Re-Advert%20CD24-2026%20-%20CALL%20FOR%20BIDS.pdf",
+     "title": "RFQ 16 - 2026 2026 SUPPLY, DELIVERY AND INSTALLATION OF FENCING.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c2196bbb-905d-450f-82dd-158a2602749a.pdf&downloadedFileName=RFQ%2016%20-%202026%202026%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20FENCING.pdf",
      "format": "pdf",
-     "published": "2026-12-02T15:44:14Z"
-    },
-    {
-     "title": "Re-Advert CD24-2026 - BID DOCUMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3b5d0f1e-de95-425a-92bb-bb44bbc048cd.pdf&downloadedFileName=Re-Advert%20CD24-2026%20-%20BID%20DOCUMENT.pdf",
-     "format": "pdf",
-     "published": "2026-12-02T15:44:14Z"
+     "published": "2026-12-07T12:15:14Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -2771,7 +2740,7 @@
    "reference": "ZNB 3002/2026-H",
    "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
    "department": "Kwazulu Natal - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "buildings",
@@ -3193,7 +3162,7 @@
    "reference": "NRF RIISA BUILD/54/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER WITH CIDB GRADE OF 3SH OR HIGHER FOR PROVISION OF GARDEN MAINTENANCE FOR A PERIOD OF 60 MONTHS AT THE NATIONAL RESEARCH FOUNDATION, PRETORIA",
    "department": "National Research Foundation",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -3306,6 +3275,52 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=9a0d2e33-7c09-477b-805e-d6aa99269d7c.pdf&downloadedFileName=Bid%20Document%20LDE-B16-2026-27.pdf",
      "format": "pdf",
      "published": "2026-12-01T09:12:47Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-181723",
+   "reference": "NKO 62/2026",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF HYGIENE SERVICES AT NKOMAZI LOCAL MUNICIPALITY FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
+   "department": "Nkomazi Local Municipality",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "hygiene services"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-08T00:00:00+00:00",
+   "closingDate": "2027-01-19T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Signed-Advert-for-Hygien-Services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ece5ae95-e568-4310-9c29-60c90306c0dc.pdf&downloadedFileName=Signed-Advert-for-Hygien-Services.pdf",
+     "format": "pdf",
+     "published": "2026-12-08T20:33:44Z"
+    },
+    {
+     "title": "HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6f610cf8-8db5-4e89-8862-7fd6e60b25e1.pdf&downloadedFileName=HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf",
+     "format": "pdf",
+     "published": "2026-12-08T20:33:44Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4384,6 +4399,54 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=7dffb9be-f4f9-4d34-a25b-5308530e3c86.zip&downloadedFileName=BID%20DOCUMENTS%20SARAO%20VS83%20PRF-4801%202026-27%20-%20VOLTAGE%20REGULATOR%20MAINTENANCE.zip",
      "format": "zip",
      "published": "2026-12-15T15:49:26Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182205",
+   "reference": "ZNT 09-26-27",
+   "title": "Suitable and capable service providers are invited to quote for the three-year (03) cleaning contract to render standard domestic cleaning services, day-to-day maintenance, furniture removal and washing of state vehicles at Department of Public Works & Infrastructure Head Office ,191 Prince Alfred Street. Oliver Tambo house, Pietermaritzburg ,3201.",
+   "department": "Kwazulu Natal - Public Works (Head Office)",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "cleaning",
+    "cleaning services",
+    "maintenance"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-14T00:00:00+00:00",
+   "closingDate": "2027-01-22T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "ZNT09.26.27 Domestic services  day to day maintenance..pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=53762f76-7cb9-4996-b866-241c33e8e57a.pdf&downloadedFileName=ZNT09.26.27%20Domestic%20services%20%20day%20to%20day%20maintenance..pdf",
+     "format": "pdf",
+     "published": "2026-12-14T14:05:09Z"
+    },
+    {
+     "title": "ZNQ  09-26-27 advert.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=655841c9-d3c0-4242-aa77-78fac6f7360b.pdf&downloadedFileName=ZNQ%20%2009-26-27%20advert.pdf",
+     "format": "pdf",
+     "published": "2026-12-14T14:05:09Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -7007,7 +7070,7 @@
    "reference": "RCCH30/2025",
    "title": "FOR THE REMOVAL OF WET WASTE, RECYCLING OF WASTE, REMOVAL OF SCRAP METAL, AND THE DEEP CLEANING, SANITISING, AND MAINTENANCE OF ALL GREASE MANAGEMENT SYSTEMS (FAT TRAPS) AT RED CROSS WAR MEMORIAL CHILDREN’S HOSPITAL FOR A PERIOD OF THREE (3) YEARS",
    "department": "Western Cape - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -9845,7 +9908,7 @@
    "reference": "SSC WC 20 (2026/2027) DLRRD",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE PROVISION OF 14 HOUSES IN DYSSELSDORP IN OUDTSHOORN LOCAL MUNICIPALITY, GARDEN ROUTE DISTRICT",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Grounds & Landscaping",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "garden",
