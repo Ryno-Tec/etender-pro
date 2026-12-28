@@ -1,21 +1,63 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-27T21:15:30.456597+00:00",
+ "generatedAt": "2026-12-28T02:45:13.852481+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-12-18",
- "releasesScanned": 23,
- "uniqueTenders": 48,
- "count": 211,
+ "coveredFrom": "2026-12-01",
+ "releasesScanned": 1420,
+ "uniqueTenders": 1455,
+ "count": 215,
  "categories": {
-  "Supply & Consumables": 38,
-  "Facilities Maintenance": 146,
-  "Agriculture": 14,
-  "Grounds & Landscaping": 13
+  "Grounds & Landscaping": 16,
+  "Supply & Consumables": 39,
+  "Facilities Maintenance": 147,
+  "Agriculture": 13
  },
  "onlineBriefings": 0,
- "carriedOver": 206,
+ "carriedOver": 62,
  "briefingFieldsSeen": {},
  "tenders": [
+  {
+   "id": "ocds-9t57fa-182761",
+   "reference": "E2744DXECOUTV",
+   "title": "Validity Extension The provision of vegetation management and bush clearing an ‘as and when required’ basis in the Cape Coastal Cluster -Eastern Cape over a period of five (5) years",
+   "department": "ESKOM",
+   "category": "Grounds & Landscaping",
+   "company": "llp",
+   "matchedTerms": [
+    "bush clearing",
+    "clearing",
+    "vegetation management"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-18T00:00:00+00:00",
+   "closingDate": "2026-12-28T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Letter to extend validity period of Tender Final Rev.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0c3bad95-e02f-4370-b466-ed2fc3c13978.pdf&downloadedFileName=Letter%20to%20extend%20validity%20period%20of%20Tender%20Final%20Rev.pdf",
+     "format": "pdf",
+     "published": "2026-12-18T15:04:00Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
   {
    "id": "ocds-9t57fa-182915",
    "reference": "E2848DXMPOURTV",
@@ -632,6 +674,72 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=cfbdd220-8bd8-42f4-80b0-e760dfef1b7e.pdf&downloadedFileName=GCC%20Preliminaries_merged%20%281%29.pdf",
      "format": "pdf",
      "published": "2026-12-08T13:09:07Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180828",
+   "reference": "AGRI187/26",
+   "title": "RFQ for Maintenance and repairs of the generators at Tarlton, Rand West and Eikenhof Agri-parks for safety compliance, CIDB Grading Designation of 1ME, 1EP or EB or Higher",
+   "department": "Gauteng - Agriculture and Rural Development",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "maintenance",
+    "maintenance and repairs",
+    "repairs"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-02T00:00:00+00:00",
+   "closingDate": "2027-01-11T11:00:00+00:00",
+   "procurementMethod": "Request for Quotation",
+   "procurementCategory": "consultingServices",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "10 Dec Latest Revise BoQ.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5d80b3da-d851-4550-8849-0a5cce14a73c.pdf&downloadedFileName=10%20Dec%20Latest%20Revise%20BoQ.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T19:48:31Z"
+    },
+    {
+     "title": "10 Dec Revised Tar, RW, Eik Agripark Annexure A.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=de0ea936-bdbf-4e37-bcd2-737f7b92db90.pdf&downloadedFileName=10%20Dec%20Revised%20Tar%2C%20RW%2C%20Eik%20Agripark%20Annexure%20A.pdf",
+     "format": "pdf",
+     "published": "2026-12-17T19:48:31Z"
+    },
+    {
+     "title": "TOR -Maintenance and repairs of the generators at Tarlton, Rand West and Eikenhof Agriparks for safety compliance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fcc1d4cf-3146-42bd-8776-86a956b6eb97.pdf&downloadedFileName=TOR%20-Maintenance%20and%20repairs%20of%20the%20generators%20at%20Tarlton%2C%20Rand%20West%20and%20Eikenhof%20Agriparks%20for%20safety%20compliance.pdf",
+     "format": "pdf",
+     "published": "2026-12-02T09:19:51Z"
+    },
+    {
+     "title": "Revised Tar, RW, Ek Agripark Aneexure A.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5a578906-fc9b-4d14-9a54-f3b41601a0a8.pdf&downloadedFileName=Revised%20Tar%2C%20RW%2C%20Ek%20Agripark%20Aneexure%20A.pdf",
+     "format": "pdf",
+     "published": "2026-12-07T09:29:50Z"
+    },
+    {
+     "title": "REVISED RFQ FOR AGRI PARKS GENERATORS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=687576e6-a5af-45d1-a530-f84d6a94b288.pdf&downloadedFileName=REVISED%20RFQ%20FOR%20AGRI%20PARKS%20GENERATORS.pdf",
+     "format": "pdf",
+     "published": "2026-12-09T17:04:25Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1702,6 +1810,52 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=c2196bbb-905d-450f-82dd-158a2602749a.pdf&downloadedFileName=RFQ%2016%20-%202026%202026%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20FENCING.pdf",
      "format": "pdf",
      "published": "2026-12-07T12:15:14Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-180919",
+   "reference": "Re-Advert CD24/2026",
+   "title": "CENTLEC (SOC) Ltd (hereafter referred to as CENTLEC) a Municipal Entity distributing electricity in Mangaung invites bids for supply and delivery of office stationery for a period of thirty-six (36) months.",
+   "department": "CENTLEC SOC LTD",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "stationery"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-02T00:00:00+00:00",
+   "closingDate": "2027-01-15T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "goods",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Re-Advert CD24-2026 - CALL FOR BIDS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2ecae3e8-58f7-4bb7-84e9-48db19c1a276.pdf&downloadedFileName=Re-Advert%20CD24-2026%20-%20CALL%20FOR%20BIDS.pdf",
+     "format": "pdf",
+     "published": "2026-12-02T15:44:14Z"
+    },
+    {
+     "title": "Re-Advert CD24-2026 - BID DOCUMENT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3b5d0f1e-de95-425a-92bb-bb44bbc048cd.pdf&downloadedFileName=Re-Advert%20CD24-2026%20-%20BID%20DOCUMENT.pdf",
+     "format": "pdf",
+     "published": "2026-12-02T15:44:14Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3120,7 +3274,7 @@
    "reference": "NRF RIISA BUILD/54/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER WITH CIDB GRADE OF 3SH OR HIGHER FOR PROVISION OF GARDEN MAINTENANCE FOR A PERIOD OF 60 MONTHS AT THE NATIONAL RESEARCH FOUNDATION, PRETORIA",
    "department": "National Research Foundation",
-   "category": "Facilities Maintenance",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -3456,6 +3610,49 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=7585f957-3936-4df0-88c1-ddacf897239f.xlsx&downloadedFileName=C0001_T0006_Combined%20PRVs%20Refurbishments%20BoQ_Rev%201_Tender%20BoQ.xlsx",
      "format": "xlsx",
      "published": "2026-11-26T16:27:39Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182881",
+   "reference": "6/1/1/2027/34",
+   "title": "Appointment of a panel of contractors for general building maintenance services to Emfuleni Local Municipality for the period of thirty six(36) months on an as and when required basis.",
+   "department": "Emfuleni Local Municipality",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "building maintenance",
+    "maintenance",
+    "tractors"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-19T00:00:00+00:00",
+   "closingDate": "2027-01-20T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "IMG-20261219-WA0050.jpg",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=abd3c233-a083-4b4b-bfad-cff2648195bc.jpg&downloadedFileName=IMG-20261219-WA0050.jpg",
+     "format": "jpg",
+     "published": "2026-12-19T22:15:28Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3857,6 +4054,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=24e66527-7426-4955-ae16-f211f4450a29.pdf&downloadedFileName=PRO-FAT-0100%20Rev03%20Tender%20Clarification%20Minutes%20Final%20Workshop%2024.pdf",
      "format": "pdf",
      "published": "2026-12-04T14:46:37Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-183000",
+   "reference": "MPMAJ11056GX-REGRET",
+   "title": "REGRET LETTER FOR FISCHER VALVE REFURBISHMENT AT MAJUBA POWER STATION",
+   "department": "ESKOM",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "refurbish"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-22T00:00:00+00:00",
+   "closingDate": "2027-01-21T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "works",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Regret Letter Template for Unsuccessful Suppliers - MPMAJ11056GX.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d41981af-d553-4f4b-ab55-32e56cf64dcd.pdf&downloadedFileName=Regret%20Letter%20Template%20for%20Unsuccessful%20Suppliers%20-%20MPMAJ11056GX.pdf",
+     "format": "pdf",
+     "published": "2026-12-22T10:27:06Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4493,6 +4730,47 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=9c89bf4f-ad01-41a2-97a6-94c038f4a8b6.pdf&downloadedFileName=Bid%20document%20JHB%2026%2014.pdf",
      "format": "pdf",
      "published": "2026-12-08T11:20:16Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-181632",
+   "reference": "SD03/2026",
+   "title": "Terms of reference for the appointment of a service provider to render General Cleaning, Scheduled pest control, and sanitary waste disposal services at the Department of Social Development national head office, HSRC building, 134 Pretorius street, Pretoria, and the Gender based violence command Centre, Skietpoort street, Salvokop, for a period of 36months.",
+   "department": "Social Development",
+   "category": "Facilities Maintenance",
+   "company": "llp",
+   "matchedTerms": [
+    "building",
+    "cleaning"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-08T00:00:00+00:00",
+   "closingDate": "2027-01-22T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "SD03 2026 Cleaning services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e4a35122-933c-462f-bd75-f3cf136f10c7.pdf&downloadedFileName=SD03%202026%20Cleaning%20services.pdf",
+     "format": "pdf",
+     "published": "2026-12-08T12:50:09Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -9433,47 +9711,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182213",
-   "reference": "E3899GXGPLET",
-   "title": "LETHABO POWER STATION UNDERGROUND SERVICES INFRASTRUCTURE (SEPTIC TANK, SEWERAGE SUMP’S STRUCTURE, SEWER MANHOLES, SEWER PIPELINE) CLEANING AND MAINTENANCE",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "maintenance"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-02-01T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Invitation to Tender (ITT) - Septic Tank.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4d217ccb-1cfd-43d9-89db-f2cef55b3813.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20-%20Septic%20Tank.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:21:50Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-177540",
    "reference": "049S/2026/27",
    "title": "TERM TENDER FOR THE SUPPLY AND DELIVERY OF MAINTENANCE, REPAIR, UPGRADE AND REFURBISHMENT SERVICES FOR HIGH VOLTAGE AIR INSULATED SWITCHGEAR (AIS).",
@@ -9783,7 +10020,7 @@
    "reference": "SSC WC 20 (2026/2027) DLRRD",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE PROVISION OF 14 HOUSES IN DYSSELSDORP IN OUDTSHOORN LOCAL MUNICIPALITY, GARDEN ROUTE DISTRICT",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -10136,46 +10373,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182643",
-   "reference": "ZNT6098W",
-   "title": "Hire of Suitable office accommodation for the Department Of Agriculture and Rural Development OKhahlamba Local office, Bergville for the extent of 380m² (304m² Plus 76m² (25%) non-assignable space); plus 10 Lock-up bays, 19 Undercover bays, 03 Open Bays, and 01 Disabled parking bay, for a period of 05 Years, with an option to extend for a further 4 years and 11 months, with no escalations during the extended period.",
-   "department": "Kwazulu Natal - Public Works (Head Office)",
-   "category": "Agriculture",
-   "company": "llp",
-   "matchedTerms": [
-    "agricultur"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-02-03T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "BID Document ZNT6098W.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ba5d64e2-e738-4349-b612-812b43e599c0.docx&downloadedFileName=BID%20Document%20ZNT6098W.docx",
-     "format": "docx",
-     "published": "2026-12-17T13:40:49Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182640",
    "reference": "ZNT6097W",
    "title": "Hire of Suitable office accommodation for the Department Of Agriculture and Rural Development Amajuba District office, Newcastle for the extent of 417.5M² (334 M² Plus 83.5M² (25%) non-assignable space); plus 06 Lock-up bays, 05 Open Bays, 19 Undercover bays, and 01 Disabled parking bay, for a period of 05 Years, with an option to extend for a further 4 years and 11 months, with no escalations during the extended period",
@@ -10211,6 +10408,46 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=aa509af6-8bd2-40b9-b30c-dea38aa1fefe.docx&downloadedFileName=Bid%20document%20ZNT6097W.docx",
      "format": "docx",
      "published": "2026-12-17T13:28:34Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
+   "id": "ocds-9t57fa-182643",
+   "reference": "ZNT6098W",
+   "title": "Hire of Suitable office accommodation for the Department Of Agriculture and Rural Development OKhahlamba Local office, Bergville for the extent of 380m² (304m² Plus 76m² (25%) non-assignable space); plus 10 Lock-up bays, 19 Undercover bays, 03 Open Bays, and 01 Disabled parking bay, for a period of 05 Years, with an option to extend for a further 4 years and 11 months, with no escalations during the extended period.",
+   "department": "Kwazulu Natal - Public Works (Head Office)",
+   "category": "Agriculture",
+   "company": "llp",
+   "matchedTerms": [
+    "agricultur"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-17T00:00:00+00:00",
+   "closingDate": "2027-02-03T11:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "BID Document ZNT6098W.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ba5d64e2-e738-4349-b612-812b43e599c0.docx&downloadedFileName=BID%20Document%20ZNT6098W.docx",
+     "format": "docx",
+     "published": "2026-12-17T13:40:49Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -11092,251 +11329,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=1c00ef66-7e2b-460b-8413-e0af7fec8310.pdf&downloadedFileName=General%20Conditions%20of%20Contract.pdf",
      "format": "pdf",
      "published": "2026-12-06T23:25:29Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182230",
-   "reference": "KBM 05-2027",
-   "title": "UPGRADING OF CARNARVON OXIDATION PONDS\r\nPHASE 2: CONSTRUCTION OF CHLORINE CONTACT TANK, PUMP STATIONS,\r\nENLARGEMENT OF PRIMARY POND AND FENCING",
-   "department": "Kareeberg Municipality",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "fencing",
-    "upgrad"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-14T00:00:00+00:00",
-   "closingDate": "2027-02-05T12:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "P08403-W-DT-010-01_REV.0 OVERFLOW STRUCTURES SHEET 1 OF 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2639c418-6b7f-4a36-9105-05c6b59d1600.pdf&downloadedFileName=P08403-W-DT-010-01_REV.0%20OVERFLOW%20STRUCTURES%20SHEET%201%20OF%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:13Z"
-    },
-    {
-     "title": "P08403-ST-BS-007-02_Rev0 Overflow Structure.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ab7596ba-6f19-4388-9fb0-0b50afe11e36.pdf&downloadedFileName=P08403-ST-BS-007-02_Rev0%20Overflow%20Structure.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:12Z"
-    },
-    {
-     "title": "P08403-MEC-DT-009B- IRRIGATION PS PLAN VIEW MECHANICAL SHEET 2 OF 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0cbe1bd7-c40c-41f9-ba2e-0f31a82bf7c4.pdf&downloadedFileName=P08403-MEC-DT-009B-%20IRRIGATION%20PS%20PLAN%20VIEW%20MECHANICAL%20SHEET%202%20OF%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:11Z"
-    },
-    {
-     "title": "P08403-W-LS-001-01_REV.0 - POND SECTIONS SHEET 1 OF 3.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0d2183c6-ae2d-4070-a3b3-164e30a0d8f0.pdf&downloadedFileName=P08403-W-LS-001-01_REV.0%20-%20POND%20SECTIONS%20SHEET%201%20OF%203.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:14Z"
-    },
-    {
-     "title": "P08403-ST-BS-004-Rev.0 Recycle Pump Station.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=25548310-9083-4554-aba3-183a89f5b074.pdf&downloadedFileName=P08403-ST-BS-004-Rev.0%20Recycle%20Pump%20Station.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:11Z"
-    },
-    {
-     "title": "P08403-W-LA-002_REV.0 - GENERAL PIPEWORK ARRANGEMENT LAYOUT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c305c25b-3062-4130-90c6-187bec26944d.pdf&downloadedFileName=P08403-W-LA-002_REV.0%20-%20GENERAL%20PIPEWORK%20ARRANGEMENT%20LAYOUT.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:14Z"
-    },
-    {
-     "title": "P08403-ST-BS-007-01_Rev0 Chlorine Contact Channel.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=93e43aef-2307-4afb-82dd-1d438e9147e8.pdf&downloadedFileName=P08403-ST-BS-007-01_Rev0%20Chlorine%20Contact%20Channel.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:11Z"
-    },
-    {
-     "title": "P08403-MEC-DT-004A - RECYCLE PS PLAN VIEW MECHANICAL SHEET 1 OF 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ed08c1d7-18f7-4430-a323-211ed686ec5c.pdf&downloadedFileName=P08403-MEC-DT-004A%20-%20RECYCLE%20PS%20PLAN%20VIEW%20MECHANICAL%20SHEET%201%20OF%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:11Z"
-    },
-    {
-     "title": "P08043-ELC-DT-00F.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7178b1f7-d5aa-452a-845d-25613bc6437b.pdf&downloadedFileName=P08043-ELC-DT-00F.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:10Z"
-    },
-    {
-     "title": "P08043-ELC-DT-00C.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=06cf80c5-ec49-4aef-9027-2786628b94dc.pdf&downloadedFileName=P08043-ELC-DT-00C.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:09Z"
-    },
-    {
-     "title": "P060B7~1.PDF",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=27502bbe-d8f5-4a18-ad16-2f643277a387.PDF&downloadedFileName=P060B7~1.PDF",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:14Z"
-    },
-    {
-     "title": "P08403-E-SC-001 Single line diagram _signed.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b48f3177-bd3f-49aa-a64e-46946bbd4b82.pdf&downloadedFileName=P08403-E-SC-001%20Single%20line%20diagram%20_signed.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:10Z"
-    },
-    {
-     "title": "P08403-E-LA-001 Power & Lighting _signed.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e46f1a26-c349-4b0a-9a92-485d8c324a59.pdf&downloadedFileName=P08403-E-LA-001%20Power%20%26%20Lighting%20_signed.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:10Z"
-    },
-    {
-     "title": "P08403-W-LA-001_REV.0 - GENERAL PONDS LAYOUT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e1bf6c87-850e-4e3a-b521-51bd26640391.pdf&downloadedFileName=P08403-W-LA-001_REV.0%20-%20GENERAL%20PONDS%20LAYOUT.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:14Z"
-    },
-    {
-     "title": "P08403-W-DT-004-REV.0 - RECYCLE PUMP STATION.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7abb3a43-2772-4340-b022-5966c108302c.pdf&downloadedFileName=P08403-W-DT-004-REV.0%20-%20RECYCLE%20PUMP%20STATION.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:12Z"
-    },
-    {
-     "title": "P08403-W-DT-006_REV.0 - FENCING SHEET 1 OF 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ba7cc983-6fbe-4310-ae08-5a2684c4295e.pdf&downloadedFileName=P08403-W-DT-006_REV.0%20-%20FENCING%20SHEET%201%20OF%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:12Z"
-    },
-    {
-     "title": "P08403-W-LS-001-02_REV.0 - POND SECTIONS SHEET 2 OF 3.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=03149ae5-e2e1-4f26-bbb3-5e00c03bc167.pdf&downloadedFileName=P08403-W-LS-001-02_REV.0%20-%20POND%20SECTIONS%20SHEET%202%20OF%203.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:14Z"
-    },
-    {
-     "title": "P08403-MEC-DT-009A- IRRIGATION PS PLAN VIEW MECHANICAL SHEET 1 OF 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2141cd7f-d3de-4ae2-8d09-5fd868342eba.pdf&downloadedFileName=P08403-MEC-DT-009A-%20IRRIGATION%20PS%20PLAN%20VIEW%20MECHANICAL%20SHEET%201%20OF%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:11Z"
-    },
-    {
-     "title": "P08043-ELC-DT-00D.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6498cc35-f1a2-4225-8035-66befb9235b1.pdf&downloadedFileName=P08043-ELC-DT-00D.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:10Z"
-    },
-    {
-     "title": "P08043-ELC-DT-00B.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0a0dad1a-cc34-4e02-a21f-71dc86dd877d.pdf&downloadedFileName=P08043-ELC-DT-00B.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:09Z"
-    },
-    {
-     "title": "P08403-ST-BS-009_Rev0 Irrigation Pump Station.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6c5228b2-bee0-478f-99cb-7f45299f9e53.pdf&downloadedFileName=P08403-ST-BS-009_Rev0%20Irrigation%20Pump%20Station.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:12Z"
-    },
-    {
-     "title": "Upgrading of Carnarvon Oxidation Ponds Phase 2 Tender Doc.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=314e6324-630e-4db3-b0e5-8cb3e93a3840.pdf&downloadedFileName=Upgrading%20of%20Carnarvon%20Oxidation%20Ponds%20Phase%202%20Tender%20Doc.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:15Z"
-    },
-    {
-     "title": "P08403-W-TD-001_REV.0 - TYPICAL DETAILS & PIPE SCHEDULE SHEET 1 OF 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3140a14a-2be7-4d18-a7f6-92daacd422e5.pdf&downloadedFileName=P08403-W-TD-001_REV.0%20-%20TYPICAL%20DETAILS%20%26%20PIPE%20SCHEDULE%20SHEET%201%20OF%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:14Z"
-    },
-    {
-     "title": "Annexure E - Environmental Management PR and Evironmental Auth.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=267aa976-06e7-4c94-94cd-93b5d4e28a6b.pdf&downloadedFileName=Annexure%20E%20-%20Environmental%20Management%20PR%20and%20Evironmental%20Auth.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:08Z"
-    },
-    {
-     "title": "P08403-MEC-DT-004B- RECYCLE PS PLAN VIEW MECHANICAL SHEET 2 OF 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b5375728-368c-43fa-aecf-a01b5f843804.pdf&downloadedFileName=P08403-MEC-DT-004B-%20RECYCLE%20PS%20PLAN%20VIEW%20MECHANICAL%20SHEET%202%20OF%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:11Z"
-    },
-    {
-     "title": "Annexure F- Electrical Data Sheet.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=34262292-5f96-4e0d-9f5b-a0d18c61f7e3.pdf&downloadedFileName=Annexure%20F-%20Electrical%20Data%20Sheet.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:08Z"
-    },
-    {
-     "title": "P08403-W-LS-001-03_REV.0 - POND SECTIONS SHEET 3 OF 3.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ed49f894-bf2d-46ef-98f3-a2b72f901112.pdf&downloadedFileName=P08403-W-LS-001-03_REV.0%20-%20POND%20SECTIONS%20SHEET%203%20OF%203.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:14Z"
-    },
-    {
-     "title": "P08403-W-LA-000_REV.0 - GENERAL SITE LAYOUT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2d212a9c-d156-414b-b0b7-a997a9b2cf8b.pdf&downloadedFileName=P08403-W-LA-000_REV.0%20-%20GENERAL%20SITE%20LAYOUT.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:13Z"
-    },
-    {
-     "title": "P08403-W-DT-009_REV.0 - IRRIGATION PUMP STATION SHEET 1 OF 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=56ac9939-a385-42d1-a206-abce5f56290f.pdf&downloadedFileName=P08403-W-DT-009_REV.0%20-%20IRRIGATION%20PUMP%20STATION%20SHEET%201%20OF%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:13Z"
-    },
-    {
-     "title": "P08403-W-LS-002-02_REV.0 - PIPELINE LONG SECTIONS SHEET 1 OF 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=074cdae4-5abb-40f9-9ba8-b070a81728da.pdf&downloadedFileName=P08403-W-LS-002-02_REV.0%20-%20PIPELINE%20LONG%20SECTIONS%20SHEET%201%20OF%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:14Z"
-    },
-    {
-     "title": "P08403-W-DT-007-01_REV.0 - CHLORINE CONTACT CHANNEL SHEET 1 OF 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5284f609-76e6-4a7f-9bfd-c2334ad742d2.pdf&downloadedFileName=P08403-W-DT-007-01_REV.0%20-%20CHLORINE%20CONTACT%20CHANNEL%20SHEET%201%20OF%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:12Z"
-    },
-    {
-     "title": "P08043-ELC-DT-00E.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a23a473e-662a-44ee-957a-c57d94e57133.pdf&downloadedFileName=P08043-ELC-DT-00E.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:10Z"
-    },
-    {
-     "title": "Annexure D - Geotechnical Report.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8aa2021b-f8ff-4c89-bb59-cae05c532685.pdf&downloadedFileName=Annexure%20D%20-%20Geotechnical%20Report.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:06Z"
-    },
-    {
-     "title": "P08403-W-DT-010-02_REV.0 OVERFLOW STRUCTURES SHEET 2 OF 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f9a2d771-8de3-49da-af72-e45c79365e63.pdf&downloadedFileName=P08403-W-DT-010-02_REV.0%20OVERFLOW%20STRUCTURES%20SHEET%202%20OF%202.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:13Z"
-    },
-    {
-     "title": "P08043-ELC-DT-00A.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5743ee88-514f-4216-923a-fd8688df2886.pdf&downloadedFileName=P08043-ELC-DT-00A.pdf",
-     "format": "pdf",
-     "published": "2026-12-14T14:41:09Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
