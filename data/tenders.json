@@ -1,76 +1,24 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-29T01:12:55.884202+00:00",
+ "generatedAt": "2026-12-29T13:08:57.932693+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-14",
- "releasesScanned": 2684,
- "uniqueTenders": 2709,
- "count": 140,
+ "coveredFrom": "2026-11-07",
+ "releasesScanned": 3107,
+ "uniqueTenders": 3142,
+ "count": 138,
  "categories": {
-  "IT Services & Support": 20,
-  "Telecoms & Unified Comms": 11,
-  "Software & Systems": 68,
-  "Cybersecurity": 9,
+  "Telecoms & Unified Comms": 10,
+  "Software & Systems": 64,
+  "Cybersecurity": 13,
   "End-User Computing": 16,
-  "Network & Infrastructure": 12,
+  "Network & Infrastructure": 11,
+  "IT Services & Support": 20,
   "Cloud Services": 4
  },
  "onlineBriefings": 1,
- "carriedOver": 4,
+ "carriedOver": 3,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-182520",
-   "reference": "HO/ICT/10377165/12/2026",
-   "title": "REQUEST FOR QUOTATION\r\nPROVISION OF SPECIALIST GOVERNANCE CAPACITY TO REVIEW, UPDATE, AND DEVELOP ICT SOPs ON DEMAND FOR A PERIOD OF 12 MONTHS",
-   "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "ict"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2026-12-29T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Cover page LINK FOR ICT SOPs 10377165.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fdd1c4e9-4207-46ea-a62d-48de9c55ebc6.docx&downloadedFileName=Cover%20page%20LINK%20FOR%20ICT%20SOPs%2010377165.docx",
-     "format": "docx",
-     "published": "2026-12-15T18:35:55Z"
-    },
-    {
-     "title": "Scope of Work_Governance SOP .docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=92842dae-acfe-4144-9627-4fa5b6356aea.docx&downloadedFileName=Scope%20of%20Work_Governance%20SOP%20.docx",
-     "format": "docx",
-     "published": "2026-12-15T18:35:55Z"
-    },
-    {
-     "title": "SAP Ariba Sourcing User Guide - Supplier Responses E-Tender.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=881e298f-2a21-4197-a91c-e7910b01b4a7.pdf&downloadedFileName=SAP%20Ariba%20Sourcing%20User%20Guide%20-%20Supplier%20Responses%20E-Tender.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T18:35:55Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-180112",
    "reference": "KKDM 01/26",
@@ -1845,7 +1793,7 @@
    "reference": "RFT111/11/2025/26 ERRATUM",
    "title": "Appointment of a systems integrator and turnkey service provider for ICT Infrastructure modernization, managed ICT hardware, software consumable and peripherals on an outright purchase or as service basis.",
    "department": "Madibeng Local Municipality",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -2147,46 +2095,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=8f2e25c0-6358-4924-869d-100431b1cd37.pdf&downloadedFileName=CED%2029-2026-2027%20ADVERT.pdf",
      "format": "pdf",
      "published": "2026-11-20T11:41:37Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182618",
-   "reference": "CO446/12/2026",
-   "title": "B-BBEE Software Management Tool for SANSA",
-   "department": "South African National Space Agency",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "software"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-17T00:00:00+00:00",
-   "closingDate": "2027-01-18T16:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ - BEE System..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d913a5f1-992b-4cc6-910c-8aab735f4ade.pdf&downloadedFileName=RFQ%20-%20BEE%20System..pdf",
-     "format": "pdf",
-     "published": "2026-12-17T12:12:26Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3264,7 +3172,7 @@
    "reference": "NLC2026-014",
    "title": "REQUEST FOR PROPOSALS FOR THE APPOINTMENT OF A SERVICE PROVIDER TO SUPPLY, INSTALL, CONFIGURE AND PROVIDE AFTER SALES & TECHNICAL SUPPORT OF AN ELECTRONIC DECLARATION OF INTEREST SYSTEM FOR THE NATIONAL LOTTERIES COMMISSION FOR A PERIOD OF FIVE (5) YEARS",
    "department": "National Lotteries Commission",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "system",
@@ -4246,7 +4154,7 @@
    "reference": "LDPWRI-ICT/20692 ADDENDEM",
    "title": "Appointment of Service Provider  to Supply, Implement, Support and Maintain a Next- Generation Firewall -LED Secure SD-WAN Solution as a service for Head Office and Five District Office for a period of 36 months",
    "department": "Limpopo - Public Works",
-   "category": "IT Services & Support",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -4371,7 +4279,7 @@
    "reference": "LDPWRI-ICT/20692",
    "title": "Appointment of service provider to supply, implement , operate, support and maintain a Next Generation Firewall-LED secure SD-WAN solution as a service for Head Office and 5 District Offices for a period of thirty-six months for a panel of service provider under RFB 1183/20222 SITA CONTRACT",
    "department": "Limpopo - Public Works",
-   "category": "IT Services & Support",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -4655,7 +4563,7 @@
    "reference": "012/2026/27",
    "title": "Appointment of Service Provider to upgrade, install, and maintain anti-virus software for a period of three (03) years",
    "department": "King Sabata Dalindyebo Local Municipality",
-   "category": "Software & Systems",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "anti-virus",
@@ -5169,274 +5077,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=566ceb66-cdfa-4477-a3bc-31e72ad210c8.pdf&downloadedFileName=Advert%2003%20December%202026.pdf",
      "format": "pdf",
      "published": "2026-12-03T09:42:54Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-178821",
-   "reference": "E3839GXMPKUS",
-   "title": "PROCUREMENT OF THE KUSILE SMART PLANT DIGITALISATION AND ARTIFICIAL INTELLIGENCE PROJECT",
-   "department": "ESKOM",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "artificial intelligence"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-11-19T00:00:00+00:00",
-   "closingDate": "2027-01-29T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "SDL&I Strategy Setting.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a286a211-22ca-45fb-88ad-043c9bf99153.pdf&downloadedFileName=SDL%26I%20Strategy%20Setting.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "SBD 1 - Converted.docx.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f0ddfceb-5283-4e44-a168-09d891dff3ff.pdf&downloadedFileName=SBD%201%20-%20Converted.docx.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "C2  ECC3 Pricing Data Option A_SPP_29.09.2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=27271d1f-b919-48e6-85a8-0c40287cc303.docx&downloadedFileName=C2%20%20ECC3%20Pricing%20Data%20Option%20A_SPP_29.09.2026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "Kusile Plant Smart Digitilization-Pricing Schedule rev 1.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6e4ee782-8ef3-4ca2-a9bb-115e92f7bc62.xlsx&downloadedFileName=Kusile%20Plant%20Smart%20Digitilization-Pricing%20Schedule%20rev%201.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "Invitation to Tender (ITT) digitalization..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8d5ebb1b-5431-4065-81b1-18d47cfc4775.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20digitalization..pdf",
-     "format": "pdf",
-     "published": "2026-11-22T08:34:00Z"
-    },
-    {
-     "title": "Meeting link .docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3613eda0-2d07-4b63-ad6e-27f663019c46.docx&downloadedFileName=Meeting%20link%20.docx",
-     "format": "docx",
-     "published": "2026-11-19T11:01:59Z"
-    },
-    {
-     "title": "240-77433139 Annexure A supplier risk category.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6d2ef7f3-5264-4a2d-bae3-2d3d0856e895.docx&downloadedFileName=240-77433139%20Annexure%20A%20supplier%20risk%20category.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:40Z"
-    },
-    {
-     "title": "E-Tenderers E-Tendering Training Acknowledgement Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=76085bff-86e8-4543-9825-3bea448afd87.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "Authorisation Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=62e09a58-54c5-4fb6-b566-40738c46527d.pdf&downloadedFileName=Authorisation%20Form.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "SBD 6.1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2dac76d1-e30b-438d-9598-4363c2961931.pdf&downloadedFileName=SBD%206.1.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "Supplier Declaration of Interest Template (1).docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=df6e2e44-d16e-4b01-a2a4-4c7c321966c2.docx&downloadedFileName=Supplier%20Declaration%20of%20Interest%20Template%20%281%29.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "240-68099512 Form A_Cat 2_ Rev 9.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4cd21ecc-eaac-4462-9960-5297fc991a1f.docx&downloadedFileName=240-68099512%20Form%20A_Cat%202_%20Rev%209.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:40Z"
-    },
-    {
-     "title": "Form CPA (IG) Rev. 28 December 2006 - Annexure to Price Schedule.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=47fe23f0-aa3d-4c44-a34b-541f3eff4a55.docx&downloadedFileName=Form%20CPA%20%28IG%29%20Rev.%2028%20December%202006%20-%20Annexure%20to%20Price%20Schedule.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "Supplier Evaluation Pack Template for 01 March 2025 to 29 February 2026.xls",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d862ab18-2a68-4ed2-bc91-5c554d0287a9.xls&downloadedFileName=Supplier%20Evaluation%20Pack%20Template%20for%2001%20March%202025%20to%2029%20February%202026.xls",
-     "format": "xls",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "240-77471651 Annexure C 1 (3) High risk tender 2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=739494b5-a593-4477-8d20-5c5ecb3092bf.docx&downloadedFileName=240-77471651%20Annexure%20C%201%20%283%29%20High%20risk%20tender%202026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:40Z"
-    },
-    {
-     "title": "240-105658000 Supplier QM Spec Rev 3-QM 58.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=67e22881-33ec-42cd-993b-5e6cfefa9f94.pdf&downloadedFileName=240-105658000%20Supplier%20QM%20Spec%20Rev%203-QM%2058.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:40Z"
-    },
-    {
-     "title": "C4  ECC3 Site Information SPP_29.09.2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=65ac1702-dab8-4913-892f-6270ea694b79.docx&downloadedFileName=C4%20%20ECC3%20Site%20Information%20SPP_29.09.2026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "C3 1 ECC3 Employers Works Information_SPP_29.09.2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8564998d-cd81-4291-8e9d-67ac6d26ba68.docx&downloadedFileName=C3%201%20ECC3%20Employers%20Works%20Information_SPP_29.09.2026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "Annexure A - Technical Evaluation Criteria_Rev6.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fe0bea8e-773e-498b-9289-7c46fc93b2df.xlsx&downloadedFileName=Annexure%20A%20-%20Technical%20Evaluation%20Criteria_Rev6.xlsx",
-     "format": "xlsx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "C1 2b ECC3 Data by Contractor_SPP_29.09.2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d80f520a-ee13-4aba-8ef3-8530063f271b.docx&downloadedFileName=C1%202b%20ECC3%20Data%20by%20Contractor_SPP_29.09.2026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "KUS-20251198 Kusile Smart Plant Digitalisation- Functional Specification_FINAL.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=65dc0224-baa7-4b6e-b0a8-915f1aa580a0.pdf&downloadedFileName=KUS-20251198%20Kusile%20Smart%20Plant%20Digitalisation-%20Functional%20Specification_FINAL.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "C1 2a ECC3 Data by Employer_SPP_29.09.2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e5e9a05e-48a7-42f2-ba92-9a1f3b859f0e.docx&downloadedFileName=C1%202a%20ECC3%20Data%20by%20Employer_SPP_29.09.2026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "Smart Plant Digitilisation SHE Spec .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1e8f6ef3-27aa-461b-9f1e-9e0c95f4d78d.pdf&downloadedFileName=Smart%20Plant%20Digitilisation%20SHE%20Spec%20.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "240-12248652_Catergory 2 List of Tender Returnables Rev 7.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f5bf3d0e-6cbb-4661-9943-9e2436a1f8c4.pdf&downloadedFileName=240-12248652_Catergory%202%20List%20of%20Tender%20Returnables%20Rev%207.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:40Z"
-    },
-    {
-     "title": "Eskom Standard Conditions of Tender.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=83844f36-3491-469b-a897-a14d807d3089.pdf&downloadedFileName=Eskom%20Standard%20Conditions%20of%20Tender.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "240-109253698 CQP Template- Rev 3.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=61ffbd76-4443-4921-8c4a-a264c3ef48be.docx&downloadedFileName=240-109253698%20CQP%20Template-%20Rev%203.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:40Z"
-    },
-    {
-     "title": "Form CPA - General.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=17c16c42-8743-4591-a827-a9d2b1e27f27.docx&downloadedFileName=Form%20CPA%20-%20General.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "C1 1 ECC3 Offer Acceptance_SPP_29.09.2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f15db522-59a9-4e3c-b7fd-ad0983f67b23.docx&downloadedFileName=C1%201%20ECC3%20Offer%20Acceptance_SPP_29.09.2026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "240-77471499 Annexure B 2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=30ae3280-5506-413e-9fee-b0ef71010429.docx&downloadedFileName=240-77471499%20Annexure%20B%202026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:40Z"
-    },
-    {
-     "title": "KUS-20260973 Kusile Power Station Tender Technical Evaluation Strategy for Kusile Smart Plant Digitalisation and AI FINAL.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b8495f9f-b7b9-47cf-81c1-b53854b93e42.pdf&downloadedFileName=KUS-20260973%20Kusile%20Power%20Station%20Tender%20Technical%20Evaluation%20Strategy%20for%20Kusile%20Smart%20Plant%20Digitalisation%20and%20AI%20FINAL.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "Standard Bidding Document (SDB) 4_Annexure A.doc",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4c9bc339-5f06-4caf-ae43-bbe9f06f4aaf.doc&downloadedFileName=Standard%20Bidding%20Document%20%28SDB%29%204_Annexure%20A.doc",
-     "format": "doc",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "C0 ECC3 Contract cover page_SPP_29.09.2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7bc52bad-29cd-4eeb-8025-cfb1c2e76bd6.docx&downloadedFileName=C0%20ECC3%20Contract%20cover%20page_SPP_29.09.2026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "SBD 6.2 Local Content in terms of PPR 2017.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7324101b-f88b-4575-be5b-d772459ccc82.pdf&downloadedFileName=SBD%206.2%20Local%20Content%20in%20terms%20of%20PPR%202017.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "Kusile Contractor Baseline Risk Assessment_ Tender PDF.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ef8dea8f-5ae2-4ad3-af48-e332581fc329.pdf&downloadedFileName=Kusile%20Contractor%20Baseline%20Risk%20Assessment_%20Tender%20PDF.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "559-667439824 Generation Quality Control Plan Template 18Nov.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=580e94ba-7e8b-4980-adef-e7d7d36c85bb.docx&downloadedFileName=559-667439824%20Generation%20Quality%20Control%20Plan%20Template%2018Nov.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:40Z"
-    },
-    {
-     "title": "Labour Taxation Questionnaire.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ba894cec-2353-44d4-9535-f0f33e4a8edf.pdf&downloadedFileName=Labour%20Taxation%20Questionnaire.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "Integrity Pact Declaration Form_ANNEXURE A.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7cf109ed-259c-43e6-b9ca-f3f56b805b26.pdf&downloadedFileName=Integrity%20Pact%20Declaration%20Form_ANNEXURE%20A.pdf",
-     "format": "pdf",
-     "published": "2026-11-19T10:56:41Z"
-    },
-    {
-     "title": "Supplier Evaluation Pack Template for 01 March 2025 to 28 February 2026.doc",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=645bd1da-289e-4882-9f01-f624dc7dc768.doc&downloadedFileName=Supplier%20Evaluation%20Pack%20Template%20for%2001%20March%202025%20to%2028%20February%202026.doc",
-     "format": "doc",
-     "published": "2026-11-19T10:56:42Z"
-    },
-    {
-     "title": "C1 3 ECC3 Proforma Guarantees_29.09.2026.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3e043bdc-3da7-4917-a678-fd5b5a8c0eed.docx&downloadedFileName=C1%203%20ECC3%20Proforma%20Guarantees_29.09.2026.docx",
-     "format": "docx",
-     "published": "2026-11-19T10:56:41Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -6547,7 +6187,7 @@
    "reference": "HO/PGC/ICT/524/10/2026",
    "title": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Telecoms & Unified Comms",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -8448,11 +8088,291 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-178821",
+   "reference": "E3839GXMPKUS",
+   "title": "PROCUREMENT OF THE KUSILE SMART PLANT DIGITALISATION AND ARTIFICIAL INTELLIGENCE PROJECT",
+   "department": "ESKOM",
+   "category": "Software & Systems",
+   "company": "rtc",
+   "matchedTerms": [
+    "artificial intelligence"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-11-19T00:00:00+00:00",
+   "closingDate": "2027-02-12T10:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "SDL&I Strategy Setting.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a286a211-22ca-45fb-88ad-043c9bf99153.pdf&downloadedFileName=SDL%26I%20Strategy%20Setting.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "SBD 1 - Converted.docx.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f0ddfceb-5283-4e44-a168-09d891dff3ff.pdf&downloadedFileName=SBD%201%20-%20Converted.docx.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "C2  ECC3 Pricing Data Option A_SPP_29.09.2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=27271d1f-b919-48e6-85a8-0c40287cc303.docx&downloadedFileName=C2%20%20ECC3%20Pricing%20Data%20Option%20A_SPP_29.09.2026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "Kusile Plant Smart Digitilization-Pricing Schedule rev 1.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6e4ee782-8ef3-4ca2-a9bb-115e92f7bc62.xlsx&downloadedFileName=Kusile%20Plant%20Smart%20Digitilization-Pricing%20Schedule%20rev%201.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "Meeting link .docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3613eda0-2d07-4b63-ad6e-27f663019c46.docx&downloadedFileName=Meeting%20link%20.docx",
+     "format": "docx",
+     "published": "2026-11-19T11:01:59Z"
+    },
+    {
+     "title": "240-77433139 Annexure A supplier risk category.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6d2ef7f3-5264-4a2d-bae3-2d3d0856e895.docx&downloadedFileName=240-77433139%20Annexure%20A%20supplier%20risk%20category.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:40Z"
+    },
+    {
+     "title": "Invitation to Tender (ITT) digitalization..pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=340e900f-eb21-496e-b653-350e365b78c1.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20digitalization..pdf",
+     "format": "pdf",
+     "published": "2026-12-29T11:05:07Z"
+    },
+    {
+     "title": "E-Tenderers E-Tendering Training Acknowledgement Form.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=76085bff-86e8-4543-9825-3bea448afd87.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "Authorisation Form.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=62e09a58-54c5-4fb6-b566-40738c46527d.pdf&downloadedFileName=Authorisation%20Form.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "SBD 6.1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2dac76d1-e30b-438d-9598-4363c2961931.pdf&downloadedFileName=SBD%206.1.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "Supplier Declaration of Interest Template (1).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=df6e2e44-d16e-4b01-a2a4-4c7c321966c2.docx&downloadedFileName=Supplier%20Declaration%20of%20Interest%20Template%20%281%29.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "240-68099512 Form A_Cat 2_ Rev 9.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4cd21ecc-eaac-4462-9960-5297fc991a1f.docx&downloadedFileName=240-68099512%20Form%20A_Cat%202_%20Rev%209.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:40Z"
+    },
+    {
+     "title": "Form CPA (IG) Rev. 28 December 2006 - Annexure to Price Schedule.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=47fe23f0-aa3d-4c44-a34b-541f3eff4a55.docx&downloadedFileName=Form%20CPA%20%28IG%29%20Rev.%2028%20December%202006%20-%20Annexure%20to%20Price%20Schedule.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "Supplier Evaluation Pack Template for 01 March 2025 to 29 February 2026.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d862ab18-2a68-4ed2-bc91-5c554d0287a9.xls&downloadedFileName=Supplier%20Evaluation%20Pack%20Template%20for%2001%20March%202025%20to%2029%20February%202026.xls",
+     "format": "xls",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "240-77471651 Annexure C 1 (3) High risk tender 2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=739494b5-a593-4477-8d20-5c5ecb3092bf.docx&downloadedFileName=240-77471651%20Annexure%20C%201%20%283%29%20High%20risk%20tender%202026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:40Z"
+    },
+    {
+     "title": "240-105658000 Supplier QM Spec Rev 3-QM 58.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=67e22881-33ec-42cd-993b-5e6cfefa9f94.pdf&downloadedFileName=240-105658000%20Supplier%20QM%20Spec%20Rev%203-QM%2058.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:40Z"
+    },
+    {
+     "title": "C4  ECC3 Site Information SPP_29.09.2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=65ac1702-dab8-4913-892f-6270ea694b79.docx&downloadedFileName=C4%20%20ECC3%20Site%20Information%20SPP_29.09.2026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "C3 1 ECC3 Employers Works Information_SPP_29.09.2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8564998d-cd81-4291-8e9d-67ac6d26ba68.docx&downloadedFileName=C3%201%20ECC3%20Employers%20Works%20Information_SPP_29.09.2026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "Annexure A - Technical Evaluation Criteria_Rev6.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fe0bea8e-773e-498b-9289-7c46fc93b2df.xlsx&downloadedFileName=Annexure%20A%20-%20Technical%20Evaluation%20Criteria_Rev6.xlsx",
+     "format": "xlsx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "C1 2b ECC3 Data by Contractor_SPP_29.09.2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d80f520a-ee13-4aba-8ef3-8530063f271b.docx&downloadedFileName=C1%202b%20ECC3%20Data%20by%20Contractor_SPP_29.09.2026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "KUS-20251198 Kusile Smart Plant Digitalisation- Functional Specification_FINAL.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=65dc0224-baa7-4b6e-b0a8-915f1aa580a0.pdf&downloadedFileName=KUS-20251198%20Kusile%20Smart%20Plant%20Digitalisation-%20Functional%20Specification_FINAL.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "C1 2a ECC3 Data by Employer_SPP_29.09.2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e5e9a05e-48a7-42f2-ba92-9a1f3b859f0e.docx&downloadedFileName=C1%202a%20ECC3%20Data%20by%20Employer_SPP_29.09.2026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "Smart Plant Digitilisation SHE Spec .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1e8f6ef3-27aa-461b-9f1e-9e0c95f4d78d.pdf&downloadedFileName=Smart%20Plant%20Digitilisation%20SHE%20Spec%20.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "240-12248652_Catergory 2 List of Tender Returnables Rev 7.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f5bf3d0e-6cbb-4661-9943-9e2436a1f8c4.pdf&downloadedFileName=240-12248652_Catergory%202%20List%20of%20Tender%20Returnables%20Rev%207.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:40Z"
+    },
+    {
+     "title": "Eskom Standard Conditions of Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=83844f36-3491-469b-a897-a14d807d3089.pdf&downloadedFileName=Eskom%20Standard%20Conditions%20of%20Tender.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "240-109253698 CQP Template- Rev 3.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=61ffbd76-4443-4921-8c4a-a264c3ef48be.docx&downloadedFileName=240-109253698%20CQP%20Template-%20Rev%203.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:40Z"
+    },
+    {
+     "title": "Form CPA - General.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=17c16c42-8743-4591-a827-a9d2b1e27f27.docx&downloadedFileName=Form%20CPA%20-%20General.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "C1 1 ECC3 Offer Acceptance_SPP_29.09.2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f15db522-59a9-4e3c-b7fd-ad0983f67b23.docx&downloadedFileName=C1%201%20ECC3%20Offer%20Acceptance_SPP_29.09.2026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "240-77471499 Annexure B 2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=30ae3280-5506-413e-9fee-b0ef71010429.docx&downloadedFileName=240-77471499%20Annexure%20B%202026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:40Z"
+    },
+    {
+     "title": "KUS-20260973 Kusile Power Station Tender Technical Evaluation Strategy for Kusile Smart Plant Digitalisation and AI FINAL.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b8495f9f-b7b9-47cf-81c1-b53854b93e42.pdf&downloadedFileName=KUS-20260973%20Kusile%20Power%20Station%20Tender%20Technical%20Evaluation%20Strategy%20for%20Kusile%20Smart%20Plant%20Digitalisation%20and%20AI%20FINAL.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "Standard Bidding Document (SDB) 4_Annexure A.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4c9bc339-5f06-4caf-ae43-bbe9f06f4aaf.doc&downloadedFileName=Standard%20Bidding%20Document%20%28SDB%29%204_Annexure%20A.doc",
+     "format": "doc",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "ADDENDA NO.1 TENDER EXTENSION  - E3839GXMPKUS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4d2ce619-021a-4bd5-8eaa-c25e0c471475.pdf&downloadedFileName=ADDENDA%20NO.1%20TENDER%20EXTENSION%20%20-%20E3839GXMPKUS.pdf",
+     "format": "pdf",
+     "published": "2026-12-29T11:05:07Z"
+    },
+    {
+     "title": "C0 ECC3 Contract cover page_SPP_29.09.2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7bc52bad-29cd-4eeb-8025-cfb1c2e76bd6.docx&downloadedFileName=C0%20ECC3%20Contract%20cover%20page_SPP_29.09.2026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "SBD 6.2 Local Content in terms of PPR 2017.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7324101b-f88b-4575-be5b-d772459ccc82.pdf&downloadedFileName=SBD%206.2%20Local%20Content%20in%20terms%20of%20PPR%202017.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "Tender Questions and Answers E3839GXMPKUS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=671d8061-c017-43df-a7d6-e15f07d7d79c.pdf&downloadedFileName=Tender%20Questions%20and%20Answers%20E3839GXMPKUS.pdf",
+     "format": "pdf",
+     "published": "2026-12-29T11:05:07Z"
+    },
+    {
+     "title": "Kusile Contractor Baseline Risk Assessment_ Tender PDF.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ef8dea8f-5ae2-4ad3-af48-e332581fc329.pdf&downloadedFileName=Kusile%20Contractor%20Baseline%20Risk%20Assessment_%20Tender%20PDF.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "559-667439824 Generation Quality Control Plan Template 18Nov.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=580e94ba-7e8b-4980-adef-e7d7d36c85bb.docx&downloadedFileName=559-667439824%20Generation%20Quality%20Control%20Plan%20Template%2018Nov.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:40Z"
+    },
+    {
+     "title": "Labour Taxation Questionnaire.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ba894cec-2353-44d4-9535-f0f33e4a8edf.pdf&downloadedFileName=Labour%20Taxation%20Questionnaire.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "Integrity Pact Declaration Form_ANNEXURE A.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7cf109ed-259c-43e6-b9ca-f3f56b805b26.pdf&downloadedFileName=Integrity%20Pact%20Declaration%20Form_ANNEXURE%20A.pdf",
+     "format": "pdf",
+     "published": "2026-11-19T10:56:41Z"
+    },
+    {
+     "title": "Supplier Evaluation Pack Template for 01 March 2025 to 28 February 2026.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=645bd1da-289e-4882-9f01-f624dc7dc768.doc&downloadedFileName=Supplier%20Evaluation%20Pack%20Template%20for%2001%20March%202025%20to%2028%20February%202026.doc",
+     "format": "doc",
+     "published": "2026-11-19T10:56:42Z"
+    },
+    {
+     "title": "C1 3 ECC3 Proforma Guarantees_29.09.2026.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3e043bdc-3da7-4917-a678-fd5b5a8c0eed.docx&downloadedFileName=C1%203%20ECC3%20Proforma%20Guarantees_29.09.2026.docx",
+     "format": "docx",
+     "published": "2026-11-19T10:56:41Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-182036",
    "reference": "T 2027/016",
    "title": "SUPPLY, DELIVER, INSTALL, CONFIGURE, MIGRATE, COMMISSION, AND SUPPORT A COMPREHENSIVE CYBERSECURITY AND SD-WAN SOLUTION FOR THE CAPE WINELANDS DISTRICT MUNICIPALITY",
    "department": "Cape Winelands District Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
