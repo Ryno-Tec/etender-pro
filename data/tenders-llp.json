@@ -1,63 +1,21 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-30T12:28:37.745896+00:00",
+ "generatedAt": "2026-12-30T22:40:46.359528+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-13",
- "releasesScanned": 2764,
- "uniqueTenders": 2844,
- "count": 216,
+ "coveredFrom": "2026-11-21",
+ "releasesScanned": 2149,
+ "uniqueTenders": 2149,
+ "count": 214,
  "categories": {
-  "Supply & Consumables": 39,
-  "Facilities Maintenance": 130,
+  "Facilities Maintenance": 124,
   "Agriculture": 36,
+  "Supply & Consumables": 43,
   "Grounds & Landscaping": 11
  },
  "onlineBriefings": 0,
- "carriedOver": 14,
+ "carriedOver": 30,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-182915",
-   "reference": "E2848DXMPOURTV",
-   "title": "Tender Validity Request Letter - E2848DXMPOUR - The Provision of Cleaning, High-level Cleaning, Installation of Hygiene Equipment, Supply and Delivery of Hygiene Consumables Services at Mpumalanga Operating Unit",
-   "department": "ESKOM",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "consumables",
-    "hygiene consumables"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-21T00:00:00+00:00",
-   "closingDate": "2026-12-30T16:00:00+00:00",
-   "procurementMethod": "Participation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Letter to Extend Validity Period of Tender - Cleaning MOU.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9ca0cd99-66ca-4c70-a1d6-8117528ad5d4.pdf&downloadedFileName=Letter%20to%20Extend%20Validity%20Period%20of%20Tender%20-%20Cleaning%20MOU.pdf",
-     "format": "pdf",
-     "published": "2026-12-21T10:40:25Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-181983",
    "reference": "E1383DXEAL- Letter to Extend Validity Period of Te",
@@ -2882,7 +2840,7 @@
    "reference": "ZNB 3002/2026-H",
    "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
    "department": "Kwazulu Natal - Health",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "buildings",
@@ -4769,7 +4727,7 @@
    "reference": "SD03/2026",
    "title": "Terms of reference for the appointment of a service provider to render General Cleaning, Scheduled pest control, and sanitary waste disposal services at the Department of Social Development national head office, HSRC building, 134 Pretorius street, Pretoria, and the Gender based violence command Centre, Skietpoort street, Salvokop, for a period of 36months.",
    "department": "Social Development",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -7253,7 +7211,7 @@
    "reference": "RCCH30/2025",
    "title": "FOR THE REMOVAL OF WET WASTE, RECYCLING OF WASTE, REMOVAL OF SCRAP METAL, AND THE DEEP CLEANING, SANITISING, AND MAINTENANCE OF ALL GREASE MANAGEMENT SYSTEMS (FAT TRAPS) AT RED CROSS WAR MEMORIAL CHILDREN’S HOSPITAL FOR A PERIOD OF THREE (3) YEARS",
    "department": "Western Cape - Health",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -8489,47 +8447,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-181971",
-   "reference": "SCM/1395/S/2026-2027",
-   "title": "INSTITUTIONAL DEEP CLEANING SERVICES (EXPRESSION OF INTEREST)",
-   "department": "Nelson Mandela Bay Municipality",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "cleaning",
-    "cleaning services"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-10T00:00:00+00:00",
-   "closingDate": "2027-01-28T11:00:00+00:00",
-   "procurementMethod": "Expression of interest",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Advert 09-12-2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a73897f5-5e4d-4f03-8177-e2cde9292679.pdf&downloadedFileName=Advert%2009-12-2026.pdf",
-     "format": "pdf",
-     "published": "2026-12-10T11:30:08Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-180667",
    "reference": "SK8/3/1-20/2026/2027",
    "title": "Appointment of a Service Provider for the Supply, Delivery and Installation Steel Palisade Fence Specified Plants and Depots (Once-Off).",
@@ -9047,7 +8964,7 @@
    "reference": "RFB008/26/27",
    "title": "PLACEMENT OF AN AUTOMATED CHROMOSOMAL MICROARRAY PLATFORM INCLUDING REAGENTS, CONSUMABLES, SERVICE AND MAINTENANCE FOR A PERIOD OF FIVE (5) YEARS FOR BRAAMFONTEIN HUMAN GENETICS LABORATORY.",
    "department": "National Health Laboratory Service",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -9745,7 +9662,7 @@
    "reference": "E3899GXGPLET",
    "title": "LETHABO POWER STATION UNDERGROUND SERVICES INFRASTRUCTURE (SEPTIC TANK, SEWERAGE SUMP’S STRUCTURE, SEWER MANHOLES, SEWER PIPELINE) CLEANING AND MAINTENANCE",
    "department": "ESKOM",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -12842,7 +12759,7 @@
    "reference": "BSM 40/27",
    "title": "SUPPLY AND DELIVERY OF WATER AND WASTEWATER LAB REAGENTS CONSUMABLES, SERVICING AND MAINTENANCE OF WASTEWATER LABORATORY EQUIPMENT AND SUPPLY OF NEW EQUIPMENT FROM DATE OF AWARD UNTIL 30 JUNE 2029.",
    "department": "Stellenbosch Municipality",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "consumables",
