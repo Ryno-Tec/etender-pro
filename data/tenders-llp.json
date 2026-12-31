@@ -1,104 +1,21 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-31T03:17:55.823978+00:00",
+ "generatedAt": "2026-12-31T22:27:42.441495+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-04",
- "releasesScanned": 3323,
- "uniqueTenders": 3323,
- "count": 215,
+ "coveredFrom": "2026-11-27",
+ "releasesScanned": 1727,
+ "uniqueTenders": 1772,
+ "count": 211,
  "categories": {
-  "Facilities Maintenance": 119,
-  "Agriculture": 37,
-  "Supply & Consumables": 46,
-  "Grounds & Landscaping": 13
+  "Facilities Maintenance": 140,
+  "Agriculture": 18,
+  "Supply & Consumables": 41,
+  "Grounds & Landscaping": 12
  },
  "onlineBriefings": 0,
- "carriedOver": 5,
+ "carriedOver": 45,
  "briefingFieldsSeen": {},
  "tenders": [
-  {
-   "id": "ocds-9t57fa-181983",
-   "reference": "E1383DXEAL- Letter to Extend Validity Period of Te",
-   "title": "Letter to Extend Validity Period of Tender - E1383DXEAL - Provision of Maintenance and Repairs the Faults on the 6.6kV to 33kV medium-voltage (MV) XLPE and PILC-insulated Cables by Terminating, Laying and Jointing in Gauteng Cluster, for a period of 5",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "maintenance and repairs",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-10T00:00:00+00:00",
-   "closingDate": "2026-12-31T16:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Letter to Extend validity period of Tender -E1383DXEAL.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=29950c97-184b-4e66-a732-004051eb1bf0.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20of%20Tender%20-E1383DXEAL.pdf",
-     "format": "pdf",
-     "published": "2026-12-10T12:29:15Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181685",
-   "reference": "E2451DXGOU- Letter to Extend Validity Period of Te",
-   "title": "Letter to Extend Validity Period of Tender- E2451DXGOU - TOP UP- The Provision of Testing, Maintenance and Repairing of Lifting Equipment in Gauteng Cluster on “as and when required” basis over a period of 60 months.",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "maintenance and repair"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2026-12-31T16:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Letter to Extend validity period of Tender E2451DXGOU.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f7c37af2-e042-45fe-aca0-42048d50fbf6.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20of%20Tender%20E2451DXGOU.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T15:57:32Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
   {
    "id": "ocds-9t57fa-182606",
    "reference": "PSB26/021",
@@ -1112,293 +1029,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=1a544964-7b47-4e6d-84e7-85758bfe5576.pdf&downloadedFileName=PANEL%20OF%20CONTRACTORS%20TO%20PROVIDE%20EMERGENCY%20PLUMBING%20SERVICES%20AND%20ANCILLARY.pdf",
      "format": "pdf",
      "published": "2026-12-01T10:19:59Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181219",
-   "reference": "E3931GXGPLET",
-   "title": "Maintenance and Repair of stainless – steel and chromium carbide liners in coal silos.",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "maintenance and repair",
-    "repair"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-03T00:00:00+00:00",
-   "closingDate": "2027-01-13T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Annexure C1 OHS Tender Evaluation (High risk).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4a9826d2-a8b2-4259-8edb-103c8af26f60.pdf&downloadedFileName=Annexure%20C1%20OHS%20Tender%20Evaluation%20%28High%20risk%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:22:16Z"
-    },
-    {
-     "title": "NEC3 - Term Services Contract template ( Maintenance and repair of coal silo liners_ Revised .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2fd1bd2a-ad39-43c9-bd7a-296e9f28c7f6.pdf&downloadedFileName=NEC3%20-%20Term%20Services%20Contract%20template%20%28%20Maintenance%20and%20repair%20of%20coal%20silo%20liners_%20Revised%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-24T09:42:17Z"
-    },
-    {
-     "title": "E-tendering Help Manual for supplier - 27 January 2025.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d9631473-6e3f-49d3-9e59-45f11c742deb.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20-%2027%20January%202025.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T23:14:57Z"
-    },
-    {
-     "title": "Category 2-Maintenance and Repair of liners in coal silos a five (5) year period.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c6f34eb9-1430-4b2c-9692-4ec6b8ac8c0a.pdf&downloadedFileName=Category%202-Maintenance%20and%20Repair%20of%20liners%20in%20coal%20silos%20a%20five%20%285%29%20year%20period.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:22:16Z"
-    },
-    {
-     "title": "Tender Technical Evaluation Strategy for Maintenance and Repair RV2.1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=cbaee82d-ab66-4990-a624-4ff165fe3482.pdf&downloadedFileName=Tender%20Technical%20Evaluation%20Strategy%20for%20Maintenance%20and%20Repair%20RV2.1.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:23:56Z"
-    },
-    {
-     "title": "Supplier Evaluation Pack Template for 01 March 2023 to 29 February 2024.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b3dda502-553d-4c85-a5db-68a7bf77b2c4.pdf&downloadedFileName=Supplier%20Evaluation%20Pack%20Template%20for%2001%20March%202023%20to%2029%20February%202024.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T23:14:57Z"
-    },
-    {
-     "title": "Annexure B Eskom Acknowledgement Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e74a3fb7-cfd1-49ec-8977-6e482f6dd475.pdf&downloadedFileName=Annexure%20B%20Eskom%20Acknowledgement%20Form.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:22:16Z"
-    },
-    {
-     "title": "Addendum -E3931GXGPLET -.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=be35bcb2-4808-440c-9b1e-7593f62643ec.pdf&downloadedFileName=Addendum%20-E3931GXGPLET%20-.pdf",
-     "format": "pdf",
-     "published": "2026-12-24T09:42:17Z"
-    },
-    {
-     "title": "E-Tenderers E-Tendering Training Acknowledgement Form - 27 January 2025.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a2724889-8038-4c90-9f3c-8428a888f357.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form%20-%2027%20January%202025.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T23:14:57Z"
-    },
-    {
-     "title": "Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e2b77d39-f18d-4bcb-bc50-a472a0c4c98d.pdf&downloadedFileName=Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T23:14:56Z"
-    },
-    {
-     "title": "Invitation to Tender (ITT) E3931GXGPLET.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d58627e2-9d3f-4474-918a-aa4c9e9f25e8.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20E3931GXGPLET.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:00:12Z"
-    },
-    {
-     "title": "Authorisation_Form_-_08_November_2024.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8cac56ef-5cab-476c-ac4a-ad2459916eb8.pdf&downloadedFileName=Authorisation_Form_-_08_November_2024.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T23:14:56Z"
-    },
-    {
-     "title": "Form A_Cat 2_Maintenance and Repair of Stainless Steel liners.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=584c557d-74c0-4a85-8c38-d4cbd3dcc6f6.pdf&downloadedFileName=Form%20A_Cat%202_Maintenance%20and%20Repair%20of%20Stainless%20Steel%20liners.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:22:16Z"
-    },
-    {
-     "title": "LFMS048-OHS Specification Silo Repairs (003) (002).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6ab6d4cb-81aa-4e75-bf87-d4dc71a238bd.pdf&downloadedFileName=LFMS048-OHS%20Specification%20Silo%20Repairs%20%28003%29%20%28002%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:22:17Z"
-    },
-    {
-     "title": "Maintenance and repairs of coal plant silo liners SOW.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2228070b-5b7b-4bc8-a41e-d6ffbf7635e6.pdf&downloadedFileName=Maintenance%20and%20repairs%20of%20coal%20plant%20silo%20liners%20SOW.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:23:56Z"
-    },
-    {
-     "title": "Latest 240-105658000 Supplier Quality Management Specification (3).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=87c75d1d-fa7b-469c-9789-f0d8a0ac9a34.pdf&downloadedFileName=Latest%20240-105658000%20Supplier%20Quality%20Management%20Specification%20%283%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:22:16Z"
-    },
-    {
-     "title": "Eskom Standard Conditions of Tender.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=252c073e-3552-46cd-b51d-f9c9300aa518.pdf&downloadedFileName=Eskom%20Standard%20Conditions%20of%20Tender.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T23:14:56Z"
-    },
-    {
-     "title": "BASELINE RISK ASSESSMENT- SILO Repairs.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=69f54fa8-fe67-46ad-a529-fd6f4d93cd27.pdf&downloadedFileName=BASELINE%20RISK%20ASSESSMENT-%20SILO%20Repairs.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:22:16Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181220",
-   "reference": "E3930GXGPLET",
-   "title": "The Repair & Installation of High Alumina Tiles on Mills & Burners during planned and unplanned outages and running maintenance over a period of 5 years",
-   "department": "ESKOM",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "maintenance",
-    "repair"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-03T00:00:00+00:00",
-   "closingDate": "2027-01-13T10:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Eskom Standard Conditions of Tender.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=dee8824a-a19c-43c9-aa2b-047e5e144510.pdf&downloadedFileName=Eskom%20Standard%20Conditions%20of%20Tender.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:53:35Z"
-    },
-    {
-     "title": "E-Tenderers E-Tendering Training Acknowledgement Form - 27 January 2025.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7ecc0cad-5ddf-4ebf-984c-0611d5f47140.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form%20-%2027%20January%202025.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:53:36Z"
-    },
-    {
-     "title": "TSC3 Contract NEC3 - Tiling Rev1 - 09.12.2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bdebb042-acf4-4229-be46-0d0c5b36758f.pdf&downloadedFileName=TSC3%20Contract%20NEC3%20-%20Tiling%20Rev1%20-%2009.12.2026.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:53:36Z"
-    },
-    {
-     "title": "Addendum - E3930GXGPLET.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=848f572d-2728-4eff-ae90-17ac8069cf55.pdf&downloadedFileName=Addendum%20-%20E3930GXGPLET.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:53:35Z"
-    },
-    {
-     "title": "Supplier Evaluation Pack Template for 01 March 2023 to 29 February 2024.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bef39950-56db-429f-9eb9-20205d8b8acc.pdf&downloadedFileName=Supplier%20Evaluation%20Pack%20Template%20for%2001%20March%202023%20to%2029%20February%202024.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:53:36Z"
-    },
-    {
-     "title": "E-tendering Help Manual for supplier - 27 January 2025.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9a04b9be-6504-4775-9915-37034a1c5ac5.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20-%2027%20January%202025.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:53:36Z"
-    },
-    {
-     "title": "LFMS048 - OHS Specification - High Risk - High Alumia on Mills  burners.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=44ba9194-c658-4bd2-a8af-37c11d6e25d1.pdf&downloadedFileName=LFMS048%20-%20OHS%20Specification%20-%20High%20Risk%20-%20High%20Alumia%20on%20Mills%20%20burners.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:11Z"
-    },
-    {
-     "title": "Annexure C1 OHS Tender Evaluation (High risk).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b77c7040-17ca-40d0-bea2-55b48ff6efad.pdf&downloadedFileName=Annexure%20C1%20OHS%20Tender%20Evaluation%20%28High%20risk%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:10Z"
-    },
-    {
-     "title": "Scope of work for tiling of SSC JPC and Burners during outages and maintenance.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=aa26c69a-4adc-454f-8e96-5a56d70a86b6.pdf&downloadedFileName=Scope%20of%20work%20for%20tiling%20of%20SSC%20JPC%20and%20Burners%20during%20outages%20and%20maintenance.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:46Z"
-    },
-    {
-     "title": "Invitation to Tender (ITT) E3930GXGPLET.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f245cb05-dfc6-4697-9ed6-6b8333c04fe5.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20E3930GXGPLET.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:53:36Z"
-    },
-    {
-     "title": "Authorisation_Form_-_08_November_2024.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9d47950c-e93a-4a8b-a310-71e712a6f33b.pdf&downloadedFileName=Authorisation_Form_-_08_November_2024.pdf",
-     "format": "pdf",
-     "published": "2026-12-03T23:34:24Z"
-    },
-    {
-     "title": "TES of SSC JPC Mills and Burner Tiling - Lethabo Power Station (003).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=748b8d7d-57c7-46a5-a199-95165dda51e1.pdf&downloadedFileName=TES%20of%20SSC%20JPC%20Mills%20and%20Burner%20Tiling%20-%20Lethabo%20Power%20Station%20%28003%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:46Z"
-    },
-    {
-     "title": "High Alumina Tile BRA.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ca046efa-28da-455c-9336-a9d327b6413e.pdf&downloadedFileName=High%20Alumina%20Tile%20BRA.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:10Z"
-    },
-    {
-     "title": "Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8738b151-25df-471e-a0fc-b9d85881c354.pdf&downloadedFileName=Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:53:36Z"
-    },
-    {
-     "title": "Latest 240-105658000 Supplier Quality Management Specification (3).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c31e9f3d-4e42-45e7-a97a-bce9322e2248.pdf&downloadedFileName=Latest%20240-105658000%20Supplier%20Quality%20Management%20Specification%20%283%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:11Z"
-    },
-    {
-     "title": "CATEGO~1.PDF",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e2448d6f-3d93-45b2-a6cd-c74243066f7e.PDF&downloadedFileName=CATEGO~1.PDF",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:10Z"
-    },
-    {
-     "title": "FORMA_~1.PDF",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7ae28846-4fe4-44c7-bf91-f0dd4e9097ba.PDF&downloadedFileName=FORMA_~1.PDF",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:10Z"
-    },
-    {
-     "title": "Annexure B Eskom Acknowledgement Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=77ab4427-aaff-4678-8587-f7350e2ff38d.pdf&downloadedFileName=Annexure%20B%20Eskom%20Acknowledgement%20Form.pdf",
-     "format": "pdf",
-     "published": "2026-12-28T10:54:10Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -2453,7 +2083,7 @@
    "reference": "09/12/2027/GAU-ROL",
    "title": "REQUEST FOR QUOTATION (RFQ) FOR APPOINTMENT OF A CONTRACTOR (4GB) FOR DESIGN, DELIVERY AND INSTALLATION HALF LINE 8 AND 9 ROOF PLATFORM IN THE MAINTENANCE WORKSHOP FOR BRAAMFONTEIN ROLLING STOCK MAINTENANCE FACILITIES",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -2799,7 +2429,7 @@
    "reference": "LDE/B15/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 3GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -2840,7 +2470,7 @@
    "reference": "ZNB 3002/2026-H",
    "title": "PROVISION OF CLEANING OF BUILDINGS AND OFFICES AT SELECTED FACILITIES AND WILL BE AWARDED AS A MULTI-AWARD BID THREE (03) YEARS CONTRACT.",
    "department": "Kwazulu Natal - Health",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "buildings",
@@ -3168,7 +2798,7 @@
    "reference": "GGDA/14/2026-27/GB PANEL",
    "title": "TENDER TO APPOINT A PANEL OF CONTRACTORS FOR GENERAL BUILDING (GB) WITH A CIDB GRADING 6 TO 9 FOR A PERIOD OF THREE (3) YEARS FOR THE GAUTENG GROWTH AND DEVELOPMENT AGENCY GROUP",
    "department": "Gauteng Growth and Development Agency (GGDA)",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -3215,7 +2845,7 @@
    "reference": "GGDA/15/2026-27/MAINTENANCE PANEL",
    "title": "TENDER TO APPOINT A PANEL OF CONTRACTORS FOR CLASSES OF MAINTENANCE WORK CE, EB, EP, GB, ME, SI AND SQ WITH A CIDB GRADING 1 TO 5 FOR A PERIOD OF THREE (3) YEARS FOR THE GAUTENG GROWTH AND DEVELOPMENT AGENCY GROUP",
    "department": "Gauteng Growth and Development Agency (GGDA)",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -3262,7 +2892,7 @@
    "reference": "NRF RIISA BUILD/54/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER WITH CIDB GRADE OF 3SH OR HIGHER FOR PROVISION OF GARDEN MAINTENANCE FOR A PERIOD OF 60 MONTHS AT THE NATIONAL RESEARCH FOUNDATION, PRETORIA",
    "department": "National Research Foundation",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -3343,7 +2973,7 @@
    "reference": "LDE/B16/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 4GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -3818,7 +3448,7 @@
    "reference": "LDE/B17/2026/27",
    "title": "APPOINTMENT OF SERVICE PROVIDERS FOR ESTABLISHMENT OF A PANEL OF CONTRACTORS ON CIDB GRADING 5GB TO RENDER INFRASTRUCTURE MAINTENANCE AND CAPITAL INFRASTRUCTURE PROJECTS REQUIRED FOR LIMPOPO DEPARTMENT OF EDUCATION (LDOE) IN VARIOUS INSTITUTIONS OF THE LDOE FOR A FIXED TERM PERIOD OF 36 MONTHS.",
    "department": "Limpopo - Education",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -4556,7 +4186,7 @@
    "reference": "DOH(FS)24/2026/2027",
    "title": "APPOINTMENT OF SUITABLE AND QUALIFIED SERVICE PROVIDER/CONTRACTOR/S FOR SUPPLY, INSTALLATION, AND MAINTENANCE OF CLOSED-CIRCUIT TELEVISION (CCTV), BIOMETRIC ACCESS CONTROL (BOOM GATE), BIOMETRIC CLOCKING SYSTEM, ELECTRIC DETECTION AND SECURITY CLINICS IN THE DEPARTMENT OF HEALTH FACILITIES.",
    "department": "Free State - Health",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -4727,7 +4357,7 @@
    "reference": "SD03/2026",
    "title": "Terms of reference for the appointment of a service provider to render General Cleaning, Scheduled pest control, and sanitary waste disposal services at the Department of Social Development national head office, HSRC building, 134 Pretorius street, Pretoria, and the Gender based violence command Centre, Skietpoort street, Salvokop, for a period of 36months.",
    "department": "Social Development",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -5081,7 +4711,7 @@
    "reference": "MKH006/2026/27",
    "title": "Appointment of panel of contractors to implement new infrastructure and upgrade existing infrastructure projects for a period of 36 months.",
    "department": "MKHAMBATHINI LOCAL MUNICIPALITY",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "tractors",
@@ -7170,7 +6800,7 @@
    "reference": "17/FY/27",
    "title": "PANEL OF CONTRACTORS TO IMPLEMENT NEW INFRASTRUCTURE AND UPGRADE EXISTING INFRASTRUCTURE PROJECTS FOR A PERIOD OF THREE (3) YEARS, WITH AN OPTION TO EXTEND FOR A FURTHER PERIOD OF TWO (2) YEARS",
    "department": "Eastern Cape - Eastern Cape Parks and Tourism Agency",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "tractors",
@@ -8736,10 +8366,10 @@
    },
    "documents": [
     {
-     "title": "FIN SCM08 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b7fd1c69-1472-4109-ba9b-70b5c28b71f6.pdf&downloadedFileName=FIN%20SCM08%202026.pdf",
+     "title": "FIN SCM 08 2025 - SUPPLY AND DELIVERY OF PROTECTIVE CLOTHING PHASE 2 (RE-ADVERT).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a4dec694-925b-42a2-a51e-75610ab2a0fb.pdf&downloadedFileName=FIN%20SCM%2008%202025%20-%20SUPPLY%20AND%20DELIVERY%20OF%20PROTECTIVE%20CLOTHING%20PHASE%202%20%28RE-ADVERT%29.pdf",
      "format": "pdf",
-     "published": "2026-12-17T18:40:57Z"
+     "published": "2026-12-31T08:23:10Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -8831,7 +8461,7 @@
    "reference": "SSC WC 17 (2026/2027)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR CONSTRUCTION OF FENCING AND DRILLING, EQUIPPING AND ENHANCING OF A BOREHOLE FOR THE FARM RUITERBOSCH NO. 60 (PORTION 41) MOSSEL BAY LOCAL MUNICIPALITY, GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -8874,7 +8504,7 @@
    "reference": "SSC WC 18 ( 2026/ 2027)",
    "title": "APPOINTMENT OF A CONTRACTOR FOR CONSTRUCTION OF FENCING AND PROVISION OF ANIMAL HANDLING FACILITY FOR THE REMAINDER OF FARM HUYSOORD NO. 487 BITOU LOCAL MUNICIPALITY, GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -8917,7 +8547,7 @@
    "reference": "SSC WC 21 (2026/2027) DLRRD",
    "title": "APPOINTMENT OF A CONTRACTOR FOR SUPPLY, DELIVERY, AND INSTALLATION OF 7 KM STOCK-PROOF BOUNDARY AND INNER-CAMP FENCING FOR SMALL STOCK FARM 454 (NOCTURNE) IN GARDEN ROUTE MUNICIPALITY IN THE WESTERN CAPE PROVINCE",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "farm",
@@ -9005,7 +8635,7 @@
    "reference": "RFB008/26/27",
    "title": "PLACEMENT OF AN AUTOMATED CHROMOSOMAL MICROARRAY PLATFORM INCLUDING REAGENTS, CONSUMABLES, SERVICE AND MAINTENANCE FOR A PERIOD OF FIVE (5) YEARS FOR BRAAMFONTEIN HUMAN GENETICS LABORATORY.",
    "department": "National Health Laboratory Service",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -9703,7 +9333,7 @@
    "reference": "E3899GXGPLET",
    "title": "LETHABO POWER STATION UNDERGROUND SERVICES INFRASTRUCTURE (SEPTIC TANK, SEWERAGE SUMP’S STRUCTURE, SEWER MANHOLES, SEWER PIPELINE) CLEANING AND MAINTENANCE",
    "department": "ESKOM",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -11713,7 +11343,7 @@
    "reference": "RAF/2026/00087",
    "title": "APPOINTMENT OF A CONTRACTOR TO DESIGN, SUPPLY, INSTALL, TEST, COMMISSION, AND HAND OVER A FULLY INTEGRATED LIFE SAFETY SYSTEM AT HATFIELD OFFICES, PRETORIA WITH TWELVE (12) MONTHS PREVENTATIVE MAINTENANCE ALLOWANCE POST-HANDOVER.",
    "department": "Road Accident Fund",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -12256,7 +11886,7 @@
    "reference": "FTM/T15/26/27",
    "title": "Re-advertisement: Appointment for a Panel of Civil Engineering Contractors for Routine Roads and Stormwater and Related Works Maintenance with CIDB Grading 2CE - 4CE for a period of 36 months.",
    "department": "Fetakgomo Tubatse Local Municipality",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -12309,7 +11939,7 @@
    "reference": "FTM/T16/26/27",
    "title": "Panel of civil, building and structural contractors with CIDB grading of 4CE or higher for a period of thirty – six (36) months.",
    "department": "Fetakgomo Tubatse Local Municipality",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "building",
@@ -12582,7 +12212,7 @@
    "reference": "ARC/15/11/2026",
    "title": "The Appointment Panel for Maintenance of Glasshouses, Tunnels, Protected and Specialized Growing Environments for Plants for a period of Five (5) years",
    "department": "Agricultural Research Council",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -12800,7 +12430,7 @@
    "reference": "BSM 40/27",
    "title": "SUPPLY AND DELIVERY OF WATER AND WASTEWATER LAB REAGENTS CONSUMABLES, SERVICING AND MAINTENANCE OF WASTEWATER LABORATORY EQUIPMENT AND SUPPLY OF NEW EQUIPMENT FROM DATE OF AWARD UNTIL 30 JUNE 2029.",
    "department": "Stellenbosch Municipality",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -13006,7 +12636,7 @@
    "reference": "75/12/2026/GAU-(ELC)",
    "title": "REQUEST FOR PROPOSAL (RFP) FOR THE APPOINTMENT OF A CONTRACTOR FOR REPAIR, SUPPLY AND INSTALL ELECTRICAL CABLES ON AN AS-AND-WHEN REQUIRED BASIS FOR A PERIOD OF THIRTY-SIX (36) MONTHS IN THE GAUTENG REGION.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "repair",
@@ -13083,7 +12713,7 @@
    "reference": "76/12/2026/GAU-(ELC)",
    "title": "Request For Proposal (RFP) for the appointment of a contractor for repairs of electrical equipment for 6.6kv, 11kv or 22kv distribution substations on an as and when required basis for a period of 24 months in the Gauteng region",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "repairs",
@@ -13160,7 +12790,7 @@
    "reference": "77/12/2026/GAU-(ELC)",
    "title": "REQUEST FOR PROPOSAL (RFP) – FOR THE APPOINTMENT OF A CONTRACTOR FOR THE REPAIRS OF 3KV DC TRACTION SUBSTATION ON AN AS AND WHEN REQUIRED BASIS FOR A PERIOD OF 12 MONTHS IN THE GAUTENG REGION.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Agriculture",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "repairs",
