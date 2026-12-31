@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-30T22:40:46.359528+00:00",
+ "generatedAt": "2026-12-31T03:17:55.823978+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-21",
- "releasesScanned": 2149,
- "uniqueTenders": 2149,
- "count": 214,
+ "coveredFrom": "2026-11-04",
+ "releasesScanned": 3323,
+ "uniqueTenders": 3323,
+ "count": 215,
  "categories": {
-  "Facilities Maintenance": 124,
-  "Agriculture": 36,
-  "Supply & Consumables": 43,
-  "Grounds & Landscaping": 11
+  "Facilities Maintenance": 119,
+  "Agriculture": 37,
+  "Supply & Consumables": 46,
+  "Grounds & Landscaping": 13
  },
  "onlineBriefings": 0,
- "carriedOver": 30,
+ "carriedOver": 5,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -766,7 +766,7 @@
    "reference": "TNPA/2026/06/1286/7234/RFP",
    "title": "STANDING APPROVED LIST FOR THE SUPPLY AND DELIVERY OF CIVIL AND ELECTRICAL MAINTENANCE MATERIALS WITH SPARES AND CONSUMABLES ON AN AS AND WHEN REQUIRED BASIS FOR THE CENTRAL REGION (PORT OF EAST LONDON, PORT OF NGQURA & PORT OF PORT OF ELIZABETH) FOR PERIOD OF 5 YEARS",
    "department": "Transnet SOC Ltd",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -3262,7 +3262,7 @@
    "reference": "NRF RIISA BUILD/54/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER WITH CIDB GRADE OF 3SH OR HIGHER FOR PROVISION OF GARDEN MAINTENANCE FOR A PERIOD OF 60 MONTHS AT THE NATIONAL RESEARCH FOUNDATION, PRETORIA",
    "department": "National Research Foundation",
-   "category": "Facilities Maintenance",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -4310,7 +4310,7 @@
    "reference": "NRA  2026/0757",
    "title": "FOR THE OPERATIONS AND MAINTENANCE OF THE TOLL PLAZAS ON THE NATIONAL \r\nROUTE N2 NORTH (Retender) (Contractor)",
    "department": "South African National Roads Agency Soc Limited (SANRAL)",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -4857,7 +4857,7 @@
    "reference": "GSHPT93/2026",
    "title": "THE PLACEMENT OF TWO (2) EXTRA CORPOREAL MEMBRANE OXYGENATION ECMO MACHINE WITH ACCESSORIES INCLUDING A FULLY COMPREHENSIVE MAINTENANCE CONTRACT AND THE SUPPLY AND DELIVERY OF CONSUMABLES AT GROOTE SCHUUR HOSPITAL OVER A PERIOD OF FIVE (5) YEARS.",
    "department": "Western Cape - Health",
-   "category": "Facilities Maintenance",
+   "category": "Supply & Consumables",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -5377,7 +5377,7 @@
    "reference": "NRA 2026/0755",
    "title": "FOR THE OPERATIONS AND MAINTENANCE OF MARIANNHILL TOLL \r\nPLAZA ON NATIONAL ROUTE 3 (Contractor)",
    "department": "South African National Roads Agency Soc Limited (SANRAL)",
-   "category": "Facilities Maintenance",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "maintenance",
@@ -8447,6 +8447,47 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-181971",
+   "reference": "SCM/1395/S/2026-2027",
+   "title": "INSTITUTIONAL DEEP CLEANING SERVICES (EXPRESSION OF INTEREST)",
+   "department": "Nelson Mandela Bay Municipality",
+   "category": "Supply & Consumables",
+   "company": "llp",
+   "matchedTerms": [
+    "cleaning",
+    "cleaning services"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-10T00:00:00+00:00",
+   "closingDate": "2027-01-28T11:00:00+00:00",
+   "procurementMethod": "Expression of interest",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "Advert 09-12-2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a73897f5-5e4d-4f03-8177-e2cde9292679.pdf&downloadedFileName=Advert%2009-12-2026.pdf",
+     "format": "pdf",
+     "published": "2026-12-10T11:30:08Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180667",
    "reference": "SK8/3/1-20/2026/2027",
    "title": "Appointment of a Service Provider for the Supply, Delivery and Installation Steel Palisade Fence Specified Plants and Depots (Once-Off).",
@@ -10008,7 +10049,7 @@
    "reference": "SSC WC 20 (2026/2027) DLRRD",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE PROVISION OF 14 HOUSES IN DYSSELSDORP IN OUDTSHOORN LOCAL MUNICIPALITY, GARDEN ROUTE DISTRICT",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",
