@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2027-01-01T03:19:48.144156+00:00",
+ "generatedAt": "2027-01-01T13:25:26.040155+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-19",
- "releasesScanned": 2408,
- "uniqueTenders": 2413,
+ "coveredFrom": "2026-11-10",
+ "releasesScanned": 3004,
+ "uniqueTenders": 3004,
  "count": 213,
  "categories": {
-  "Facilities Maintenance": 146,
-  "Agriculture": 15,
-  "Grounds & Landscaping": 15,
-  "Supply & Consumables": 37
+  "Facilities Maintenance": 148,
+  "Agriculture": 17,
+  "Grounds & Landscaping": 13,
+  "Supply & Consumables": 35
  },
  "onlineBriefings": 0,
- "carriedOver": 19,
+ "carriedOver": 9,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -683,7 +683,7 @@
    "reference": "TNPA/2026/06/1286/7234/RFP",
    "title": "STANDING APPROVED LIST FOR THE SUPPLY AND DELIVERY OF CIVIL AND ELECTRICAL MAINTENANCE MATERIALS WITH SPARES AND CONSUMABLES ON AN AS AND WHEN REQUIRED BASIS FOR THE CENTRAL REGION (PORT OF EAST LONDON, PORT OF NGQURA & PORT OF PORT OF ELIZABETH) FOR PERIOD OF 5 YEARS",
    "department": "Transnet SOC Ltd",
-   "category": "Supply & Consumables",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "consumables",
@@ -3179,7 +3179,7 @@
    "reference": "NRF RIISA BUILD/54/2026-27",
    "title": "APPOINTMENT OF A SERVICE PROVIDER WITH CIDB GRADE OF 3SH OR HIGHER FOR PROVISION OF GARDEN MAINTENANCE FOR A PERIOD OF 60 MONTHS AT THE NATIONAL RESEARCH FOUNDATION, PRETORIA",
    "department": "National Research Foundation",
-   "category": "Grounds & Landscaping",
+   "category": "Facilities Maintenance",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -9966,7 +9966,7 @@
    "reference": "SSC WC 20 (2026/2027) DLRRD",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE PROVISION OF 14 HOUSES IN DYSSELSDORP IN OUDTSHOORN LOCAL MUNICIPALITY, GARDEN ROUTE DISTRICT",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Grounds & Landscaping",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "garden",
@@ -10534,7 +10534,7 @@
    "reference": "T05-2027",
    "title": "THE APPOINTMENT OF A PANEL OF SERVICE PROVIDERS FOR THE SUPPLY AND DELIVERY OF AGRICULTURAL INPUTS, TOOLS & EQUIPMENTS AND PROTECTIVE CLOTHING FOR PERIOD OF THREE YEARS",
    "department": "ILembe - Enterprise iLembe Economic Development Agency",
-   "category": "Supply & Consumables",
+   "category": "Agriculture",
    "company": "llp",
    "matchedTerms": [
     "agricultur",
