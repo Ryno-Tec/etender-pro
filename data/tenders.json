@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2026-12-31T22:27:42.441495+00:00",
+ "generatedAt": "2027-01-01T03:19:48.144156+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-27",
- "releasesScanned": 1727,
- "uniqueTenders": 1772,
- "count": 139,
+ "coveredFrom": "2026-11-19",
+ "releasesScanned": 2408,
+ "uniqueTenders": 2413,
+ "count": 140,
  "categories": {
-  "Telecoms & Unified Comms": 11,
-  "Software & Systems": 62,
+  "Telecoms & Unified Comms": 10,
+  "Software & Systems": 61,
   "Cybersecurity": 11,
   "End-User Computing": 16,
-  "Network & Infrastructure": 14,
-  "IT Services & Support": 21,
+  "Network & Infrastructure": 16,
+  "IT Services & Support": 22,
   "Cloud Services": 4
  },
  "onlineBriefings": 1,
- "carriedOver": 34,
+ "carriedOver": 10,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -1564,6 +1564,49 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
+   "id": "ocds-9t57fa-181108",
+   "reference": "PPRA06/2026",
+   "title": "Supply, Installation, Configuration, Commissioning and Support of Enterprise Network Switching, Structured Cabling And Fibre Infrastructure for Property Practitioner Regulatory Authority (PPRA) For Sandton and Cape Town.",
+   "department": "Estate Agency Affairs Board",
+   "category": "Network & Infrastructure",
+   "company": "rtc",
+   "matchedTerms": [
+    "fibre",
+    "network",
+    "network switch",
+    "structured cabling"
+   ],
+   "value": null,
+   "currency": "ZAR",
+   "publishedDate": "2026-12-03T00:00:00+00:00",
+   "closingDate": "2027-01-15T12:00:00+00:00",
+   "procurementMethod": "Request for Bid(Open-Tender)",
+   "procurementCategory": "services",
+   "eligibility": "",
+   "submission": "",
+   "contact": {},
+   "province": "",
+   "briefing": {
+    "held": null,
+    "compulsory": null,
+    "date": null,
+    "venue": "",
+    "mode": "unknown",
+    "online": false,
+    "link": null,
+    "note": ""
+   },
+   "documents": [
+    {
+     "title": "PPRA 062026 Cabling and Switching_xn inputs_VM (3).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bb7ec20e-e8f5-4d4b-8159-d17a6087b186.pdf&downloadedFileName=PPRA%20062026%20Cabling%20and%20Switching_xn%20inputs_VM%20%283%29.pdf",
+     "format": "pdf",
+     "published": "2026-12-03T14:59:01Z"
+    }
+   ],
+   "portalUrl": "https://www.etenders.gov.za"
+  },
+  {
    "id": "ocds-9t57fa-180937",
    "reference": "MNQ/SCM/44/26-27",
    "title": "SUPPLY, INSTALLATION, AND MAINTENANCE OF A THREE (03) YEAR SOFTWARE LICENSE COMPATIBLE WITH THE EXISTING MAGICARD ID CARD PRINTER SYSTEM",
@@ -1845,7 +1888,7 @@
    "reference": "SAMSA/113(1)/2025/26",
    "title": "REQUEST FOR PROPOSALS FROM ACCREDITED SERVICE PROVIDERS TO REPLACE THREE (3) DELL R730 AND ONE (1) R740 SERVERS WITH FOUR (4) NEW DELL R760 SERVERS, INCLUDING A 5-YEAR PROSUPPORT AND 4HR MISSION CRITICAL WARRANTY (60 MONTHS), AND TO PROCURE ONCE-OFF PROFESSIONAL SERVICES FOR IMPLEMENTATION BY CERTIFIED DELL, VMWARE, VEEAM, AND DELL STORAGE PARTNERS FOR SAMSA.",
    "department": "South African Maritime Safety Authority",
-   "category": "Software & Systems",
+   "category": "Network & Infrastructure",
    "company": "rtc",
    "matchedTerms": [
     "server",
@@ -6237,7 +6280,7 @@
    "reference": "HO/PGC/ICT/524/10/2026",
    "title": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "Telecoms & Unified Comms",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
