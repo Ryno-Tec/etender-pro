@@ -1,19 +1,19 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2027-01-02T03:18:49.847069+00:00",
+ "generatedAt": "2027-01-02T12:06:00.322737+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-14",
- "releasesScanned": 2668,
- "uniqueTenders": 2683,
- "count": 213,
+ "coveredFrom": "2026-12-04",
+ "releasesScanned": 1016,
+ "uniqueTenders": 1041,
+ "count": 209,
  "categories": {
-  "Facilities Maintenance": 148,
-  "Agriculture": 17,
-  "Supply & Consumables": 37,
-  "Grounds & Landscaping": 11
+  "Facilities Maintenance": 145,
+  "Agriculture": 16,
+  "Grounds & Landscaping": 13,
+  "Supply & Consumables": 35
  },
  "onlineBriefings": 0,
- "carriedOver": 16,
+ "carriedOver": 101,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -102,7 +102,7 @@
    "reference": "E3018DXGOU- Letter to Extend Validity Period of Te",
    "title": "Letter to Extend Validity Period of Tender E3018DXGOU - Provision of Cleaning, Gardening and Hygiene Contract for Gauteng Cluster, as and when required basis for a period of 3 years",
    "department": "ESKOM",
-   "category": "Supply & Consumables",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "cleaning",
@@ -1599,46 +1599,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-182500",
-   "reference": "ATNS/RFQ16/2026/27-Stationery",
-   "title": "Appointment of a Service Provider for the Supply and Delivery of Safety, Health & Environment Unit Stationery",
-   "department": "Air Traffic and Navigation Services Company Limited",
-   "category": "Supply & Consumables",
-   "company": "llp",
-   "matchedTerms": [
-    "stationery"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2027-01-15T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ for ATNS SHE Stationery.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1c24260c-55d3-428e-a8d0-bdbede135f5b.pdf&downloadedFileName=RFQ%20for%20ATNS%20SHE%20Stationery.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T17:15:37Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-181447",
    "reference": "NST26/027",
    "title": "SUPPLY AND DELIVERY OF PERSONAL PROTECTIVE CLOTHING TO NDPWI NELSPRUIT REGIONAL OFFICE FOR A PERIOD OF TWENTY FOUR (24) MONTHS",
@@ -1675,46 +1635,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=411bab97-fce2-46e3-becc-09b60309d17b.pdf&downloadedFileName=NST26-027%20Tender%20document%20with%20scope%20of%20work.pdf",
      "format": "pdf",
      "published": "2026-12-07T11:26:43Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181466",
-   "reference": "RFQ 16 - 2026 2027",
-   "title": "SUPPLY, DELIVERY AND INSTALLATION OF FENCING AT ECRDA NORTHERN REGIONAL OFFICES, NXUBA",
-   "department": "Eastern Cape Rural Development Agency",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "fencing"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-07T00:00:00+00:00",
-   "closingDate": "2027-01-15T11:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "goods",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ 16 - 2026 2026 SUPPLY, DELIVERY AND INSTALLATION OF FENCING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c2196bbb-905d-450f-82dd-158a2602749a.pdf&downloadedFileName=RFQ%2016%20-%202026%202026%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20FENCING.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T12:15:14Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -1847,53 +1767,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=dec637d1-33ce-42a7-8cac-c88dd3bf413c.pdf&downloadedFileName=TENDER%20ADVERTS%20DATE%2010-12-2026.pdf",
      "format": "pdf",
      "published": "2026-12-11T09:48:33Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181475",
-   "reference": "ECR/F/01/12/2026",
-   "title": "APPOINTMENT OF SERVICE PROVIDER FOR MINOR STATION BUILDING REFURBISHMENT AT PORT ELIZABETH STATION FOR A PERIOD OF 3 MONTHS AT PRASA IN THE EASTERN CAPE REGION",
-   "department": "Passenger Rail Agency of South Africa",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "building",
-    "refurbish"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-07T00:00:00+00:00",
-   "closingDate": "2027-01-15T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFQ for Minor Station Building Refurbishment at Port Elizabeth Station Prasa in the Eastern Cape Region _.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e806fb8f-7650-40d4-b7b9-8f3725435f0d.pdf&downloadedFileName=RFQ%20for%20Minor%20Station%20Building%20Refurbishment%20at%20Port%20Elizabeth%20Station%20Prasa%20in%20the%20Eastern%20Cape%20Region%20_.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T14:42:28Z"
-    },
-    {
-     "title": "Annexure A_BOQ.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1334f879-13ff-4000-8116-a6464a04b0bf.pdf&downloadedFileName=Annexure%20A_BOQ.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T14:45:36Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -3678,54 +3551,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=8bcf27e3-28de-4ec8-a512-f8f1b59d791e.pdf&downloadedFileName=240-126475828%20Guideline%20for%20Generic%20SOW%20for%20the%20Refurbishment%20of%20Ion%20Exchange%20Vessels%20%28Rev%202%29.pdf",
      "format": "pdf",
      "published": "2026-12-04T08:38:32Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-181494",
-   "reference": "TDN-ID-013228",
-   "title": "A2 Building Office Area Roof and Gutter Repairs (Phase 1)",
-   "department": "DENEL (Pty) Ltd",
-   "category": "Facilities Maintenance",
-   "company": "llp",
-   "matchedTerms": [
-    "building",
-    "gutter",
-    "repairs"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-07T00:00:00+00:00",
-   "closingDate": "2027-01-20T11:00:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "RFP-A2 Roof  Gutter Repairs Phase 1 -TDN-ID-013228 - .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=52d99ad8-8136-412d-80a2-2f153e197014.pdf&downloadedFileName=RFP-A2%20Roof%20%20Gutter%20Repairs%20Phase%201%20-TDN-ID-013228%20-%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T15:55:38Z"
-    },
-    {
-     "title": "A2 Building office  Area_Roof_and_Gutter_Repair_Specification Phase 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=daeb2535-a3f7-4218-8faf-b4b4ba8d400b.pdf&downloadedFileName=A2%20Building%20office%20%20Area_Roof_and_Gutter_Repair_Specification%20Phase%201.pdf",
-     "format": "pdf",
-     "published": "2026-12-07T14:46:46Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -9966,7 +9791,7 @@
    "reference": "SSC WC 20 (2026/2027) DLRRD",
    "title": "THE APPOINTMENT OF A CONTRACTOR FOR THE PROVISION OF 14 HOUSES IN DYSSELSDORP IN OUDTSHOORN LOCAL MUNICIPALITY, GARDEN ROUTE DISTRICT",
    "department": "Department of Agriculture, Land Reform & Rural Development",
-   "category": "Agriculture",
+   "category": "Grounds & Landscaping",
    "company": "llp",
    "matchedTerms": [
     "garden",

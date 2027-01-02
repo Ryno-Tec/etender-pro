@@ -1,22 +1,22 @@
 {
  "source": "https://ocds-api.etenders.gov.za/api/OCDSReleases",
- "generatedAt": "2027-01-02T03:18:49.847069+00:00",
+ "generatedAt": "2027-01-02T12:06:00.322737+00:00",
  "lookbackDays": 60,
- "coveredFrom": "2026-11-14",
- "releasesScanned": 2668,
- "uniqueTenders": 2683,
- "count": 140,
+ "coveredFrom": "2026-12-04",
+ "releasesScanned": 1016,
+ "uniqueTenders": 1041,
+ "count": 137,
  "categories": {
-  "Telecoms & Unified Comms": 10,
-  "Software & Systems": 66,
-  "Cybersecurity": 9,
-  "End-User Computing": 16,
+  "Telecoms & Unified Comms": 11,
+  "Software & Systems": 64,
+  "Cybersecurity": 10,
+  "End-User Computing": 15,
   "Cloud Services": 6,
   "IT Services & Support": 19,
-  "Network & Infrastructure": 14
+  "Network & Infrastructure": 12
  },
  "onlineBriefings": 1,
- "carriedOver": 5,
+ "carriedOver": 66,
  "briefingFieldsSeen": {},
  "tenders": [
   {
@@ -364,64 +364,6 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=a30b262e-90ef-4dcd-93f6-13e307c0820e.zip&downloadedFileName=ICT07-PSETA-11-2026-MS%20LICENSES.zip",
      "format": "zip",
      "published": "2026-12-04T11:22:37Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
-   "id": "ocds-9t57fa-182450",
-   "reference": "RFQ2026/27/40",
-   "title": "APPOINTMENT OF AN AUCTIONEER FOR THE DISPOSAL OF OBSOLETE COMPUTER EQUIPMENT, FURNITURE AND SCRAPPED ITEMS AT THE PORTS REGULATOR OF SOUTH AFRICA (PRSA)",
-   "department": "Ports Regulator of South Africa",
-   "category": "End-User Computing",
-   "company": "rtc",
-   "matchedTerms": [
-    "computer"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-15T00:00:00+00:00",
-   "closingDate": "2027-01-11T12:00:00+00:00",
-   "procurementMethod": "Request for Quotation",
-   "procurementCategory": "consultingServices",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Supplier POPIA Consent.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=251b2aee-b43f-44b3-bfaa-2d9ef68a40ff.pdf&downloadedFileName=Supplier%20POPIA%20Consent.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:03:01Z"
-    },
-    {
-     "title": "SBD 4 -Annexure A (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=aacf0190-80de-4405-a304-a9fb3834e46e.pdf&downloadedFileName=SBD%204%20-Annexure%20A%20%281%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:03:01Z"
-    },
-    {
-     "title": "SBD 6.1 IN TERMS OF PPR2022.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1aaec79c-5115-4607-b469-d05ee1b7f0fb.pdf&downloadedFileName=SBD%206.1%20IN%20TERMS%20OF%20PPR2022.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:03:01Z"
-    },
-    {
-     "title": "RFQ for Appointment of an External Independent Auctioneer.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9f408611-dd70-4160-b524-feed7627e78f.pdf&downloadedFileName=RFQ%20for%20Appointment%20of%20an%20External%20Independent%20Auctioneer.pdf",
-     "format": "pdf",
-     "published": "2026-12-15T16:03:01Z"
     }
    ],
    "portalUrl": "https://www.etenders.gov.za"
@@ -4194,7 +4136,7 @@
    "reference": "LDPWRI-ICT/20692 ADDENDEM",
    "title": "Appointment of Service Provider  to Supply, Implement, Support and Maintain a Next- Generation Firewall -LED Secure SD-WAN Solution as a service for Head Office and Five District Office for a period of 36 months",
    "department": "Limpopo - Public Works",
-   "category": "Network & Infrastructure",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "firewall",
@@ -5646,77 +5588,6 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-181674",
-   "reference": "DOT/18/2026/PT",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER /CONSULTANT FOR THE PROVISION OF TECHNICAL SUPPORT TO THE DEPARTMENT AND MONITORING OF INTEGRATED PUBLIC TRANSPORT NETWORKS(IPTN) IN CLUSTER B MUNICIPALITIES (ETHEKWINI, MANGAUNG, MSUNDUZI AND POLOKWANE) FOR A PERIOD OF 36 MONTHS.",
-   "department": "Transport",
-   "category": "IT Services & Support",
-   "company": "rtc",
-   "matchedTerms": [
-    "network",
-    "technical support"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-29T11:00:00+00:00",
-   "procurementMethod": "Request for Bid(Open-Tender)",
-   "procurementCategory": "services",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "ENVELOPE COVER-ITPN CLUSTER B.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5b97dc7a-79c8-4768-8182-08d7b9b047fe.docx&downloadedFileName=ENVELOPE%20COVER-ITPN%20CLUSTER%20B.docx",
-     "format": "docx",
-     "published": "2026-12-08T15:41:18Z"
-    },
-    {
-     "title": "Annex B. Pricing template.march25 - cluster B.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9481f039-d827-4f3f-9b81-1fc4c896fbca.xlsx&downloadedFileName=Annex%20B.%20Pricing%20template.march25%20-%20cluster%20B.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T15:41:18Z"
-    },
-    {
-     "title": "NOTICE OF VIRTUAL BRIEFING SESSION.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=476551eb-de13-4204-b03c-2d9e88ee541d.docx&downloadedFileName=NOTICE%20OF%20VIRTUAL%20BRIEFING%20SESSION.docx",
-     "format": "docx",
-     "published": "2026-12-08T15:41:18Z"
-    },
-    {
-     "title": "RFP PACK CLUSTER B..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b24f021d-d97d-4111-bf30-2e9a56da7ffc.pdf&downloadedFileName=RFP%20PACK%20CLUSTER%20B..pdf",
-     "format": "pdf",
-     "published": "2026-12-08T15:40:07Z"
-    },
-    {
-     "title": "BID CLARIFICATION NO 1 (BRIEFING SESSION DATE).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=530b34e1-ad56-4b0f-ac9c-d846d2ce9e36.pdf&downloadedFileName=BID%20CLARIFICATION%20NO%201%20%28BRIEFING%20SESSION%20DATE%29.pdf",
-     "format": "pdf",
-     "published": "2026-12-10T13:00:15Z"
-    },
-    {
-     "title": "Annexure D.template.company and team exp.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=2a7fc767-3366-4e9a-9eaa-df5f5a41dce8.xlsx&downloadedFileName=Annexure%20D.template.company%20and%20team%20exp.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T15:41:18Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-181293",
    "reference": "BID - 2693S",
    "title": "BID - 2693S - Computer-Aided Design (CAD)-Software Licensing Support and Maintenance",
@@ -6139,106 +6010,11 @@
    "portalUrl": "https://www.etenders.gov.za"
   },
   {
-   "id": "ocds-9t57fa-181693",
-   "reference": "CSIR RFP 9501-2/29/01/2027",
-   "title": "Request for Proposals (RFP)\r\nRe-issue of an RFP for the appointment of a service\r\nprovider to upgrade the HVAC system, replace the\r\nBuilding Management System (BMS), and provide\r\nthree-year maintenance and support services at the\r\nCSIR International Convention Centre (ICC).",
-   "department": "Council for Scientific and Industrial Research (CSIR)",
-   "category": "Software & Systems",
-   "company": "rtc",
-   "matchedTerms": [
-    "management system",
-    "system"
-   ],
-   "value": null,
-   "currency": "ZAR",
-   "publishedDate": "2026-12-08T00:00:00+00:00",
-   "closingDate": "2027-01-29T16:30:00+00:00",
-   "procurementMethod": "Request for Proposal",
-   "procurementCategory": "works",
-   "eligibility": "",
-   "submission": "",
-   "contact": {},
-   "province": "",
-   "briefing": {
-    "held": null,
-    "compulsory": null,
-    "date": null,
-    "venue": "",
-    "mode": "unknown",
-    "online": false,
-    "link": null,
-    "note": ""
-   },
-   "documents": [
-    {
-     "title": "Annexure J - Mutual Non-Disclosure Agreement.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1ea4c59d-028d-46c7-bc24-0c3212c8829a.pdf&downloadedFileName=Annexure%20J%20-%20Mutual%20Non-Disclosure%20Agreement.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "RFP 9501.2-29-01-2027 -Request for Proposal (RFP) ICC HVAC and BMS Project.-1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1fc29cf8-c30f-469f-b314-158229f01331.pdf&downloadedFileName=RFP%209501.2-29-01-2027%20-Request%20for%20Proposal%20%28RFP%29%20ICC%20HVAC%20and%20BMS%20Project.-1.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure M - Form A5 Final Training Report.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0b69169a-94ac-4769-b132-5441e87f2ec8.xlsx&downloadedFileName=Annexure%20M%20-%20Form%20A5%20Final%20Training%20Report.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure L - Contract Data.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=628520b5-e749-49cd-9d81-718dc84e9e0b.pdf&downloadedFileName=Annexure%20L%20-%20Contract%20Data.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure N - Compulsory Physical Site Visit Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bc076d26-53ba-499a-8d7b-7679f4e60629.pdf&downloadedFileName=Annexure%20N%20-%20Compulsory%20Physical%20Site%20Visit%20Form.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure K - Draft Service Level Agreement. .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=61559809-0e10-465c-8a93-80b20a02f040.pdf&downloadedFileName=Annexure%20K%20-%20Draft%20Service%20Level%20Agreement.%20.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure M - Form A3 Interim Compliance Training Report.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ed578356-bc12-4cbc-89b0-a8ab7ac92725.xlsx&downloadedFileName=Annexure%20M%20-%20Form%20A3%20Interim%20Compliance%20Training%20Report.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure D -Bill OF QUANTITIES-BOQ-02 HVAC Final.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=31d5a4b1-be57-4e3d-9b05-c24dbafdc188.xlsx&downloadedFileName=Annexure%20D%20-Bill%20OF%20QUANTITIES-BOQ-02%20HVAC%20Final.xlsx",
-     "format": "xlsx",
-     "published": "2026-12-08T16:18:02Z"
-    },
-    {
-     "title": "Annexure M - Form A4 Supervisor Agreement.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a4546bd8-627e-497c-8287-c6af74a5abe0.pdf&downloadedFileName=Annexure%20M%20-%20Form%20A4%20Supervisor%20Agreement.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    },
-    {
-     "title": "Annexure M - Form A2 Baseline Training Plan.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a224c6af-2fac-4781-8383-f12bd5061d13.pdf&downloadedFileName=Annexure%20M%20-%20Form%20A2%20Baseline%20Training%20Plan.pdf",
-     "format": "pdf",
-     "published": "2026-12-08T16:18:03Z"
-    }
-   ],
-   "portalUrl": "https://www.etenders.gov.za"
-  },
-  {
    "id": "ocds-9t57fa-182457",
    "reference": "SASSA-06-26-ICT-LP",
    "title": "Appointment of a service provider to supply and install a queue management system (QMS) and kiosks at nine (9) SASSA offices in the Limpopo Region.",
    "department": "South African Social Security Agency",
-   "category": "Software & Systems",
+   "category": "IT Services & Support",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -6280,7 +6056,7 @@
    "reference": "HO/PGC/ICT/524/10/2026",
    "title": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS.",
    "department": "Passenger Rail Agency of South Africa",
-   "category": "IT Services & Support",
+   "category": "Telecoms & Unified Comms",
    "company": "rtc",
    "matchedTerms": [
     "ict",
@@ -8465,7 +8241,7 @@
    "reference": "T 2027/016",
    "title": "SUPPLY, DELIVER, INSTALL, CONFIGURE, MIGRATE, COMMISSION, AND SUPPORT A COMPREHENSIVE CYBERSECURITY AND SD-WAN SOLUTION FOR THE CAPE WINELANDS DISTRICT MUNICIPALITY",
    "department": "Cape Winelands District Municipality",
-   "category": "Network & Infrastructure",
+   "category": "Cybersecurity",
    "company": "rtc",
    "matchedTerms": [
     "cyber",
